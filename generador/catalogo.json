@@ -406,6 +406,74 @@
    "up": 1797440663405,
    "cw": 400,
    "cover": "/aguacero/cover.jpg"
+  },
+  "a95c5b52-c29b-426b-b058-4ba1f06e9a03": {
+   "title": "PIRATA",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2014-07-01",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/pirata"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797441826298,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a508389471_10.jpg",
+   "up": 1797441857330,
+   "cw": 400,
+   "cover": "/pirata/cover.jpg"
   }
  },
  "extra": [
