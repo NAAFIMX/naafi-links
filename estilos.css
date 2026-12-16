@@ -104,7 +104,6 @@ nav a { padding-block: 12px; }
   gap: clamp(20px, 5vw, 80px);
   align-items: center;
 }
-.lamina:focus-visible { outline-offset: -3px; }
 .lamina h2 { margin-bottom: 12px; font-size: clamp(30px, 5.4vw, 72px); overflow-wrap: break-word; }
 .lamina p { font-size: clamp(17px, 2vw, 24px); }
 #puntos { display: flex; justify-content: center; margin-top: clamp(12px, 2vw, 24px); }
@@ -134,22 +133,28 @@ nav a { padding-block: 12px; }
   grid-template-columns: repeat(auto-fill, minmax(min(42%, 190px), 1fr));
   gap: clamp(24px, 3vw, 44px) clamp(14px, 2vw, 32px);
 }
-.ficha { display: block; line-height: 1.3; }
+.ficha { line-height: 1.3; }
+.texto { display: flex; align-items: flex-start; gap: 4px; margin-top: 14px; }
+.nombre { flex: 1; }
+.compartir { flex: none; display: grid; place-items: center; width: 40px; min-height: 40px; margin: -10px -10px 0 0; padding: 0; border: 0; }
+.compartir svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
 .ficha .foto { outline: 1px solid #8886; outline-offset: -1px; }
-.ficha b { display: block; margin-top: 14px; overflow-wrap: break-word; }
+.ficha b { display: block; overflow-wrap: break-word; }
 .ficha span { display: block; opacity: .66; }
 .agotado .foto { opacity: .45; }
 
 .cuadricula.lista { grid-template-columns: minmax(0, 1fr); gap: 0; }
 .lista .ficha {
   display: grid;
-  grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: 64px minmax(0, 1fr);
   gap: 0 16px;
   align-items: center;
   padding-block: 10px;
   border-top: 1px solid var(--linea);
 }
-.lista .ficha b { margin: 0; }
+.lista .texto { align-items: center; margin: 0; }
+.lista .nombre { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
+.lista .compartir { margin: 0; }
 
 .titulo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: clamp(20px, 3vw, 36px); }
 .boton { display: inline-flex; align-items: center; background: var(--fondo); color: var(--tinta); border-color: var(--fondo); }
@@ -157,20 +162,24 @@ nav a { padding-block: 12px; }
 
 /* ---------- Botón de play sobre las portadas ---------- */
 .caratula { display: block; position: relative; }
-.ficha .caratula { opacity: 1; }
 .caratula .foto { object-fit: cover; }
-.boton-play { position: absolute; left: 10px; bottom: 10px; width: 44px; height: 44px; overflow: visible; }
+/* La zona que se toca es más grande que el símbolo, para que sea fácil de picar en celular */
+.reproduce { position: absolute; left: 0; bottom: 0; min-height: 0; padding: 18px 18px 10px 10px; border: 0; border-radius: 0; }
+.boton-play { display: block; width: 44px; height: 44px; overflow: visible; transition: transform .15s; }
 .boton-play circle { fill: #000; stroke: #fff; stroke-width: 2; }
 .boton-play path { fill: #fff; }
 .boton-play .suena, .activa .boton-play .play { display: none; }
 .activa .boton-play .suena { display: inline; }
-.lamina .boton-play { left: 4%; bottom: 4%; width: clamp(52px, 7vw, 80px); height: auto; }
-.lista .boton-play { left: 18px; bottom: 18px; width: 28px; height: 28px; }
+.lamina .reproduce { padding: 24px 24px 18px 18px; }
+.lamina .boton-play { width: clamp(52px, 7vw, 80px); height: auto; }
+.lamina .compartir { margin: 14px 0 0 -10px; width: 44px; min-height: 44px; }
+.lamina .compartir svg { width: 26px; height: 26px; }
+.lista .reproduce { inset: 0; display: grid; place-items: center; padding: 0; }
+.lista .boton-play { width: 28px; height: 28px; }
 
 /* ---------- CDMX Tapes ---------- */
 .nota { margin: 10px 0 clamp(20px, 3vw, 36px); color: var(--medio); }
 .nota a { text-decoration: underline; text-underline-offset: 3px; }
-.tape { align-self: start; padding: 0; border: 0; border-radius: 0; text-align: left; }
 #tapes-artista { margin-top: var(--aire); }
 #tapes-artista h3 { margin: 0 0 24px; font-size: clamp(24px, 3vw, 34px); line-height: 1.1; }
 #mas-tapes:disabled { opacity: .5; }
@@ -188,6 +197,10 @@ nav a { padding-block: 12px; }
 #audio.oscuro { background: #333; }
 #reproductor iframe { display: block; width: 100%; height: 120px; border: 0; }
 .con-musica { padding-bottom: 170px; }
+
+#aviso { position: fixed; left: 50%; bottom: 24px; z-index: 7; translate: -50% 0; max-width: 90vw; padding: 12px 22px; border: 2px solid #fff; border-radius: 99px; background: #000; color: #fff; opacity: 0; pointer-events: none; transition: opacity .2s; overflow-wrap: anywhere; }
+#aviso.visible { opacity: 1; }
+.con-musica #aviso { bottom: 190px; }
 
 /* ---------- Artistas ---------- */
 #artistas { border-top: 2px solid var(--tinta); }
@@ -223,8 +236,10 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
 
 /* ---------- Efectos al pasar el cursor (no en pantallas táctiles) ---------- */
 @media (hover: hover) {
-  .ficha:hover .boton-play, .lamina:hover .boton-play { transform: scale(1.12); }
-  nav a:hover, .ficha:hover b { text-decoration: underline; text-underline-offset: 3px; }
+  .reproduce:hover .boton-play { transform: scale(1.15); }
+  .lamina h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+  .compartir:hover { opacity: .55; }
+  nav a:hover, .nombre:hover b { text-decoration: underline; text-underline-offset: 3px; }
   #circulos-portada path:first-child:hover,
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
   .flecha:hover { background: var(--fondo); color: var(--tinta); }
@@ -250,10 +265,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   .filtros { gap: 8px; }
   #busca { flex-basis: 100%; }
   .filtros button { flex: 1 1 auto; padding: 0 10px; font-size: 15px; }
-  .lista .ficha { grid-template-columns: 64px minmax(0, 1fr); }
-  .lista .ficha .caratula { grid-row: span 2; }
-  .lista .ficha b { align-self: end; }
-  .lista .ficha span { align-self: start; }
+  .lista .nombre { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {

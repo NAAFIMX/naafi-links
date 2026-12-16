@@ -11,11 +11,21 @@ const $ = id => document.getElementById(id);
 const escapa = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sinAcentos = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const urlBandcamp = ruta => ruta.replace(/^([^/]+)/, 'https://$1.bandcamp.com');
-const ICONO = '<svg class="boton-play" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path class="play" d="M19 14v20l16-10z"/><path class="suena" d="M14 21h4v12h-4zM22 14h4v19h-4zM30 25h4v8h-4z"/></svg>';
-const caratula = (foto, lado, conPlay, carga = ' loading="lazy"') =>
-  `<span class="caratula"><img class="foto" src="${escapa(foto)}" width="${lado}" height="${lado}" alt=""${carga}>${conPlay ? ICONO : ''}</span>`;
-const enlace = (clase, url, datos = '') => `<a class="${clase}" href="${url}" target="_blank" rel="noopener"${datos}`;
-const suena = d => (d.bandcamp ? ` data-disco="${d.ruta}"` : '');
+const ICONO_PLAY = '<svg class="boton-play" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path class="play" d="M19 14v20l16-10z"/><path class="suena" d="M14 21h4v12h-4zM22 14h4v19h-4zM30 25h4v8h-4z"/></svg>';
+const ICONO_COMPARTIR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7.5 7 12 2.5 16.5 7M8 10H5v11h14V10h-3"/></svg>';
+
+// Piezas de cada ficha. d = { url, foto, titulo, detalle, suena, compra }
+//   suena: data-disco o data-tape. Portada, título y botón de play lo reproducen; con Cmd o Ctrl se abre su página
+//   compra: los productos abren Bandcamp en una ventana encima de la página
+const destino = d => `href="${escapa(d.url)}" target="_blank" rel="noopener"${d.compra ? ' data-compra' : ''}${d.suena ? ` ${d.suena}` : ''}`;
+const caratula = (d, lado, carga = ' loading="lazy"') => `<div class="caratula">
+    <a ${destino(d)} tabindex="-1" aria-hidden="true"><img class="foto" src="${escapa(d.foto)}" width="${lado}" height="${lado}" alt=""${carga}></a>
+    ${d.suena ? `<button class="reproduce" ${d.suena} aria-label="${t('Reproducir', 'Play')} ${escapa(d.titulo)}">${ICONO_PLAY}</button>` : ''}</div>`;
+const compartir = d => `<button class="compartir" data-comparte="${escapa(d.url)}" data-titulo="${escapa(d.titulo)}" aria-label="${t('Compartir', 'Share')} ${escapa(d.titulo)}" title="${t('Compartir', 'Share')}">${ICONO_COMPARTIR}</button>`;
+const ficha = (d, clase = '') => `<article class="ficha ${clase}">
+  ${caratula(d, 400)}
+  <div class="texto"><a class="nombre" ${destino(d)}><b>${escapa(d.titulo)}</b><span>${escapa(d.detalle)}</span></a>${compartir(d)}</div></article>`;
+const paginaNTS = ruta => `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(ruta)}`;
 
 const columnas = id => getComputedStyle($(id)).gridTemplateColumns.split(' ').length;
 
@@ -92,9 +102,10 @@ function pintaDetalles() {
     p.textContent = d.producto ? [d.artista, describe(d)].filter(Boolean).join('. ') : d.artista;
   });
 }
-pista.innerHTML = laminasDatos.map((d, i) => `${enlace('lamina', urlBandcamp(d.ruta), d.producto ? ' data-compra' : suena(d))}>
-  ${caratula(d.foto, 800, !d.producto && d.bandcamp, i ? undefined : '')}
-  <div><h2>${escapa(d.titulo)}</h2><p></p></div></a>`).join('');
+const laminaDe = d => ({ url: urlBandcamp(d.ruta), foto: d.foto, titulo: d.titulo, compra: d.producto, suena: !d.producto && d.bandcamp && `data-disco="${d.ruta}"` });
+pista.innerHTML = laminasDatos.map((d, i) => `<article class="lamina">
+  ${caratula(laminaDe(d), 800, i ? undefined : '')}
+  <div><h2><a ${destino(laminaDe(d))}>${escapa(d.titulo)}</a></h2><p></p>${compartir(laminaDe(d))}</div></article>`).join('');
 $('puntos').innerHTML = laminasDatos.map((d, i) =>
   `<button aria-label="${i + 1} / ${laminasDatos.length}: ${escapa(d.titulo)}"></button>`).join('');
 ['puntos', 'antes', 'sigue'].forEach(id => { $(id).hidden = laminasDatos.length < 2; });
@@ -131,9 +142,9 @@ function pintaCatalogo() {
   const tope = $('lista').classList.contains('lista') ? DISCOS_EN_LISTA : FILAS_CATALOGO * columnas('lista');
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
-  $('lista').innerHTML = visibles.map(d => `${enlace('ficha', urlBandcamp(d.ruta), suena(d))}>
-    ${caratula(d.foto, 400, d.bandcamp)}
-    <b>${escapa(d.titulo)}</b><span>${escapa(d.artista)}</span></a>`).join('');
+  $('lista').innerHTML = visibles.map(d => ficha({
+    url: urlBandcamp(d.ruta), foto: d.foto, titulo: d.titulo, detalle: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
+  })).join('');
 
   const n = encontrados.length;
   const unidad = n === 1 ? t('lanzamiento', 'release') : t('lanzamientos', 'releases');
@@ -193,9 +204,9 @@ function pintaTienda() {
   // Si los disponibles no alcanzan para llenar las filas, se completan con agotados
   const todos = [...disponibles, ...agotados];
   const visibles = tiendaCompleta ? todos : todos.slice(0, tope);
-  $('productos').innerHTML = visibles.map(p => `${enlace(p.precio ? 'ficha' : 'ficha agotado', urlBandcamp(p.ruta), ' data-compra')}>
-    <img class="foto" src="${p.foto}" width="400" height="400" alt="" loading="lazy">
-    <b>${escapa([p.artista, p.titulo].filter(Boolean).join(', '))}</b><span>${escapa(describe(p))}</span></a>`).join('');
+  $('productos').innerHTML = visibles.map(p => ficha({
+    url: urlBandcamp(p.ruta), foto: p.foto, titulo: [p.artista, p.titulo].filter(Boolean).join(', '), detalle: describe(p), compra: true,
+  }, p.precio ? '' : 'agotado')).join('');
   $('mas-productos').textContent = tiendaCompleta
     ? t('Ver menos', 'Show less')
     : t(`Ver los ${productos.length} productos`, `Show all ${productos.length} products`);
@@ -241,9 +252,9 @@ function cargaTapes() {
 }
 
 function ponTapes(id, lista) {
-  $(id).innerHTML = lista.map(p => `<button class="ficha tape" data-tape="${escapa(p.ruta)}">
-    ${caratula(p.foto, 400, true)}
-    <b>${escapa(p.titulo)}</b><span>${fechaLarga(p.fecha)}</span></button>`).join('');
+  $(id).innerHTML = lista.map(p => ficha({
+    url: paginaNTS(p.ruta), foto: p.foto, titulo: p.titulo, detalle: fechaLarga(p.fecha), suena: `data-tape="${escapa(p.ruta)}"`,
+  })).join('');
   $(id).querySelectorAll('img').forEach(i => { i.onerror = () => { i.style.visibility = 'hidden'; }; });
   marcaSonando();
 }
@@ -321,7 +332,7 @@ function tocaTape(ruta) {
     reproductor: p.audio.includes('mixcloud.com')
       ? `https://www.mixcloud.com/widget/iframe/?hide_cover=1&autoplay=1&feed=${encodeURIComponent(new URL(p.audio).pathname)}`
       : deSoundCloud(p.audio.split('?')[0]),
-    pagina: `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(ruta)}`,
+    pagina: paginaNTS(ruta),
     esDisco: false,
   });
 }
@@ -339,7 +350,7 @@ document.addEventListener('click', e => {
   const x = e.target.closest('[data-disco], [data-tape], [data-compra]');
   if (!x) return;
   if (x.dataset.disco) { e.preventDefault(); tocaDisco(x.dataset.disco); }
-  else if (x.dataset.tape) tocaTape(x.dataset.tape);
+  else if (x.dataset.tape) { e.preventDefault(); tocaTape(x.dataset.tape); }
   else if (abreCompra(x.href)) e.preventDefault();
 });
 const ordena = orden => $('audio').firstElementChild?.contentWindow.postMessage(JSON.stringify({ method: orden }), 'https://w.soundcloud.com');
@@ -412,6 +423,28 @@ $('nombres').onclick = e => {
   muestra({ artista: boton.dataset.artista });
   $('catalogo').scrollIntoView();
 };
+
+/* ---------- Compartir ---------- */
+// En celular abre el menú de compartir del teléfono; en computadora copia el link
+let relojAviso;
+function avisa(texto) {
+  $('aviso').textContent = texto;
+  $('aviso').classList.add('visible');
+  clearTimeout(relojAviso);
+  relojAviso = setTimeout(() => $('aviso').classList.remove('visible'), 2200);
+}
+async function comparte(url, titulo) {
+  if (navigator.share && matchMedia('(hover: none)').matches) {
+    try { await navigator.share({ title: `${titulo} | NAAFI`, url }); return; }
+    catch (e) { if (e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); avisa(t('Link copiado', 'Link copied')); }
+  catch { avisa(url); }
+}
+document.addEventListener('click', e => {
+  const x = e.target.closest('[data-comparte]');
+  if (x) comparte(x.dataset.comparte, x.dataset.titulo);
+});
 
 /* ---------- Logo y "Catálogo": regresan a la página como al entrar ---------- */
 document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a => a.addEventListener('click', () => {
