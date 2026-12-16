@@ -1,14 +1,19 @@
 // Funciones de naafi.mx. Los discos, productos y carrusel salen de datos.js.
 'use strict';
 
-const DISCOS_AL_INICIO = 15;
-const PRODUCTOS_AL_INICIO = 10;
+// Al entrar se ven filas completas; cuántas fichas caben por fila depende de la pantalla
+const FILAS_CATALOGO = 3;
+const FILAS_TIENDA = 2;
+const FILAS_TIENDA_CELULAR = 3; // cuando solo caben dos columnas
+const DISCOS_EN_LISTA = 15;
 
 const $ = id => document.getElementById(id);
 const escapa = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sinAcentos = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const urlBandcamp = ruta => ruta.replace(/^([^/]+)/, 'https://$1.bandcamp.com');
 const enlace = (clase, url) => `<a class="${clase}" href="${url}" target="_blank" rel="noopener"`;
+
+const columnas = id => getComputedStyle($(id)).gridTemplateColumns.split(' ').length;
 
 /* ---------- Datos ---------- */
 const discos = DATOS.discos.map(d => ({
@@ -103,7 +108,6 @@ marcaPunto();
 /* ---------- Catálogo ---------- */
 let filtro = '';        // '' = vista corta, 'todo' o 'compilaciones'
 let artistaElegido = '';
-const dosColumnas = matchMedia('(max-width: 560px)');
 
 function pintaCatalogo() {
   const texto = sinAcentos($('busca').value.trim());
@@ -113,8 +117,7 @@ function pintaCatalogo() {
     (!texto || sinAcentos(`${d.titulo} ${d.artista}`).includes(texto)));
   const filtrado = Boolean(texto || artistaElegido || filtro === 'compilaciones');
   const corto = !filtrado && filtro !== 'todo';
-  // En celular van a dos columnas: un disco más para que la última fila quede completa
-  const tope = DISCOS_AL_INICIO + (dosColumnas.matches ? DISCOS_AL_INICIO % 2 : 0);
+  const tope = $('lista').classList.contains('lista') ? DISCOS_EN_LISTA : FILAS_CATALOGO * columnas('lista');
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
   $('lista').innerHTML = visibles.map(d => `${enlace('ficha', urlBandcamp(d.ruta))}>
@@ -152,13 +155,15 @@ $('busca').oninput = () => {
   if (filtro === 'todo') filtro = '';
   pintaCatalogo();
 };
-$('vista').onclick = () => $('vista').setAttribute('aria-pressed', $('lista').classList.toggle('lista'));
+$('vista').onclick = () => {
+  $('vista').setAttribute('aria-pressed', $('lista').classList.toggle('lista'));
+  pintaCatalogo();
+};
 $('mas-discos').onclick = () => {
   const cerrar = filtro === 'todo';
   muestra({ nuevoFiltro: cerrar ? '' : 'todo' });
   if (cerrar) $('catalogo').scrollIntoView();
 };
-dosColumnas.addEventListener('change', pintaCatalogo);
 
 /* ---------- Tienda ---------- */
 let tiendaCompleta = false;
@@ -166,7 +171,11 @@ let tiendaCompleta = false;
 function pintaTienda() {
   const disponibles = productos.filter(p => p.precio);
   const agotados = productos.filter(p => !p.precio);
-  const visibles = tiendaCompleta ? [...disponibles, ...agotados] : disponibles.slice(0, PRODUCTOS_AL_INICIO);
+  const porFila = columnas('productos');
+  const tope = porFila * (porFila === 2 ? FILAS_TIENDA_CELULAR : FILAS_TIENDA);
+  // Si los disponibles no alcanzan para llenar las filas, se completan con agotados
+  const todos = [...disponibles, ...agotados];
+  const visibles = tiendaCompleta ? todos : todos.slice(0, tope);
   $('productos').innerHTML = visibles.map(p => `${enlace(p.precio ? 'ficha' : 'ficha agotado', urlBandcamp(p.ruta))}>
     <img class="foto" src="${p.foto}" width="400" height="400" alt="" loading="lazy">
     <b>${escapa([p.artista, p.titulo].filter(Boolean).join(', '))}</b><span>${escapa(describe(p))}</span></a>`).join('');
@@ -205,3 +214,12 @@ document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a =>
 }));
 
 traduce();
+
+/* ---------- Al cambiar el tamaño de la ventana, las filas se vuelven a completar ---------- */
+const acomodo = { lista: columnas('lista'), productos: columnas('productos') };
+addEventListener('resize', () => {
+  for (const [id, pinta] of [['lista', pintaCatalogo], ['productos', pintaTienda]]) {
+    const ahora = columnas(id);
+    if (ahora !== acomodo[id]) { acomodo[id] = ahora; pinta(); }
+  }
+});

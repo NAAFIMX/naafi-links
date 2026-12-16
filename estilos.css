@@ -153,7 +153,7 @@ nav a { padding-block: 12px; }
 
 .titulo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: clamp(20px, 3vw, 36px); }
 .boton { display: inline-flex; align-items: center; background: var(--fondo); color: var(--tinta); border-color: var(--fondo); }
-#productos { grid-template-columns: repeat(auto-fill, minmax(min(42%, 220px), 1fr)); }
+#productos { grid-template-columns: repeat(auto-fill, minmax(max(min(42%, 220px), 14%), 1fr)); } /* seis columnas como máximo */
 
 /* ---------- Artistas ---------- */
 #nombres { columns: 4 210px; column-gap: 32px; margin-top: 28px; }
