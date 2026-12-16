@@ -72,7 +72,8 @@ header nav{margin-left:auto}
 <style>
 #catalogo{padding-block:clamp(40px,6vw,88px)}
 .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-block:24px 12px}
-#busca{flex:1 1 240px;min-height:48px;padding:0 18px;font:inherit;color:inherit;background:transparent;border:2px solid var(--ink);border-radius:99px}
+#tipos{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 auto}
+#busca{flex:1 1 100%;min-height:48px;padding:0 18px;font:inherit;color:inherit;background:transparent;border:2px solid var(--ink);border-radius:99px}
 #busca::placeholder{color:var(--mid);opacity:1}
 button{font:inherit;font-weight:700;color:inherit;background:transparent;border:2px solid var(--ink);border-radius:99px;min-height:48px;padding:0 18px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -89,7 +90,7 @@ button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 <section id="catalogo" class="in">
 <h2 data-en="Catalog">Catálogo</h2>
 <div class="barra"><input id="busca" type="search" placeholder="Buscar artista o título" aria-label="Buscar artista o título">
-<button id="comp" data-en="Compilations" aria-pressed="false">Compilaciones</button><button id="vista" data-en="List view" aria-pressed="false">Ver como lista</button></div>
+<div id="tipos" role="group"><button data-k="todos" data-en="All">Todos</button><button data-k="lp">LP</button><button data-k="ep">EP</button><button data-k="s" data-en="Singles">Sencillos</button><button data-k="comp" data-en="Compilations">Compilaciones</button></div><button id="vista" data-en="List view" aria-pressed="false">Ver como lista</button></div>
 <div id="cuenta" aria-live="polite"></div>
 <div id="lista"></div>
 <button id="mas" class="mas"></button>
@@ -128,133 +129,133 @@ footer small{display:block;margin-top:28px;font-size:14px;color:var(--mid)}
 
 <script>
 {
-// título | artista | enlace (subdominio/tipo/slug). Orden de Bandcamp. Para agregar un lanzamiento, suma una línea arriba.
-const D=`Running / Supa Cheeks|OMAAR|omaarmusic/album/running-supa-cheeks
-Tribal 2014|N.A.A.F.I|naafi/album/tribal-2014
-Atrabancado|DNZA, Undrwght & Entrañas|dnza/album/atrabancado
-Loss Index|Imaabs & Other Islands|imaabs/album/loss-index
-Driving Force|WRACK|wrack90/album/driving-force
-Cascabel|Marc Homer|marchomer/track/cascabel-2
-Insurgencia|Nene Moné|nenemone/album/insurgencia
-Se Picó|Cucarazha|cucarazha/track/se-pic
-NXE 2|Endgame & Dj Narciso|endgamexo/album/nxe-2
-Veneno|Haro|iamharo/album/veneno
-PIRATA 7|N.A.A.F.I|naafi/album/pirata-7
-Ravengue|Keynoise|keynoise/album/ravengue
-SE LO WA METER|Three Corners|three33corners/track/se-lo-wa-meter
-Sclera|Manuka Honey & T.NO|manuka-honey/track/sclera
-Visions|BJF|djbjf/album/visions
-Epic & Ella Quiere Party|DJMouse & Alan Rosales|alanrosales/album/epic-ella-quiere-party
-Potpourri|Debit|yourdebit/album/potpourri
-Kunuku|Candy Coup|candycoup/album/kunuku
-TVNKVNTVN|Amantra, Genosidra|amantra1/album/tvnkvntvn
-Tábano|LAO|laolaolao/track/t-bano
-Soraya|Elika & Keynoise|elikair/album/soraya
-Mechabatuca|Eisebelle|eisebelle/album/mechabatuca
-Lotus Chasm & Tanaka|Sonia Calico & WRACK|wrack90/album/lotus-chasm-tanaka
-Camomila|Lupone|lupone/track/camomila
-VAI DJ + FORTY|Clementaum|clementaum/album/vai-dj-forty
-TRIBAL 2025|N.A.A.F.I|naafi/album/tribal-2025
-NAAFI.zip 2025|N.A.A.F.I|naafi/album/naafi-zip-2025
-Rituales|Tufi|tufi/album/rituales
-Abismo|Clap Freckles|clapfreckles/track/abismo
-En El Fondo Hay asiento|Entrañas & Zunfo|entranas/track/en-el-fondo-hay-asiento
-Ce Eh|jtamul|jtamulmusic/album/ce-eh
-Na Pista|King Kami|kingkami01/track/na-pista
-Hotwire|J. Córdova|jcordova/album/hotwire
-Kaosmetrik|fransia 98|fransia98/album/kaosmetrik
-Negdedunn - Mizik pou la Klib|Negdedunn|negdedunn/track/negdedunn-mizik-pou-la-klib
-SUPE|WRACK|wrack90/album/supe
-Laser Donker|DNZA|dnza/track/laser-donker
-LUXURIA|FLOR2K & XXVENECO|flor2k/track/luxuria
-Sin Afuera|Imaabs & Other Islands|imaabs/album/sin-afuera
-Memory Index 3035|Microhm|microhm/track/memory-index-3035
-Senssorial|Freebot|freebot/album/senssorial
-CHAMA|TRA FO|tra-fo/album/chama
-Gashadokuro|Candy Coup|candycoup/track/gashadokuro
-Altar|Zutzut|zutzut/album/altar
-CRIMINALA NEKIUCHEK|Goro|goro108/track/criminala-nekiuchek
-Zozobra|Loe|loebeats/album/zozobra
-Furia Bajío|Ruido con H|ruidoconh/track/furia-baj-o-2
-BALKAN PRINCE CHRONICLES VOL. 2|Goro|goro108/album/balkan-prince-chronicles-vol-2
-El Infierno|Dj Fucci & Jensen Interceptor|djfucci/album/el-infierno
-Fragments|Blck Mamba|blckmamba/album/fragments
-BADDDMANNN|WOST & Pedro Da Linha|wostmusic/track/badddmannn
-Kings|OMAAR|omaarmusic/album/kings
-Ceiba|juanny|dj-juanny/track/ceiba
-Elixyr|Tatyana Jane|tatyanajane/album/elixyr
-Tehuacán|El Chico Callado|elchicocallado/track/tehuac-n
-Surge|MALO2K|malo2k/album/surge
-BUZZBUZZ|WRACK|wrack90/track/buzzbuzz
-Sinais Remixes|Bianca Oblivion & ONHELL|biancaoblivion/album/sinais-remixes
-Sinais (The Glitch Mob Remix)|Bianca Oblivion & ONHELL|biancaoblivion/track/sinais-the-glitch-mob-remix
-Chapultepec|LAO|laolaolao/album/chapultepec
-Badda (Sinais VIP)|Bianca Oblivion|biancaoblivion/track/badda-sinais-vip
-NAAFI.zip|N.A.A.F.I|naafi/album/naafi-zip
-Santo Tambor|Nico|nicodf/track/santo-tambor
-Sobrio|Isaac Soto|isaacsotomusic/album/sobrio
-FRESEO|Dj Fucci|djfucci/track/freseo
-Ñañaras|Loe|naafi/track/a-aras
-PIRATA 666|V/A|naafi/album/pirata-666
-Desgarradura|Abssys|abssys/album/desgarradura
-Tinker|WRACK|wrack90/album/tinker
-Sinais|Bianca Oblivion & ONHELL|biancaoblivion/track/sinais
-Costa Brava|Imaabs & Merca Bae|imaabs/album/costa-brava
-Milpa|Dj Fucci|djfucci/album/milpa
-Formato Funky|OMAAR & Cid Rim|omaarmusic/track/formato-funky
-Sendero|LAO|laolaolao/album/sendero-2
-HA DA HE HE|Dj Babatr|djbabatr/track/ha-da-he-he
-El fin de un mundo en común|Crisis|cr1s1s666/album/el-fin-de-un-mundo-en-com-n
-Si|Nico|nicodf/album/si
-Guacamaya|LAO & Dj Fucci|laolaolao/track/guacamaya
-Pesadillas y caramelos|Moro la Flor|morolaflor/album/pesadillas-y-caramelos
-Marcha|OMAAR|omaarmusic/album/marcha
-MERDEKA|Animistic Beliefs|animisticbeliefs/album/merdeka
-Vestigio|El Irreal Veintiuno|elirrealveintiuno/album/vestigio
-PIRATA 5|V/A|naafi/album/pirata-5
-Stamina|Bapari|bapari/album/stamina
-Desire Path|Lila Tirando a Violeta|naafi/album/desire-path
-Fauna|Dj Fucci|djfucci/album/fauna
-SUCHITOTO|juanny|dj-juanny/album/suchitoto
-A Time To Die|Angel-Ho|angelho/album/a-time-to-die
-Descifrar|Imaabs|imaabs/album/descifrar-2
-Industrial Princess|Manuka Honey|manuka-honey/album/industrial-princess
-Drum Temple|OMAAR|omaarmusic/album/drum-temple
-GET FREE|TYGAPAW|tygapaw/album/get-free
-Fiebre|DNGDNGDNG / Dengue Dengue Dengue|denguedenguedengue/album/fiebre
-Seguridad|Gaika|gaika/album/seguridad
-Aguacero|Nick León|nicknoexit/album/aguacero
-NAAFI X|V/A|naafi/album/naafi-x
-Tierra del Fuego|TAYHANA|tayhana/album/tierra-del-fuego
-Despertar 醒|WRACK|wrack90/album/despertar
-SYSTEM|Debit|yourdebit/album/system
-fake dói|LAO|laolaolao/track/fake-d-i
-Turbio|Wasted Fates|wastedfates/album/turbio
-Solo|LAO|laolaolao/track/solo
-Time to Waste ft. Bclip|LAO|laolaolao/track/time-to-waste-ft-bclip
-Vs|Defensa|naafi/album/vs
-Testigo|Lechuga Zafiro|lechugazafiro/album/testigo
-La Siniestra Extravagancia / Político Pobre|Espectro Caudillo|naafi/album/la-siniestra-extravagancia-pol-tico-pobre
-Mundialero|Wasted Fates|wastedfates/album/mundialero
-Animus|Debit|yourdebit/album/animus
-TOTOTO RMXS|MC Bin Laden|naafi/album/tototo-rmxs
-Progressive Tribes|OMAAR|omaarmusic/album/progressive-tribes
-Tototo|MC Bin Laden|naafi/album/tototo
-PIRATA 4|N.A.A.F.I|naafi/album/pirata-4-2
-TRÅ|Füete Billete|naafi/album/tr
-#Geminiss|Smurphy|naafi/album/geminiss
-Catedral|LAO|laolaolao/album/catedral
-Distancia|Imaabs|imaabs/album/distancia
-Extravío|Imaabs|imaabs/album/extrav-o
-GTR|OMAAR|omaarmusic/album/gtr
-NO!|OMAAR|omaarmusic/album/no
-La Devoración|Kali Mutsa & Imaabs|naafi/album/la-devoraci-n
-NAAFI 2.0|V/A|naafi/album/naafi-20
-Perfil|LAO|laolaolao/album/perfil
-Placas|Zutzut|zutzut/album/placas
-PIRATA 3|N.A.A.F.I|naafi/album/pirata-3
-PIRATA 2|N.A.A.F.I|naafi/album/pirata-2
-PIRATA|N.A.A.F.I|naafi/album/pirata`.split('\n').map(l=>{const [t,a,u]=l.split('|'),i=u.indexOf('/');return{t,a,va:a==='V/A'||a==='N.A.A.F.I',url:`https://${u.slice(0,i)}.bandcamp.com${u.slice(i)}`}});
+// título | artista | enlace (subdominio/tipo/slug) | formato: s = sencillo (1 a 3 pistas), ep (4 a 6), lp (7 o más), comp = compilación. Orden de Bandcamp. Para agregar un lanzamiento, suma una línea arriba.
+const D=`Running / Supa Cheeks|OMAAR|omaarmusic/album/running-supa-cheeks|s
+Tribal 2014|N.A.A.F.I|naafi/album/tribal-2014|comp
+Atrabancado|DNZA, Undrwght & Entrañas|dnza/album/atrabancado|ep
+Loss Index|Imaabs & Other Islands|imaabs/album/loss-index|lp
+Driving Force|WRACK|wrack90/album/driving-force|ep
+Cascabel|Marc Homer|marchomer/track/cascabel-2|s
+Insurgencia|Nene Moné|nenemone/album/insurgencia|ep
+Se Picó|Cucarazha|cucarazha/track/se-pic|s
+NXE 2|Endgame & Dj Narciso|endgamexo/album/nxe-2|ep
+Veneno|Haro|iamharo/album/veneno|ep
+PIRATA 7|N.A.A.F.I|naafi/album/pirata-7|comp
+Ravengue|Keynoise|keynoise/album/ravengue|s
+SE LO WA METER|Three Corners|three33corners/track/se-lo-wa-meter|s
+Sclera|Manuka Honey & T.NO|manuka-honey/track/sclera|s
+Visions|BJF|djbjf/album/visions|ep
+Epic & Ella Quiere Party|DJMouse & Alan Rosales|alanrosales/album/epic-ella-quiere-party|s
+Potpourri|Debit|yourdebit/album/potpourri|lp
+Kunuku|Candy Coup|candycoup/album/kunuku|ep
+TVNKVNTVN|Amantra, Genosidra|amantra1/album/tvnkvntvn|ep
+Tábano|LAO|laolaolao/track/t-bano|s
+Soraya|Elika & Keynoise|elikair/album/soraya|s
+Mechabatuca|Eisebelle|eisebelle/album/mechabatuca|ep
+Lotus Chasm & Tanaka|Sonia Calico & WRACK|wrack90/album/lotus-chasm-tanaka|s
+Camomila|Lupone|lupone/track/camomila|s
+VAI DJ + FORTY|Clementaum|clementaum/album/vai-dj-forty|s
+TRIBAL 2025|N.A.A.F.I|naafi/album/tribal-2025|comp
+NAAFI.zip 2025|N.A.A.F.I|naafi/album/naafi-zip-2025|comp
+Rituales|Tufi|tufi/album/rituales|ep
+Abismo|Clap Freckles|clapfreckles/track/abismo|s
+En El Fondo Hay asiento|Entrañas & Zunfo|entranas/track/en-el-fondo-hay-asiento|s
+Ce Eh|jtamul|jtamulmusic/album/ce-eh|ep
+Na Pista|King Kami|kingkami01/track/na-pista|s
+Hotwire|J. Córdova|jcordova/album/hotwire|ep
+Kaosmetrik|fransia 98|fransia98/album/kaosmetrik|ep
+Negdedunn - Mizik pou la Klib|Negdedunn|negdedunn/track/negdedunn-mizik-pou-la-klib|s
+SUPE|WRACK|wrack90/album/supe|ep
+Laser Donker|DNZA|dnza/track/laser-donker|s
+LUXURIA|FLOR2K & XXVENECO|flor2k/track/luxuria|s
+Sin Afuera|Imaabs & Other Islands|imaabs/album/sin-afuera|ep
+Memory Index 3035|Microhm|microhm/track/memory-index-3035|s
+Senssorial|Freebot|freebot/album/senssorial|ep
+CHAMA|TRA FO|tra-fo/album/chama|ep
+Gashadokuro|Candy Coup|candycoup/track/gashadokuro|s
+Altar|Zutzut|zutzut/album/altar|ep
+CRIMINALA NEKIUCHEK|Goro|goro108/track/criminala-nekiuchek|s
+Zozobra|Loe|loebeats/album/zozobra|ep
+Furia Bajío|Ruido con H|ruidoconh/track/furia-baj-o-2|s
+BALKAN PRINCE CHRONICLES VOL. 2|Goro|goro108/album/balkan-prince-chronicles-vol-2|ep
+El Infierno|Dj Fucci & Jensen Interceptor|djfucci/album/el-infierno|ep
+Fragments|Blck Mamba|blckmamba/album/fragments|ep
+BADDDMANNN|WOST & Pedro Da Linha|wostmusic/track/badddmannn|s
+Kings|OMAAR|omaarmusic/album/kings|ep
+Ceiba|juanny|dj-juanny/track/ceiba|s
+Elixyr|Tatyana Jane|tatyanajane/album/elixyr|ep
+Tehuacán|El Chico Callado|elchicocallado/track/tehuac-n|s
+Surge|MALO2K|malo2k/album/surge|ep
+BUZZBUZZ|WRACK|wrack90/track/buzzbuzz|s
+Sinais Remixes|Bianca Oblivion & ONHELL|biancaoblivion/album/sinais-remixes|ep
+Sinais (The Glitch Mob Remix)|Bianca Oblivion & ONHELL|biancaoblivion/track/sinais-the-glitch-mob-remix|s
+Chapultepec|LAO|laolaolao/album/chapultepec|lp
+Badda (Sinais VIP)|Bianca Oblivion|biancaoblivion/track/badda-sinais-vip|s
+NAAFI.zip|N.A.A.F.I|naafi/album/naafi-zip|comp
+Santo Tambor|Nico|nicodf/track/santo-tambor|s
+Sobrio|Isaac Soto|isaacsotomusic/album/sobrio|ep
+FRESEO|Dj Fucci|djfucci/track/freseo|s
+Ñañaras|Loe|naafi/track/a-aras|s
+PIRATA 666|V/A|naafi/album/pirata-666|comp
+Desgarradura|Abssys|abssys/album/desgarradura|ep
+Tinker|WRACK|wrack90/album/tinker|lp
+Sinais|Bianca Oblivion & ONHELL|biancaoblivion/track/sinais|s
+Costa Brava|Imaabs & Merca Bae|imaabs/album/costa-brava|s
+Milpa|Dj Fucci|djfucci/album/milpa|ep
+Formato Funky|OMAAR & Cid Rim|omaarmusic/track/formato-funky|s
+Sendero|LAO|laolaolao/album/sendero-2|ep
+HA DA HE HE|Dj Babatr|djbabatr/track/ha-da-he-he|s
+El fin de un mundo en común|Crisis|cr1s1s666/album/el-fin-de-un-mundo-en-com-n|ep
+Si|Nico|nicodf/album/si|ep
+Guacamaya|LAO & Dj Fucci|laolaolao/track/guacamaya|s
+Pesadillas y caramelos|Moro la Flor|morolaflor/album/pesadillas-y-caramelos|ep
+Marcha|OMAAR|omaarmusic/album/marcha|ep
+MERDEKA|Animistic Beliefs|animisticbeliefs/album/merdeka|lp
+Vestigio|El Irreal Veintiuno|elirrealveintiuno/album/vestigio|ep
+PIRATA 5|V/A|naafi/album/pirata-5|comp
+Stamina|Bapari|bapari/album/stamina|ep
+Desire Path|Lila Tirando a Violeta|naafi/album/desire-path|lp
+Fauna|Dj Fucci|djfucci/album/fauna|ep
+SUCHITOTO|juanny|dj-juanny/album/suchitoto|ep
+A Time To Die|Angel-Ho|angelho/album/a-time-to-die|lp
+Descifrar|Imaabs|imaabs/album/descifrar-2|lp
+Industrial Princess|Manuka Honey|manuka-honey/album/industrial-princess|ep
+Drum Temple|OMAAR|omaarmusic/album/drum-temple|lp
+GET FREE|TYGAPAW|tygapaw/album/get-free|lp
+Fiebre|DNGDNGDNG / Dengue Dengue Dengue|denguedenguedengue/album/fiebre|lp
+Seguridad|Gaika|gaika/album/seguridad|lp
+Aguacero|Nick León|nicknoexit/album/aguacero|lp
+NAAFI X|V/A|naafi/album/naafi-x|comp
+Tierra del Fuego|TAYHANA|tayhana/album/tierra-del-fuego|lp
+Despertar 醒|WRACK|wrack90/album/despertar|ep
+SYSTEM|Debit|yourdebit/album/system|ep
+fake dói|LAO|laolaolao/track/fake-d-i|s
+Turbio|Wasted Fates|wastedfates/album/turbio|lp
+Solo|LAO|laolaolao/track/solo|s
+Time to Waste ft. Bclip|LAO|laolaolao/track/time-to-waste-ft-bclip|s
+Vs|Defensa|naafi/album/vs|lp
+Testigo|Lechuga Zafiro|lechugazafiro/album/testigo|ep
+La Siniestra Extravagancia / Político Pobre|Espectro Caudillo|naafi/album/la-siniestra-extravagancia-pol-tico-pobre|s
+Mundialero|Wasted Fates|wastedfates/album/mundialero|ep
+Animus|Debit|yourdebit/album/animus|lp
+TOTOTO RMXS|MC Bin Laden|naafi/album/tototo-rmxs|ep
+Progressive Tribes|OMAAR|omaarmusic/album/progressive-tribes|lp
+Tototo|MC Bin Laden|naafi/album/tototo|s
+PIRATA 4|N.A.A.F.I|naafi/album/pirata-4-2|comp
+TRÅ|Füete Billete|naafi/album/tr|s
+#Geminiss|Smurphy|naafi/album/geminiss|ep
+Catedral|LAO|laolaolao/album/catedral|ep
+Distancia|Imaabs|imaabs/album/distancia|ep
+Extravío|Imaabs|imaabs/album/extrav-o|s
+GTR|OMAAR|omaarmusic/album/gtr|s
+NO!|OMAAR|omaarmusic/album/no|ep
+La Devoración|Kali Mutsa & Imaabs|naafi/album/la-devoraci-n|ep
+NAAFI 2.0|V/A|naafi/album/naafi-20|comp
+Perfil|LAO|laolaolao/album/perfil|ep
+Placas|Zutzut|zutzut/album/placas|ep
+PIRATA 3|N.A.A.F.I|naafi/album/pirata-3|comp
+PIRATA 2|N.A.A.F.I|naafi/album/pirata-2|comp
+PIRATA|N.A.A.F.I|naafi/album/pirata|comp`.split('\n').map(l=>{const [t,a,u,k]=l.split('|'),i=u.indexOf('/');return{t,a,k,va:a==='V/A'||a==='N.A.A.F.I',url:`https://${u.slice(0,i)}.bandcamp.com${u.slice(i)}`}});
 const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const llano=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 
@@ -282,22 +283,23 @@ $('pista').onkeydown=e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(k){e.prev
 let en=false;try{en=localStorage.getItem('naafi-idioma')==='en'}catch(e){}
 const T=(a,b)=>en?b:a;
 const TOPE=15,TOPE_TIENDA=10; // cuántos se ven al entrar
-let solo=false,quien='',abierto=false;
+let tipo='',quien=''; // tipo: '' = vista corta, 'todos', 'lp', 'ep', 's' o 'comp'
 const partes=a=>a.split(/ & |, /);
 function pinta(){
- const q=llano($('busca').value.trim()),L=D.filter(d=>(!solo||d.va)&&(!quien||partes(d.a).includes(quien))&&(!q||llano(d.t+' '+d.a).includes(q)));
- const hay=q||solo||quien,corto=!hay&&!abierto,S=corto?L.slice(0,TOPE):L;
+ const q=llano($('busca').value.trim()),L=D.filter(d=>(!tipo||tipo==='todos'||d.k===tipo)&&(!quien||partes(d.a).includes(quien))&&(!q||llano(d.t+' '+d.a).includes(q)));
+ const abierto=tipo==='todos',hay=q||quien||(tipo&&!abierto),corto=!hay&&!abierto,S=corto?L.slice(0,TOPE):L;
  $('lista').innerHTML=S.map(d=>`<a class="disco" href="${d.url}">${d.s}<b>${esc(d.t)}</b><span>${esc(d.a)}</span></a>`).join('');
 
  $('mas').hidden=!!hay;$('mas').textContent=abierto?T('Ver menos','Show less'):T('Ver los '+D.length+' lanzamientos','Show all '+D.length+' releases');
  $('cuenta').innerHTML=`<span>${L.length?(corto?TOPE+T(' de ',' of '):'')+L.length+(L.length===1?T(' lanzamiento',' release'):T(' lanzamientos',' releases')):T('Nada con esa búsqueda','No results')}${quien?T(' de ',' by ')+esc(quien):''}</span>${hay?'<button id="todo">'+T('Ver todo','Show all')+'</button>':''}`;
- if(hay)$('todo').onclick=limpia}
-$('mas').onclick=()=>{abierto=!abierto;pinta();if(!abierto)$('catalogo').scrollIntoView()};
-function limpia(){abierto=false;solo=false;quien='';$('busca').value='';$('comp').setAttribute('aria-pressed',false);pinta()}
+ if(hay)$('todo').onclick=()=>{limpia();tipo='todos';pinta()};
+ document.querySelectorAll('#tipos button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===tipo))}
+$('mas').onclick=()=>{tipo=tipo?'':'todos';pinta();if(!tipo)$('catalogo').scrollIntoView()};
+function limpia(){tipo='';quien='';$('busca').value='';pinta()}
 // Logo y Catálogo: regresan a la página completa, sin filtros
 document.querySelectorAll('a[href="#inicio"],a[href="#catalogo"]').forEach(a=>a.addEventListener('click',()=>{va(0);todos=false;vende();$('lista').classList.remove('filas');$('vista').setAttribute('aria-pressed',false);limpia()}));
-$('busca').oninput=()=>{quien='';pinta()};
-$('comp').onclick=e=>{solo=!solo;quien='';e.currentTarget.setAttribute('aria-pressed',solo);pinta()};
+$('busca').oninput=()=>{quien='';if(tipo==='todos')tipo='';pinta()};
+$('tipos').onclick=e=>{const k=e.target.dataset.k;if(!k)return;if(k==='todos')limpia();tipo=k;pinta()};
 $('vista').onclick=e=>e.currentTarget.setAttribute('aria-pressed',$('lista').classList.toggle('filas'));
 pinta();
 
@@ -343,7 +345,7 @@ $('agot').onclick=()=>{todos=!todos;vende();if(!todos)$('tienda').scrollIntoView
 // Artistas
 const N={};D.filter(d=>!d.va).forEach(d=>partes(d.a).forEach(p=>N[p]=(N[p]||0)+1));
 $('nombres').innerHTML=Object.keys(N).sort((a,b)=>a.localeCompare(b,'es',{sensitivity:'base'})).map(a=>`<button data-a="${esc(a)}">${esc(a)}<span>${N[a]}</span></button>`).join('');
-$('nombres').onclick=e=>{const b=e.target.closest('button');if(!b)return;quien=b.dataset.a;solo=false;$('busca').value='';$('comp').setAttribute('aria-pressed',false);pinta();$('catalogo').scrollIntoView()};
+$('nombres').onclick=e=>{const b=e.target.closest('button');if(!b)return;quien=b.dataset.a;tipo='';$('busca').value='';pinta();$('catalogo').scrollIntoView()};
 
 // Idioma: cada texto fijo lleva su versión en inglés en data-en
 function traduce(){
