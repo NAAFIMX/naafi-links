@@ -108,8 +108,8 @@ const say=t=>{$('msg').textContent=t},stat=t=>{$('stat').textContent=t};
 function draw(){sh.innerHTML=`<style>${CSS}</style>`+page(cur,covs.get(id),links(cur));{const c=sh.querySelector('img,.no');c.style.cursor='pointer';c.title='Arrastra o toca para cambiar la portada';c.onclick=()=>$('file').click();if(c.className==='no'){c.style.cssText+=';display:grid;place-items:center;text-align:center;padding:20px;font-weight:700;font-size:21px';c.textContent='Arrastra aquí la portada, o toca para elegirla'}else{const q=el('button',{type:'button',textContent:'×',title:'Quitar portada',onclick:unCov});q.setAttribute('aria-label','Quitar portada');q.style.cssText='position:absolute;top:10px;right:10px;width:44px;height:44px;border:2px solid #000;background:#fff;color:#000;font:700 26px/1 Simplex,system-ui,sans-serif;cursor:pointer;padding:0';sh.append(q)}}
   const w=[];if(!covs.get(id))w.push('la portada');if(!cur.title.trim())w.push('el título');
   if(cur.rows.some(x=>url(x.out)===null))w.push('corregir los links marcados');
-  $('sl').textContent=short(id,cur);$('op').hidden=!short(id,cur);if(short(id,cur))$('op').href=short(id,cur);
-  {const u=short(id,cur),p=pub.get(id);$('cl').textContent=u?'Copiar link':going(id)?'Creando link…':'Aún sin link';$('cl').style.opacity=u?'':'.55';if(!u&&p&&p.state==='error'&&p.note)w.push('crear el link, porque falló: '+p.note)}
+  $('sl').textContent=going(id)?'':short(id,cur);$('op').hidden=!short(id,cur);if(short(id,cur))$('op').href=short(id,cur);
+  {const u=short(id,cur),p=pub.get(id);const b=going(id);$('cl').textContent=b?'Publicando…':u?'Copiar link':'Aún sin link';$('cl').style.opacity=u&&!b?'':'.55';if(b)$('op').hidden=true;if(!u&&p&&p.state==='error'&&p.note)w.push('crear el link, porque falló: '+p.note)}
   $('warn').textContent=w.length?'Falta: '+w.join('; ')+'.':'';paint();olds()}
 function list(){const n=$('list');cards();n.replaceChildren(...[...all].sort((a,b)=>(b[1].date||'9999').localeCompare(a[1].date||'9999')||(b[1].at||0)-(a[1].at||0)).map(([k,r])=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',k===id);b.append(r.title||'Sin título');const s=document.createElement('small');s.textContent=[r.cat,(r.date||'').slice(0,4),drafts.has(k)?'Sin guardar':''].filter(Boolean).join(', ');b.append(s);b.onclick=()=>open(k);return b}))}
 const clip=async(t,m,b)=>{const ok=await copy(t);$('lm').textContent=ok?m:'No se pudo copiar.';if(b&&ok){const o=b.textContent;b.textContent='Copiado';setTimeout(()=>b.textContent=o,1600)}};
@@ -120,7 +120,7 @@ function cards(){if(!lib)return;const q=norm($('q').value),o=$('so').value;
   $('lm').textContent=L.length?L.length+(L.length===1?' lanzamiento':' lanzamientos'):q?'Nada coincide con la búsqueda.':'Aún no hay lanzamientos. Toca Nuevo para empezar.';
   $('cards').replaceChildren(...L.map(([k,r])=>{const R=r.rows.filter(x=>link(x)),P=short(k,r),im=/^data:image\//.test(r.th||'')?r.th:coverOf(r);
     const b=el('button',{type:'button',onclick:()=>{show(false);open(k)}},im?el('img',{src:im,alt:'',loading:'lazy'}):el('i'),el('b',{textContent:r.title||'Sin título',title:r.title||''}),el('span',{textContent:r.artists||'Sin artistas',title:r.artists||''}),el('span',{textContent:[r.cat,(r.date||'').slice(0,4)].filter(Boolean).join(', ')||'Sin catálogo'}));
-    const c=el('button',{type:'button',className:'k',textContent:P?'Copiar link':going(k)?'Creando link…':'Aún sin link',style:P?'':'opacity:.55',onclick:()=>{if(P)clip(P,'Copiado: '+P,c);else if(going(k))$('lm').textContent='El link de '+r.title+' se está creando. Tarda unos minutos.';else if(saved.has(k)&&!drafts.has(k))publish(k);else $('lm').textContent=NOP}});
+    const c=el('button',{type:'button',className:'k',textContent:going(k)?'Publicando…':P?'Copiar link':'Aún sin link',style:P&&!going(k)?'':'opacity:.55',onclick:()=>{if(P&&!going(k))clip(P,'Copiado: '+P,c);else if(going(k))$('lm').textContent='El link de '+r.title+' se está publicando. Tarda de 1 a 3 minutos.';else $('lm').textContent=NOP}});
     const g=el('button',{type:'button',className:'k on',textContent:'Guardar',hidden:!drafts.has(k),onclick:async()=>{g.textContent='Guardando…';const ok=await save(k);if(!ok)$('lm').textContent='No se pudo guardar.'}});const d=el('details',{},el('summary',{textContent:R.length+(R.length===1?' plataforma':' plataformas')}),...R.map(x=>el('button',{type:'button',textContent:'Copiar '+x.n,onclick:()=>clip(link(x),'Copiado: '+x.n+' de '+r.title)})),...(R.length?[el('button',{type:'button',textContent:'Copiar todos',onclick:()=>clip([r.title+' - '+r.artists,...(P?[P]:[]),...R.map(x=>x.n+': '+link(x))].join('\n'),'Copiados los links de '+r.title)})]:[]));
     let sure=false;const z=el('button',{type:'button',textContent:'Borrar',style:'border:0;width:100%;font-weight:400;font-size:15px;text-decoration:underline',onclick:()=>{if(!sure){sure=true;z.textContent='¿Seguro? Toca otra vez';setTimeout(()=>{sure=false;z.textContent='Borrar'},4000);return}remove(k)}});return el('div',{className:'c'},b,d,g,c,z)}))}
 function show(v){lib=v;$('lib').hidden=!v;$('ed').hidden=v;$('lb').setAttribute('aria-pressed',v);if(v)cards();else paint();scrollTo(0,0)}
@@ -146,7 +146,7 @@ function touch(){if(!drafts.has(id))bp.set(id,saved.get(id)?.page||'');drafts.se
 /* Guarda directo en el repositorio de naafi.mx con la clave de GitHub de quien lo usa */
 const API='https://api.github.com/repos/NAAFIMX/naafi-links',SITE='https://naafi.mx',CATF='generador/catalogo.json';
 let key='';try{key=localStorage.getItem('naafi-clave')||''}catch{}
-const going=()=>false,pub=new Map();
+const wait=new Set(),going=k=>wait.has(k),pub=new Map();
 const slugOf=r=>{const m=/^https:\/\/naafi\.mx\/([a-z0-9-]+)\/?$/.exec(r.page||'');return m?m[1]:nz(r.title).replace(/ /g,'-').slice(0,50)||'lanzamiento'};
 const coverOf=r=>r&&r.cover?r.cover+'?v='+(r.up||0):'';
 async function gh(p,body,method){const r=await fetch(API+p,{method:method||(body?'POST':'GET'),cache:'no-store',headers:{Accept:'application/vnd.github+json',...(key?{Authorization:'Bearer '+key}:{})},body:body?JSON.stringify(body):undefined});if(!r.ok){const e=new Error('GitHub '+r.status);e.status=r.status;throw e}return r.json()}
@@ -168,7 +168,10 @@ function inList(l,r,slug,w){const li=`<li><a href="../${slug}/"><img src="../${s
 function why(e){return e.status===401?'La clave no sirve o ya venció. Pon una nueva.':e.status===403||e.status===404?'Esta clave no tiene permiso para guardar en naafi-links.':e.status?'GitHub no respondió bien ('+e.status+'). Prueba otra vez en un minuto.':'No hay conexión con GitHub. Revisa tu internet y prueba otra vez.'}
 const tellK=(k,t)=>{if(k===id&&!lib)say(t);else $('lm').textContent=t};
 /* GitHub tarda de 1 a 3 minutos en poner la página en línea */
-async function live(k,r){for(let i=0;i<40;i++){await new Promise(x=>setTimeout(x,9000));try{const t=await(await fetch('/'+slugOf(r)+'/?'+Date.now(),{cache:'no-store'})).text();if(t.includes(`name="naafi-at" content="${+r.up}"`))return tellK(k,'Listo: '+r.page.replace('https://','')+' ya abre.')}catch{}}tellK(k,'El link de '+r.title+' está tardando más de lo normal en abrir. Prueba en unos minutos.')}
+const open1=k=>{wait.delete(k);if(k===id)draw();cards()};
+async function live(k,r){wait.add(k);if(k===id)draw();cards();for(let i=0;i<40;i++){await new Promise(x=>setTimeout(x,9000));try{const t=await(await fetch('/'+slugOf(r)+'/?'+Date.now(),{cache:'no-store'})).text();if(t.includes(`name="naafi-at" content="${+r.up}"`)){if((all.get(k)||{}).up===r.up){open1(k);tellK(k,'Listo: '+r.page.replace('https://','')+' ya abre. Puedes copiar el link.')}return}}catch{}if((all.get(k)||{}).up!==r.up)return}open1(k);tellK(k,'El link de '+r.title+' está tardando más de lo normal en abrir. Prueba en unos minutos.')}
+/* página que ya existía: su link sigue sirviendo mientras se actualiza */
+async function live2(k,r){for(let i=0;i<30;i++){await new Promise(x=>setTimeout(x,9000));if((all.get(k)||{}).up!==r.up)return;try{const t=await(await fetch('/'+slugOf(r)+'/?'+Date.now(),{cache:'no-store'})).text();if(t.includes(`name="naafi-at" content="${+r.up}"`))return tellK(k,'Listo: los cambios ya se ven en '+r.page.replace('https://','')+'.')}catch{}}}
 const saving=new Set();
 async function save(k){const d=drafts.get(k);if(!d||saving.has(k))return false;if(!key){askKey(()=>save(k));return false}
   const v=cl1(d),was=JSON.stringify(v),newC=covD.has(k),cv=covD.get(k),has=newC?!!cv:!!v.cover;v.up=Date.now();delete v.th;
@@ -187,10 +190,10 @@ async function save(k){const d=drafts.get(k);if(!d||saving.has(k))return false;i
       else if(jpg){out[keep]={b64:jpg.split(',')[1]};out[keep.replace('.jpg','.png')]={b64:ic};v.cover='/'+keep}else if(newC)v.cover='';
       cat.releases[k]=v;return out},(w.length?'Guarda ':'Multi link de ')+(v.title||'un lanzamiento'))}
   catch(e){saving.delete(k);if(k===id)paint();tellK(k,'No se guardó. '+(e.message==='Falta la portada'?'Vuelve a poner la portada.':why(e))+' Tus cambios siguen aquí.');if([401,403,404].includes(e.status)&&e.status)askKey();return false}
-  saving.delete(k);saved.set(k,v);if(newC&&covD.get(k)===cv)covD.delete(k);const now=drafts.get(k);
+  const old=!!(saved.get(k)||{}).page&&!wait.has(k);saving.delete(k);saved.set(k,v);if(newC&&covD.get(k)===cv)covD.delete(k);const now=drafts.get(k);
   if(now&&JSON.stringify(now)===was){drafts.delete(k);if(k===id){delete cur.th;Object.assign(cur,{page:v.page,pages:v.pages,cover:v.cover,up:v.up,cw:v.cw});all.set(k,cur);$('page').value=cur.page||''}else all.set(k,cl1(v))}else{if(now){now.page=v.page;now.pages=v.pages;now.cover=v.cover}bp.set(k,v.page||'')}
   if(k===id)draw();list();
-  if(w.length)tellK(k,'Guardado. Para crear su link falta '+w.join(' y ')+'.');else{tellK(k,'Guardado. Ya puedes copiar el link; abre en 1 a 3 minutos.');live(k,v)}return true}
+  if(w.length)tellK(k,'Guardado. Para crear su link falta '+w.join(' y ')+'.');else{tellK(k,old?'Guardado. Los cambios se ven en 1 a 3 minutos.':'Guardado. Publicando su página; tarda de 1 a 3 minutos. Te aviso aquí cuando abra.');if(old)live2(k,v);else live(k,v)}return true}
 $('sv').onclick=()=>save(id);
 addEventListener('beforeunload',e=>{if(drafts.size){e.preventDefault();e.returnValue=''}});
 async function add(r,cov,t){const k=crypto.randomUUID();all.set(k,r);if(cov){covs.set(k,cov);covD.set(k,cov)}await open(k);if(t)touch();$('qs').focus({preventScroll:true})}
@@ -247,7 +250,7 @@ const short=(k,r)=>url(r.page)||'';
 window.naafiPage=()=>html(cur,covs.get(id));
 const NOP='No se copió nada: este lanzamiento todavía no está publicado. Dale a Guardar y su link se crea solo.';
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch{}const x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.append(x);x.select();let ok=false;try{ok=document.execCommand('copy')}catch{}x.remove();return ok}
-$('cl').onclick=async()=>{const u=short(id,cur);if(!u){if(going(id))return say('Su link se está creando. Aparece aquí en unos minutos.');if(saved.has(id)&&!drafts.has(id))return publish(id);return say(NOP)}say(await copy(u)?'Link copiado.':'No se pudo copiar. Selecciónalo arriba.')};
+$('cl').onclick=async()=>{const u=short(id,cur);if(going(id))return say('Todavía se está publicando. En cuanto abra, aquí puedes copiar el link.');if(!u)return say(NOP);say(await copy(u)?'Link copiado.':'No se pudo copiar. Selecciónalo arriba.')};
 document.fonts.load('700 100px Simplex').then(()=>cur&&draw()).catch(()=>{});
 id=crypto.randomUUID();all.set(id,blank());open(id);
 /* clave y carga del catálogo */
