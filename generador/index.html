@@ -169,7 +169,7 @@ function why(e){return e.status===401?'La clave no sirve o ya venció. Pon una n
 const tellK=(k,t)=>{if(k===id&&!lib)say(t);else $('lm').textContent=t};
 /* GitHub tarda de 1 a 3 minutos en poner la página en línea */
 const open1=k=>{wait.delete(k);if(k===id)draw();cards()};
-async function live(k,r){wait.add(k);if(k===id)draw();cards();for(let i=0;i<40;i++){await new Promise(x=>setTimeout(x,9000));try{const t=await(await fetch('/'+slugOf(r)+'/?'+Date.now(),{cache:'no-store'})).text();if(t.includes(`name="naafi-at" content="${+r.up}"`)){if((all.get(k)||{}).up===r.up){open1(k);tellK(k,'Listo: '+r.page.replace('https://','')+' ya abre. Puedes copiar el link.')}return}}catch{}if((all.get(k)||{}).up!==r.up)return}open1(k);tellK(k,'El link de '+r.title+' está tardando más de lo normal en abrir. Prueba en unos minutos.')}
+async function live(k,r){wait.add(k);if(k===id)draw();cards();for(let i=0;i<40;i++){await new Promise(x=>setTimeout(x,9000));try{const t=await(await fetch('/'+slugOf(r)+'/',{cache:'reload'})).text();if(t.includes(`name="naafi-at" content="${+r.up}"`)){if((all.get(k)||{}).up===r.up){open1(k);tellK(k,'Listo: '+r.page.replace('https://','')+' ya abre. Puedes copiar el link.')}return}}catch{}if((all.get(k)||{}).up!==r.up)return}open1(k);tellK(k,'El link de '+r.title+' está tardando más de lo normal en abrir. Prueba en unos minutos.')}
 /* página que ya existía: su link sigue sirviendo mientras se actualiza */
 async function live2(k,r){for(let i=0;i<30;i++){await new Promise(x=>setTimeout(x,9000));if((all.get(k)||{}).up!==r.up)return;try{const t=await(await fetch('/'+slugOf(r)+'/?'+Date.now(),{cache:'no-store'})).text();if(t.includes(`name="naafi-at" content="${+r.up}"`))return tellK(k,'Listo: los cambios ya se ven en '+r.page.replace('https://','')+'.')}catch{}}}
 const saving=new Set();
@@ -253,6 +253,7 @@ async function copy(t){try{await navigator.clipboard.writeText(t);return true}ca
 $('cl').onclick=async()=>{const u=short(id,cur);if(going(id))return say('Todavía se está publicando. En cuanto abra, aquí puedes copiar el link.');if(!u)return say(NOP);say(await copy(u)?'Link copiado.':'No se pudo copiar. Selecciónalo arriba.')};
 document.fonts.load('700 100px Simplex').then(()=>cur&&draw()).catch(()=>{});
 id=crypto.randomUUID();all.set(id,blank());open(id);
+const VER='1797442337';
 /* clave y carga del catálogo */
 let after=null;
 function askKey(f){after=f||null;$('ke').textContent='';$('ki').value='';$('kx').hidden=!key;$('kd').showModal();$('ki').focus()}
@@ -273,4 +274,7 @@ async function load(){let c;try{c=key?JSON.parse((await file(CATF,'main')).text(
   if(!drafts.has(id)){if(!m.has(id))all.set(id,cur);else if(m.get(id).up!==cur.up)return open(id)}paint();list()}
 stat('Cargando…');load().then(hash);
 addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>6e4&&!saving.size&&!$('f').contains(document.activeElement))load()});
+/* los navegadores guardan la página 10 minutos: si hay versión nueva, se recarga sola */
+async function fresh(){try{const v=(await(await fetch('version.txt?'+Date.now(),{cache:'no-store'})).text()).trim();if(!/^\d+$/.test(v)||v===VER)return;if(drafts.size||saving.size||wait.size)return say('Hay una versión nueva del generador. Guarda y recarga la página.');if(new URLSearchParams(location.search).get('v')!==v)location.replace('?v='+v+location.hash)}catch{}}
+fresh();setInterval(fresh,3e5);addEventListener('visibilitychange',()=>{if(!document.hidden)fresh()});
 }</script></body></html>
