@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="stylesheet" href="estilos.css?v=7">
+  <link rel="stylesheet" href="estilos.css?v=8">
   <!-- Datos del sello para Google. No se ven en la página. -->
   <script type="application/ld+json">
 {
@@ -73,7 +73,7 @@
   <nav>
     <a href="#catalogo" data-en="Catalog">Catálogo</a>
     <a href="#tienda" data-en="Shop">Tienda</a>
-    <a href="#tapes">Tapes</a>
+    <a href="#tapes">CDMX Tapes</a>
     <a href="#artistas" data-en="Artists">Artistas</a>
     <a href="#contacto" data-en="Contact">Contacto</a>
   </nav>
@@ -108,6 +108,10 @@
     <div id="cuenta" aria-live="polite"></div>
     <div id="lista" class="cuadricula"></div>
     <button id="mas-discos" class="ver-mas"></button>
+    <div id="tapes-artista" hidden>
+      <h3 data-en="On CDMX Tapes">En CDMX Tapes</h3>
+      <div id="programas-artista" class="cuadricula"></div>
+    </div>
   </section>
 
   <section id="tienda" class="seccion negro">
@@ -128,6 +132,7 @@
   <section id="artistas" class="seccion">
     <h2 data-en="Artists">Artistas</h2>
     <div id="nombres"></div>
+    <button id="mas-artistas" class="ver-mas"></button>
   </section>
 </main>
 
@@ -160,7 +165,7 @@
   <div id="audio"></div>
 </aside>
 
-<script src="datos.js?v=4"></script>
-<script src="sitio.js?v=7"></script>
+<script src="datos.js?v=5"></script>
+<script src="sitio.js?v=8"></script>
 </body>
 </html>

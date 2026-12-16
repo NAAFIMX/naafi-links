@@ -153,19 +153,26 @@ nav a { padding-block: 12px; }
 
 .titulo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: clamp(20px, 3vw, 36px); }
 .boton { display: inline-flex; align-items: center; background: var(--fondo); color: var(--tinta); border-color: var(--fondo); }
-#productos, #programas { grid-template-columns: repeat(auto-fill, minmax(max(min(42%, 220px), 14%), 1fr)); } /* seis columnas como máximo */
+#productos, #programas, #programas-artista { grid-template-columns: repeat(auto-fill, minmax(max(min(42%, 220px), 14%), 1fr)); } /* seis columnas como máximo */
+
+/* ---------- Botón de play sobre las portadas ---------- */
+.caratula { display: block; position: relative; }
+.ficha .caratula { opacity: 1; }
+.caratula .foto { object-fit: cover; }
+.boton-play { position: absolute; left: 10px; bottom: 10px; width: 44px; height: 44px; overflow: visible; }
+.boton-play circle { fill: #000; stroke: #fff; stroke-width: 2; }
+.boton-play path { fill: #fff; }
+.boton-play .suena, .activa .boton-play .play { display: none; }
+.activa .boton-play .suena { display: inline; }
+.lamina .boton-play { left: 4%; bottom: 4%; width: clamp(52px, 7vw, 80px); height: auto; }
+.lista .boton-play { left: 18px; bottom: 18px; width: 28px; height: 28px; }
 
 /* ---------- CDMX Tapes ---------- */
 .nota { margin: 10px 0 clamp(20px, 3vw, 36px); color: var(--medio); }
 .nota a { text-decoration: underline; text-underline-offset: 3px; }
 .tape { align-self: start; padding: 0; border: 0; border-radius: 0; text-align: left; }
-.tape[aria-pressed="true"] { background: none; color: inherit; }
-.tape .foto { object-fit: cover; }
-.tape .caratula { position: relative; opacity: 1; }
-.tape svg { overflow: visible; position: absolute; left: 12px; bottom: 12px; width: 48px; height: 48px; }
-.tape circle { fill: #000; stroke: #fff; stroke-width: 2; }
-.tape path { fill: #fff; }
-.tape[aria-pressed="false"] .suena, .tape[aria-pressed="true"] .play { display: none; }
+#tapes-artista { margin-top: var(--aire); }
+#tapes-artista h3 { margin: 0 0 24px; font-size: clamp(24px, 3vw, 34px); line-height: 1.1; }
 #mas-tapes:disabled { opacity: .5; }
 
 #reproductor { position: fixed; inset: auto 0 0; z-index: 6; background: #000; color: #fff; padding-bottom: env(safe-area-inset-bottom, 0px); }
@@ -179,7 +186,7 @@ nav a { padding-block: 12px; }
 
 /* ---------- Artistas ---------- */
 #artistas { border-top: 2px solid var(--tinta); }
-#nombres { columns: 4 210px; column-gap: 32px; margin-top: 28px; }
+#nombres { columns: 4 130px; column-gap: 24px; margin-top: 28px; }
 #nombres button {
   display: flex;
   justify-content: space-between;
@@ -193,6 +200,7 @@ nav a { padding-block: 12px; }
   border-radius: 0;
   text-align: left;
   break-inside: avoid;
+  overflow-wrap: anywhere;
 }
 #nombres span { color: var(--medio); }
 
@@ -210,7 +218,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
 
 /* ---------- Efectos al pasar el cursor (no en pantallas táctiles) ---------- */
 @media (hover: hover) {
-  .tape:hover svg { transform: scale(1.12); }
+  .ficha:hover .boton-play, .lamina:hover .boton-play { transform: scale(1.12); }
   nav a:hover, .ficha:hover b { text-decoration: underline; text-underline-offset: 3px; }
   #circulos-portada path:first-child:hover,
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
@@ -227,7 +235,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
 @media (max-width: 560px) {
   html { scroll-padding-top: 104px; }
   header { flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
-  nav { order: 1; font-size: clamp(13.5px, 4vw, 16px); width: 100%; justify-content: space-between; gap: 8px; margin: 0; }
+  nav { order: 1; font-size: clamp(13px, 3.9vw, 16px); width: 100%; justify-content: space-between; gap: 6px; margin: 0; white-space: nowrap; }
   #idioma { margin-left: auto; }
   #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
   #puntos { margin: 0; }
@@ -236,7 +244,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   #busca { flex-basis: 100%; }
   .filtros button { flex: 1 1 auto; padding: 0 10px; font-size: 15px; }
   .lista .ficha { grid-template-columns: 64px minmax(0, 1fr); }
-  .lista .ficha .foto { grid-row: span 2; }
+  .lista .ficha .caratula { grid-row: span 2; }
   .lista .ficha b { align-self: end; }
   .lista .ficha span { align-self: start; }
 }

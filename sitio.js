@@ -11,9 +11,15 @@ const $ = id => document.getElementById(id);
 const escapa = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sinAcentos = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const urlBandcamp = ruta => ruta.replace(/^([^/]+)/, 'https://$1.bandcamp.com');
-const enlace = (clase, url) => `<a class="${clase}" href="${url}" target="_blank" rel="noopener"`;
+const ICONO = '<svg class="boton-play" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path class="play" d="M19 14v20l16-10z"/><path class="suena" d="M14 21h4v12h-4zM22 14h4v19h-4zM30 25h4v8h-4z"/></svg>';
+const caratula = (foto, lado, conPlay, carga = ' loading="lazy"') =>
+  `<span class="caratula"><img class="foto" src="${escapa(foto)}" width="${lado}" height="${lado}" alt=""${carga}>${conPlay ? ICONO : ''}</span>`;
+const enlace = (clase, url, datos = '') => `<a class="${clase}" href="${url}" target="_blank" rel="noopener"${datos}`;
+const suena = d => (d.bandcamp ? ` data-disco="${d.ruta}"` : '');
 
 const columnas = id => getComputedStyle($(id)).gridTemplateColumns.split(' ').length;
+
+let sonando = ''; // ruta del disco o programa que está en el reproductor
 
 /* ---------- Datos ---------- */
 const discos = DATOS.discos.map(d => ({
@@ -63,6 +69,7 @@ function traduce() {
   pintaCatalogo();
   pintaTienda();
   pintaTapes();
+  pintaArtistas();
 }
 $('idioma').onclick = () => {
   ingles = !ingles;
@@ -83,8 +90,8 @@ function pintaDetalles() {
     p.textContent = d.producto ? [d.artista, describe(d)].filter(Boolean).join('. ') : d.artista;
   });
 }
-pista.innerHTML = laminasDatos.map((d, i) => `${enlace('lamina', urlBandcamp(d.ruta))}>
-  <img class="foto" src="${d.foto}" width="800" height="800" alt=""${i ? ' loading="lazy"' : ''}>
+pista.innerHTML = laminasDatos.map((d, i) => `${enlace('lamina', urlBandcamp(d.ruta), d.producto ? ' data-compra' : suena(d))}>
+  ${caratula(d.foto, 800, !d.producto && d.bandcamp, i ? undefined : '')}
   <div><h2>${escapa(d.titulo)}</h2><p></p></div></a>`).join('');
 $('puntos').innerHTML = laminasDatos.map((d, i) =>
   `<button aria-label="${i + 1} / ${laminasDatos.length}: ${escapa(d.titulo)}"></button>`).join('');
@@ -122,8 +129,8 @@ function pintaCatalogo() {
   const tope = $('lista').classList.contains('lista') ? DISCOS_EN_LISTA : FILAS_CATALOGO * columnas('lista');
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
-  $('lista').innerHTML = visibles.map(d => `${enlace('ficha', urlBandcamp(d.ruta))}>
-    <img class="foto" src="${d.foto}" width="400" height="400" alt="" loading="lazy">
+  $('lista').innerHTML = visibles.map(d => `${enlace('ficha', urlBandcamp(d.ruta), suena(d))}>
+    ${caratula(d.foto, 400, d.bandcamp)}
     <b>${escapa(d.titulo)}</b><span>${escapa(d.artista)}</span></a>`).join('');
 
   const n = encontrados.length;
@@ -133,6 +140,8 @@ function pintaCatalogo() {
     : t('Nada con esa búsqueda', 'No results');
   $('cuenta').innerHTML = `<span>${cuenta}</span>${filtrado ? `<button data-filtro="todo">${t('Ver todo', 'Show all')}</button>` : ''}`;
 
+  marcaSonando();
+  pintaTapesArtista();
   $('mas-discos').hidden = filtrado;
   $('mas-discos').textContent = corto
     ? t(`Ver los ${discos.length} lanzamientos`, `Show all ${discos.length} releases`)
@@ -182,7 +191,7 @@ function pintaTienda() {
   // Si los disponibles no alcanzan para llenar las filas, se completan con agotados
   const todos = [...disponibles, ...agotados];
   const visibles = tiendaCompleta ? todos : todos.slice(0, tope);
-  $('productos').innerHTML = visibles.map(p => `${enlace(p.precio ? 'ficha' : 'ficha agotado', urlBandcamp(p.ruta))}>
+  $('productos').innerHTML = visibles.map(p => `${enlace(p.precio ? 'ficha' : 'ficha agotado', urlBandcamp(p.ruta), ' data-compra')}>
     <img class="foto" src="${p.foto}" width="400" height="400" alt="" loading="lazy">
     <b>${escapa([p.artista, p.titulo].filter(Boolean).join(', '))}</b><span>${escapa(describe(p))}</span></a>`).join('');
   $('mas-productos').textContent = tiendaCompleta
@@ -201,7 +210,6 @@ const POR_PAGINA = 12; // máximo que entrega NTS por pedido
 let tapes = DATOS.tapes;
 let totalTapes = 0;    // 0 = NTS todavía no responde
 let tapesCompletos = false;
-let sonando = '';
 
 const deNTS = e => ({
   titulo: e.name.replace(/^(cdmx( tapes)?|naafi)\s*(w\/|-)\s*/i, '').trim(),
@@ -217,49 +225,121 @@ const pideNTS = async desde => {
 };
 const fechaLarga = f => new Date(f).toLocaleDateString(t('es-MX', 'en-US'), { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
+// Pide la lista completa una sola vez. Devuelve false si NTS no responde
+let cargando = null;
+function cargaTapes() {
+  cargando ??= (async () => {
+    const primera = await pideNTS(0);
+    totalTapes = primera.metadata.resultset.count;
+    const resto = await Promise.all(Array.from({ length: Math.ceil(totalTapes / POR_PAGINA) - 1 }, (_, i) => pideNTS((i + 1) * POR_PAGINA)));
+    tapes = [primera, ...resto].flatMap(p => p.results).map(deNTS).filter(p => p.audio);
+    return true;
+  })().catch(() => { cargando = null; return false; });
+  return cargando;
+}
+
+function ponTapes(id, lista) {
+  $(id).innerHTML = lista.map(p => `<button class="ficha tape" data-tape="${escapa(p.ruta)}">
+    ${caratula(p.foto, 400, true)}
+    <b>${escapa(p.titulo)}</b><span>${fechaLarga(p.fecha)}</span></button>`).join('');
+  $(id).querySelectorAll('img').forEach(i => { i.onerror = () => { i.style.visibility = 'hidden'; }; });
+  marcaSonando();
+}
+
+// Programas en los que participó un artista. Compara sin puntos, acentos, mayúsculas ni "DJ": O.M.A.A.R = OMAAR
+const soloNombre = s => sinAcentos(s).replace(/^\s*dj\s+/, '').replace(/[^\p{L}\p{N}]/gu, '');
+const tapesDe = artista => tapes.filter(p =>
+  p.titulo.split(/,|&|:|\band\b|\bb2b\b/i).some(x => soloNombre(x) === soloNombre(artista)));
+async function pintaTapesArtista() {
+  const artista = artistaElegido;
+  const pon = () => {
+    const suyos = artista ? tapesDe(artista) : [];
+    $('tapes-artista').hidden = !suyos.length;
+    ponTapes('programas-artista', suyos);
+  };
+  pon();
+  if (artista && await cargaTapes() && artista === artistaElegido) pon();
+}
+
 function pintaTapes() {
   const visibles = tapesCompletos ? tapes : tapes.slice(0, topeFilas('programas'));
-  $('programas').innerHTML = visibles.map(p => `<button class="ficha tape" data-ruta="${escapa(p.ruta)}" aria-pressed="${p.ruta === sonando}">
-    <span class="caratula"><img class="foto" src="${escapa(p.foto)}" width="400" height="400" alt="" loading="lazy"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path class="play" d="M19 14v20l16-10z"/><path class="suena" d="M14 21h4v12h-4zM22 14h4v19h-4zM30 25h4v8h-4z"/></svg></span>
-    <b>${escapa(p.titulo)}</b><span>${fechaLarga(p.fecha)}</span></button>`).join('');
-  $('programas').querySelectorAll('img').forEach(i => { i.onerror = () => { i.style.visibility = 'hidden'; }; });
+  ponTapes('programas', visibles);
   $('mas-tapes').hidden = !totalTapes;
   $('mas-tapes').textContent = tapesCompletos
     ? t('Ver menos', 'Show less')
     : t(`Ver los ${totalTapes} programas`, `Show all ${totalTapes} shows`);
 }
 
-function toca(p) {
-  sonando = p.ruta;
-  const direccion = encodeURIComponent(p.audio.split('?')[0]);
-  const reproductor = document.createElement('iframe');
-  reproductor.title = p.titulo;
-  reproductor.allow = 'autoplay; encrypted-media';
-  reproductor.src = p.audio.includes('mixcloud.com')
-    ? `https://www.mixcloud.com/widget/iframe/?hide_cover=1&autoplay=1&feed=${encodeURIComponent(new URL(p.audio).pathname)}`
-    : `https://w.soundcloud.com/player/?url=${direccion}&auto_play=true&color=%23000000&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false`;
-  $('audio').replaceChildren(reproductor);
-  $('sonando-titulo').textContent = `CDMX Tapes: ${p.titulo}`;
-  $('sonando-enlace').href = `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(p.ruta)}`;
+/* ---------- Reproductor ---------- */
+// Uno solo para todo: discos (Bandcamp) y programas (SoundCloud o Mixcloud)
+function toca({ clave, titulo, reproductor, pagina, esDisco }) {
+  if (clave === sonando) return;
+  sonando = clave;
+  const marco = document.createElement('iframe');
+  marco.title = titulo;
+  marco.allow = 'autoplay; encrypted-media';
+  marco.src = reproductor;
+  $('audio').replaceChildren(marco);
+  $('sonando-titulo').textContent = titulo;
+  $('sonando-enlace').href = pagina;
+  $('sonando-enlace').dataset.es = esDisco ? 'Comprar en Bandcamp' : 'Ver en NTS';
+  $('sonando-enlace').dataset.en = esDisco ? 'Buy on Bandcamp' : 'View on NTS';
+  $('sonando-enlace').textContent = t($('sonando-enlace').dataset.es, $('sonando-enlace').dataset.en);
+  $('sonando-enlace').toggleAttribute('data-compra', esDisco);
   $('reproductor').hidden = false;
   marcaSonando();
 }
-const marcaSonando = () => {
+function marcaSonando() {
   document.body.classList.toggle('con-musica', Boolean(sonando));
-  document.querySelectorAll('.tape').forEach(b => b.setAttribute('aria-pressed', b.dataset.ruta === sonando));
-};
-
-$('programas').onclick = e => {
-  const boton = e.target.closest('.tape');
-  const p = boton && tapes.find(x => x.ruta === boton.dataset.ruta);
-  if (p && p.ruta !== sonando) toca(p);
-};
+  document.querySelectorAll('[data-disco], [data-tape]').forEach(e =>
+    e.classList.toggle('activa', (e.dataset.disco || e.dataset.tape) === sonando));
+}
+function tocaDisco(ruta) {
+  const d = discos.find(x => x.ruta === ruta);
+  toca({
+    clave: ruta,
+    titulo: `${d.titulo}, ${d.artista}`,
+    reproductor: `https://bandcamp.com/EmbeddedPlayer/${d.bandcamp}/size=medium/bgcol=ffffff/linkcol=000000/tracklist=true/transparent=true/`,
+    pagina: urlBandcamp(ruta),
+    esDisco: true,
+  });
+}
+function tocaTape(ruta) {
+  const p = tapes.find(x => x.ruta === ruta);
+  toca({
+    clave: ruta,
+    titulo: `CDMX Tapes: ${p.titulo}`,
+    reproductor: p.audio.includes('mixcloud.com')
+      ? `https://www.mixcloud.com/widget/iframe/?hide_cover=1&autoplay=1&feed=${encodeURIComponent(new URL(p.audio).pathname)}`
+      : `https://w.soundcloud.com/player/?url=${encodeURIComponent(p.audio.split('?')[0])}&auto_play=true&color=%23000000&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false`,
+    pagina: `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(ruta)}`,
+    esDisco: false,
+  });
+}
+// La compra se abre en una ventana encima de la página. En celular, o si el navegador no la deja, abre una pestaña
+function abreCompra(url) {
+  if (matchMedia('(hover: none), (max-width: 900px)').matches) return false;
+  const w = 1040;
+  const h = Math.min(800, screen.availHeight - 60);
+  const ventana = open(url, 'naafi-compra', `popup,width=${w},height=${h},left=${Math.round(screenX + (outerWidth - w) / 2)},top=${Math.round(screenY + (outerHeight - h) / 2)}`);
+  if (ventana) { ventana.opener = null; ventana.focus(); }
+  return Boolean(ventana);
+}
+document.addEventListener('click', e => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return; // quien quiere otra pestaña, la tiene
+  const x = e.target.closest('[data-disco], [data-tape], [data-compra]');
+  if (!x) return;
+  if (x.dataset.disco) { e.preventDefault(); tocaDisco(x.dataset.disco); }
+  else if (x.dataset.tape) tocaTape(x.dataset.tape);
+  else if (abreCompra(x.href)) e.preventDefault();
+});
 $('cerrar-reproductor').onclick = () => {
   sonando = '';
   $('audio').replaceChildren();
   $('reproductor').hidden = true;
   marcaSonando();
 };
+
 $('mas-tapes').onclick = async () => {
   if (tapesCompletos) {
     tapesCompletos = false;
@@ -267,19 +347,14 @@ $('mas-tapes').onclick = async () => {
     $('tapes').scrollIntoView();
     return;
   }
-  if (tapes.length < totalTapes) {
-    $('mas-tapes').disabled = true;
-    $('mas-tapes').textContent = t('Cargando…', 'Loading…');
-    try {
-      const paginas = await Promise.all(Array.from({ length: Math.ceil(totalTapes / POR_PAGINA) }, (_, i) => pideNTS(i * POR_PAGINA)));
-      tapes = paginas.flatMap(p => p.results).map(deNTS).filter(p => p.audio);
-    } catch {
-      open('https://www.nts.live/shows/naafi', '_blank', 'noopener');
-      pintaTapes();
-      return;
-    } finally {
-      $('mas-tapes').disabled = false;
-    }
+  $('mas-tapes').disabled = true;
+  $('mas-tapes').textContent = t('Cargando…', 'Loading…');
+  const completa = await cargaTapes();
+  $('mas-tapes').disabled = false;
+  if (!completa) {
+    open('https://www.nts.live/shows/naafi', '_blank', 'noopener');
+    pintaTapes();
+    return;
   }
   tapesCompletos = true;
   pintaTapes();
@@ -287,6 +362,7 @@ $('mas-tapes').onclick = async () => {
 
 // Los programas nuevos se suman solos. Si NTS no responde, se queda la lista de datos.js
 pideNTS(0).then(j => {
+  if (tapes.length > 100) return;
   const recientes = j.results.map(deNTS).filter(p => p.audio);
   const rutas = new Set(recientes.map(p => p.ruta));
   tapes = [...recientes, ...tapes.filter(p => !rutas.has(p.ruta))];
@@ -298,9 +374,26 @@ pideNTS(0).then(j => {
 const conteo = new Map();
 discos.filter(d => !d.compilacion).flatMap(d => d.artistas)
   .forEach(a => conteo.set(a, (conteo.get(a) || 0) + 1));
-$('nombres').innerHTML = [...conteo]
-  .sort(([a], [b]) => a.localeCompare(b, 'es', { sensitivity: 'base' }))
-  .map(([a, n]) => `<button data-artista="${escapa(a)}">${escapa(a)}<span>${n}</span></button>`).join('');
+const artistas = [...conteo].sort(([a], [b]) => a.localeCompare(b, 'es', { sensitivity: 'base' }));
+// Vista corta: los que tienen más lanzamientos
+const artistasTop = [...artistas].sort(([, a], [, b]) => b - a);
+const columnasArtistas = () => Math.max(1, Math.min(4, Math.floor(($('nombres').clientWidth + 24) / (130 + 24))));
+let artistasCompletos = false;
+
+function pintaArtistas() {
+  const cols = columnasArtistas();
+  const visibles = artistasCompletos ? artistas : artistasTop.slice(0, cols * (cols <= 2 ? 8 : 6));
+  $('nombres').innerHTML = visibles.map(([a, n]) =>
+    `<button data-artista="${escapa(a)}">${escapa(a)}<span>${n}</span></button>`).join('');
+  $('mas-artistas').textContent = artistasCompletos
+    ? t('Ver menos', 'Show less')
+    : t(`Ver los ${artistas.length} artistas`, `Show all ${artistas.length} artists`);
+}
+$('mas-artistas').onclick = () => {
+  artistasCompletos = !artistasCompletos;
+  pintaArtistas();
+  if (!artistasCompletos) $('artistas').scrollIntoView();
+};
 $('nombres').onclick = e => {
   const boton = e.target.closest('button');
   if (!boton) return;
@@ -313,8 +406,10 @@ document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a =>
   irA(0);
   tiendaCompleta = false;
   tapesCompletos = false;
+  artistasCompletos = false;
   pintaTienda();
   pintaTapes();
+  pintaArtistas();
   $('lista').classList.remove('lista');
   $('vista').setAttribute('aria-pressed', false);
   muestra();
@@ -324,7 +419,9 @@ traduce();
 
 /* ---------- Al cambiar el tamaño de la ventana, las filas se vuelven a completar ---------- */
 const acomodo = { lista: columnas('lista'), productos: columnas('productos'), programas: columnas('programas') };
+let acomodoArtistas = columnasArtistas();
 addEventListener('resize', () => {
+  if (columnasArtistas() !== acomodoArtistas) { acomodoArtistas = columnasArtistas(); pintaArtistas(); }
   for (const [id, pinta] of [['lista', pintaCatalogo], ['productos', pintaTienda], ['programas', pintaTapes]]) {
     const ahora = columnas(id);
     if (ahora !== acomodo[id]) { acomodo[id] = ahora; pinta(); }
