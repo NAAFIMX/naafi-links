@@ -1,6 +1,10 @@
 # naafi.mx
 
-- `index.html`, `portadas/`, `tienda/`: página principal de NAAFI.
+- Página principal de NAAFI:
+  - `datos.js`: discos, carrusel y productos. Es lo que se edita al sacar algo nuevo.
+  - `portadas/` y `tienda/`: fotos.
+  - `index.html`, `estilos.css`, `sitio.js`, `fuentes/`: estructura, diseño, funciones y tipografía.
+  - Al cambiar `estilos.css`, `datos.js` o `sitio.js`, subir el número `?v=` en `index.html` para que los navegadores carguen lo nuevo.
 - `links/`: lista de multi links.
 - Una carpeta por lanzamiento (`atrabancado/`): su multi link, en naafi.mx/atrabancado.
 

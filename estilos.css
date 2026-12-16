@@ -1,0 +1,211 @@
+/* ---------- Base ---------- */
+@font-face {
+  font-family: Simplex;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fuentes/Simplex-Bold.woff2) format("woff2");
+}
+
+:root {
+  color-scheme: light dark;
+  --fondo: light-dark(#fff, #000);
+  --tinta: light-dark(#000, #fff);
+  --medio: light-dark(#5c5c5c, #a6a6a6);
+  --linea: light-dark(#d6d6d6, #333);
+  --aire: clamp(40px, 6vw, 88px);
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 700 16px/1.45 Simplex, Helvetica, Arial, sans-serif;
+}
+h1, h2, p { margin: 0; }
+h2 { font-size: clamp(32px, 5vw, 52px); line-height: 1.05; letter-spacing: -.02em; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+button, .boton {
+  min-height: 48px;
+  padding: 0 18px;
+  border: 2px solid currentColor;
+  border-radius: 99px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+button[aria-pressed="true"] { background: var(--tinta); color: var(--fondo); border-color: var(--tinta); }
+
+.seccion { padding: var(--aire) max(16px, 3vw); }
+.negro { background: var(--tinta); color: var(--fondo); }
+.logo { display: block; width: 100%; height: auto; }
+.foto { display: block; width: 100%; height: auto; aspect-ratio: 1; background: var(--linea); }
+.ver-mas { display: block; margin: clamp(28px, 4vw, 48px) auto 0; }
+.ver-mas[hidden] { display: none; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* ---------- Encabezado ---------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 60px;
+  padding-inline: max(16px, 3vw);
+  background: var(--fondo);
+}
+header > a { width: clamp(92px, 12vw, 132px); padding-block: 12px; }
+nav { display: flex; gap: clamp(14px, 3vw, 32px); margin-left: auto; }
+nav a { padding-block: 12px; }
+#idioma { width: 44px; min-height: 44px; padding: 0; border: 0; background: var(--tinta); color: var(--fondo); }
+
+/* ---------- Círculos ---------- */
+#circulos-portada { padding-block: 8px clamp(10px, 1.4vw, 20px); }
+#circulos-portada svg { display: block; width: 100%; height: auto; fill: var(--tinta); }
+#circulos-portada path { fill-rule: evenodd; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+#circulos-portada .mitad { display: none; }
+
+/* ---------- Carrusel ---------- */
+#destacado { padding-block: clamp(32px, 5vw, 72px) clamp(20px, 3vw, 36px); }
+#pista {
+  display: flex;
+  gap: 32px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+#pista::-webkit-scrollbar { display: none; }
+.lamina {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(20px, 5vw, 80px);
+  align-items: center;
+}
+.lamina:focus-visible { outline-offset: -3px; }
+.lamina h2 { margin-bottom: 12px; font-size: clamp(30px, 5.4vw, 72px); overflow-wrap: break-word; }
+.lamina p { font-size: clamp(17px, 2vw, 24px); }
+#controles { display: flex; align-items: center; gap: 6px; margin-top: clamp(16px, 2.4vw, 28px); }
+#controles > button { width: 48px; padding: 0; font-size: 22px; line-height: 1; }
+#puntos { display: flex; margin-left: auto; }
+#puntos button { display: grid; place-items: center; width: 32px; padding: 0; border: 0; }
+#puntos button::before { content: ""; width: 12px; height: 12px; border: 2px solid currentColor; border-radius: 50%; }
+#puntos button[aria-current="true"]::before { background: currentColor; }
+
+/* ---------- Catálogo y tienda ---------- */
+.filtros { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-block: 24px 12px; }
+#busca {
+  flex: 1 1 240px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 2px solid var(--tinta);
+  border-radius: 99px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+#busca::placeholder { color: var(--medio); opacity: 1; }
+#cuenta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; min-height: 48px; margin-bottom: 8px; color: var(--medio); }
+#cuenta button { min-height: 44px; color: var(--tinta); }
+
+.cuadricula {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(42%, 190px), 1fr));
+  gap: clamp(24px, 3vw, 44px) clamp(14px, 2vw, 32px);
+}
+.ficha { display: block; line-height: 1.3; }
+.ficha .foto { outline: 1px solid #8886; outline-offset: -1px; }
+.ficha b { display: block; margin-top: 14px; overflow-wrap: break-word; }
+.ficha span { display: block; opacity: .66; }
+.agotado .foto { opacity: .45; }
+
+.cuadricula.lista { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.lista .ficha {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 16px;
+  align-items: center;
+  padding-block: 10px;
+  border-top: 1px solid var(--linea);
+}
+.lista .ficha b { margin: 0; }
+
+.titulo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: clamp(20px, 3vw, 36px); }
+.boton { display: inline-flex; align-items: center; background: var(--fondo); color: var(--tinta); border-color: var(--fondo); }
+#productos { grid-template-columns: repeat(auto-fill, minmax(min(42%, 220px), 1fr)); }
+
+/* ---------- Artistas ---------- */
+#nombres { columns: 4 210px; column-gap: 32px; margin-top: 28px; }
+#nombres button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--linea);
+  border-radius: 0;
+  text-align: left;
+  break-inside: avoid;
+}
+#nombres span { color: var(--medio); }
+
+/* ---------- Contacto ---------- */
+footer { border-top: 2px solid var(--tinta); }
+footer.seccion { padding-bottom: 28px; }
+.datos { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px; }
+footer ul { margin: 22px 0 0; padding: 0; list-style: none; font-size: clamp(18px, 2.2vw, 24px); }
+footer li a { display: inline-block; padding-block: 8px; text-decoration: underline; text-underline-offset: 4px; }
+#redes { display: flex; gap: 20px; margin-inline: -6px; }
+#redes a { display: grid; place-items: center; width: 52px; height: 52px; }
+#redes svg { width: 40px; height: 40px; fill: currentColor; }
+.firma { display: block; margin-top: var(--aire); }
+footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--medio); }
+
+/* ---------- Efectos al pasar el cursor (no en pantallas táctiles) ---------- */
+@media (hover: hover) {
+  nav a:hover, .ficha:hover b { text-decoration: underline; text-underline-offset: 3px; }
+  #circulos-portada path:first-child:hover,
+  #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
+  #controles > button:hover { background: var(--fondo); color: var(--tinta); }
+  #nombres button:hover { border-color: var(--tinta); }
+  #redes a:hover { opacity: .55; }
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 640px) {
+  #circulos-portada .completo { position: absolute; width: 0; height: 0; }
+  #circulos-portada .mitad { display: block; }
+}
+@media (max-width: 560px) {
+  html { scroll-padding-top: 104px; }
+  header { flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
+  nav { order: 1; width: 100%; justify-content: space-between; gap: 8px; margin: 0; }
+  #idioma { margin-left: auto; }
+  .lamina { grid-template-columns: minmax(0, 1fr); align-content: start; }
+  .filtros { gap: 8px; }
+  #busca { flex-basis: 100%; }
+  .filtros button { flex: 1 1 auto; padding: 0 10px; font-size: 15px; }
+  .lista .ficha { grid-template-columns: 64px minmax(0, 1fr); }
+  .lista .ficha .foto { grid-row: span 2; }
+  .lista .ficha b { align-self: end; }
+  .lista .ficha span { align-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html, #pista { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
