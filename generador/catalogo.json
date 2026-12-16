@@ -270,6 +270,74 @@
    "up": 1797402600000,
    "cover": "/atrabancado/cover.jpg",
    "cw": 1200
+  },
+  "d1dcba0f-2c7d-4ab8-bc56-855168bced1a": {
+   "title": "Progressive Tribes",
+   "artists": "Omaar",
+   "cat": "NF019",
+   "date": "2017-11-17",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/progressive-tribes",
+   "upc": "8429006106400",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://omaarmusic.bandcamp.com/album/progressive-tribes"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/omaar/releases/mms2gy1o/progressive-tribes"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/es/release/progressive-tribes/2706382?srsltid=AY6E963FMBsc1UImZsyzG_OgM1A1DuObs82i5absLqh4qWCn7jsTNoul"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/progressive-tribes-omaar/iqrx5iy5axylb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/progressive-tribes/1689821684"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/omaar-progressive-tribes-nf019"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1vjnY5Whyj1ymXvW7u2Hyx"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/297001569"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797440004849,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3913180065_10.jpg",
+   "up": 1797440487427,
+   "cw": 400,
+   "cover": "/progressive-tribes/cover.jpg"
   }
  },
  "extra": [
