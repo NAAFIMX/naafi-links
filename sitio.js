@@ -220,7 +220,7 @@ const fechaLarga = f => new Date(f).toLocaleDateString(t('es-MX', 'en-US'), { da
 function pintaTapes() {
   const visibles = tapesCompletos ? tapes : tapes.slice(0, topeFilas('programas'));
   $('programas').innerHTML = visibles.map(p => `<button class="ficha tape" data-ruta="${escapa(p.ruta)}" aria-pressed="${p.ruta === sonando}">
-    <span class="caratula"><img class="foto" src="${escapa(p.foto)}" width="400" height="400" alt="" loading="lazy"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 14v20l16-10z"/></svg></span>
+    <span class="caratula"><img class="foto" src="${escapa(p.foto)}" width="400" height="400" alt="" loading="lazy"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path class="play" d="M19 14v20l16-10z"/><path class="suena" d="M14 21h4v12h-4zM22 14h4v19h-4zM30 25h4v8h-4z"/></svg></span>
     <b>${escapa(p.titulo)}</b><span>${fechaLarga(p.fecha)}</span></button>`).join('');
   $('programas').querySelectorAll('img').forEach(i => { i.onerror = () => { i.style.visibility = 'hidden'; }; });
   $('mas-tapes').hidden = !totalTapes;

@@ -162,11 +162,10 @@ nav a { padding-block: 12px; }
 .tape[aria-pressed="true"] { background: none; color: inherit; }
 .tape .foto { object-fit: cover; }
 .tape .caratula { position: relative; opacity: 1; }
-.tape svg { position: absolute; left: 12px; bottom: 12px; width: 48px; height: 48px; }
-.tape circle { fill: #fff; }
-.tape path { fill: #000; }
-.tape[aria-pressed="true"] circle { fill: #000; }
-.tape[aria-pressed="true"] path { fill: #fff; }
+.tape svg { overflow: visible; position: absolute; left: 12px; bottom: 12px; width: 48px; height: 48px; }
+.tape circle { fill: #000; stroke: #fff; stroke-width: 2; }
+.tape path { fill: #fff; }
+.tape[aria-pressed="false"] .suena, .tape[aria-pressed="true"] .play { display: none; }
 #mas-tapes:disabled { opacity: .5; }
 
 #reproductor { position: fixed; inset: auto 0 0; z-index: 6; background: #000; color: #fff; padding-bottom: env(safe-area-inset-bottom, 0px); }
