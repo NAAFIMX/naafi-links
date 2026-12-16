@@ -2,6 +2,7 @@
 // - discos: el más nuevo va arriba. "ruta" es su dirección en Bandcamp (subdominio/album o track/nombre).
 // - carrusel: láminas en orden; cada una apunta a un disco (por su ruta) o a un producto (por su id).
 // - productos: "precio" en null es agotado. "id" es el número del producto en Bandcamp.
+// - tapes: respaldo con los programas más recientes de CDMX Tapes. La lista completa y los nuevos llegan solos de NTS.
 const DATOS = {
   "discos": [
     {"titulo": "Running / Supa Cheeks", "artista": "OMAAR", "ruta": "omaarmusic/album/running-supa-cheeks", "foto": "portadas/126.jpg"},
@@ -169,5 +170,23 @@ const DATOS = {
     {"id": "2764261355", "titulo": "NAAFI SK8", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/naafi-sk8", "foto": "tienda/28.jpg"},
     {"id": "1654072374", "titulo": "NAAFI* CROP", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/naafi-crop", "foto": "tienda/29.jpg"},
     {"id": "1072703006", "titulo": "VINYL", "artista": "", "tipo": "pl", "precio": "$25 USD", "ruta": "naafi/merch/vinyl", "foto": "tienda/30.jpg"}
+  ],
+  "tapes": [
+    {"titulo": "Vero Moro & Marc Homer", "fecha": "2026-12-04", "ruta": "naafi-4th-december-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-vero-moro-marc", "foto": "https://media2.ntslive.co.uk/resize/800x800/aa35f948-4a94-4cda-b748-f1a4577456a0_1796169600.jpeg"},
+    {"titulo": "Sadgal", "fecha": "2026-11-06", "ruta": "naafi-6th-november-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-naafi-061126", "foto": "https://media2.ntslive.co.uk/resize/800x800/c617d919-660a-436d-9cbc-f5f085989e98_1793836800.jpeg"},
+    {"titulo": "Tedesco", "fecha": "2026-10-09", "ruta": "naafi-9th-october-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-tedesco-091026", "foto": "https://media2.ntslive.co.uk/resize/800x800/e979a703-af63-410d-95fd-b35f9456116a_1791417600.jpeg"},
+    {"titulo": "DJ PENDEJO & POCHOLA", "fecha": "2026-09-11", "ruta": "naafi-11th-september-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-dj-pendejo", "foto": "https://media2.ntslive.co.uk/resize/800x800/0b0ce6a9-3223-423f-bb47-79401909a13d_1788998400.jpeg"},
+    {"titulo": "DINA & Cybebe", "fecha": "2026-08-14", "ruta": "naafi-14th-august-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-dina-cybebe", "foto": "https://media2.ntslive.co.uk/resize/800x800/b4000701-dc58-4591-9efb-840004dd9a5c_1786579200.jpeg"},
+    {"titulo": "Sazzle & Kashmira", "fecha": "2026-07-17", "ruta": "naafi-17th-july-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-sazzle-kashmira", "foto": "https://media2.ntslive.co.uk/resize/800x800/6f5963a0-9100-48ab-9808-244464416d9e_1784160000.jpeg"},
+    {"titulo": "Tr!ggered & Bobby Got Back", "fecha": "2026-06-19", "ruta": "naafi-19th-june-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-tr-ggered-bobby", "foto": "https://media2.ntslive.co.uk/resize/800x800/e79372bd-94b9-41cd-92e9-fdd4e78890d3_1781740800.jpeg"},
+    {"titulo": "MIKITA & NEGRACONDA", "fecha": "2026-05-22", "ruta": "naafi-22nd-may-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-mikita-negraconda", "foto": "https://media2.ntslive.co.uk/resize/800x800/891415a4-1b15-412d-a6c3-0c3cbe65b0b6_1779235200.jpeg"},
+    {"titulo": "Dj Fucci", "fecha": "2026-04-24", "ruta": "naafi-24th-april-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-dj-fucci-240426", "foto": "https://media2.ntslive.co.uk/resize/800x800/1fb9432f-d0dd-448a-a880-0865e15b1fdb_1776902400.jpeg"},
+    {"titulo": "BRVVS & BASY TROPIKALNE", "fecha": "2026-03-27", "ruta": "naafi-26th-march-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-brvvs-basy", "foto": "https://media2.ntslive.co.uk/resize/800x800/b9a18de8-458f-46f4-a0fb-14bcc159b2d6_1774483200.png"},
+    {"titulo": "Phran & Wost", "fecha": "2026-02-27", "ruta": "naafi-27th-february-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-phran-wost-270226", "foto": "https://media2.ntslive.co.uk/resize/800x800/f9addb00-9d2c-41ee-b0f0-6fe71e3834d3_1772064000.jpeg"},
+    {"titulo": "TUFI & Romy Mats", "fecha": "2026-01-30", "ruta": "naafi-30th-january-2026", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-tufi-romy-mats", "foto": "https://media2.ntslive.co.uk/resize/800x800/8b6708a4-d4ae-4d49-b1bb-dc64af5890a9_1769644800.png"},
+    {"titulo": "TEZCATLIPOCA SOUNDSISTEMA & Adakeo", "fecha": "2025-12-05", "ruta": "naafi-5th-december-2025", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-tezcatlipoca", "foto": "https://media2.ntslive.co.uk/resize/800x800/2b33333c-9977-4222-b809-c3a2ede500ff_1764806400.jpeg"},
+    {"titulo": "Pablo Arrangoiz & Sonia Calico", "fecha": "2025-11-07", "ruta": "naafi-7th-november-2025", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-pablo-arrangoiz", "foto": "https://media2.ntslive.co.uk/resize/800x800/a0fbe982-8a07-495d-b6a6-6f26dd8238fa_1762300800.png"},
+    {"titulo": "LUXIXI & Dj CO.KR", "fecha": "2025-10-10", "ruta": "naafi-10th-october-2025", "audio": "https://soundcloud.com/user-202286394-991268468/cdmx-tapes-w-luxixi-dj-co-kr", "foto": "https://media2.ntslive.co.uk/resize/800x800/55877175-9f7b-4b2c-8ca1-d03059dc6d94_1759968000.jpeg"},
+    {"titulo": "EZYA & Dj Hidrataccioni", "fecha": "2025-09-12", "ruta": "naafi-12th-september-2025", "audio": "https://soundcloud.com/user-643553014/cdmx-tapes-w-ezya-dj", "foto": "https://media2.ntslive.co.uk/resize/800x800/526df4fc-3094-492c-8883-f468af5975bb_1757548800.png"}
   ]
 };

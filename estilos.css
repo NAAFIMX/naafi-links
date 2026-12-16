@@ -153,9 +153,33 @@ nav a { padding-block: 12px; }
 
 .titulo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: clamp(20px, 3vw, 36px); }
 .boton { display: inline-flex; align-items: center; background: var(--fondo); color: var(--tinta); border-color: var(--fondo); }
-#productos { grid-template-columns: repeat(auto-fill, minmax(max(min(42%, 220px), 14%), 1fr)); } /* seis columnas como máximo */
+#productos, #programas { grid-template-columns: repeat(auto-fill, minmax(max(min(42%, 220px), 14%), 1fr)); } /* seis columnas como máximo */
+
+/* ---------- CDMX Tapes ---------- */
+.nota { margin: 10px 0 clamp(20px, 3vw, 36px); color: var(--medio); }
+.nota a { text-decoration: underline; text-underline-offset: 3px; }
+.tape { align-self: start; padding: 0; border: 0; border-radius: 0; text-align: left; }
+.tape[aria-pressed="true"] { background: none; color: inherit; }
+.tape .foto { object-fit: cover; }
+.tape .caratula { position: relative; opacity: 1; }
+.tape svg { position: absolute; left: 12px; bottom: 12px; width: 48px; height: 48px; }
+.tape circle { fill: #fff; }
+.tape path { fill: #000; }
+.tape[aria-pressed="true"] circle { fill: #000; }
+.tape[aria-pressed="true"] path { fill: #fff; }
+#mas-tapes:disabled { opacity: .5; }
+
+#reproductor { position: fixed; inset: auto 0 0; z-index: 6; background: #000; color: #fff; padding-bottom: env(safe-area-inset-bottom, 0px); }
+#reproductor[hidden] { display: none; }
+.sonando { display: flex; align-items: center; gap: 16px; padding-left: max(16px, 3vw); }
+.sonando b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sonando a { flex: none; text-decoration: underline; text-underline-offset: 3px; }
+.sonando button { width: 52px; padding: 0; border: 0; border-radius: 0; font-size: 28px; line-height: 1; }
+#reproductor iframe { display: block; width: 100%; height: 120px; border: 0; }
+.con-musica { padding-bottom: 170px; }
 
 /* ---------- Artistas ---------- */
+#artistas { border-top: 2px solid var(--tinta); }
 #nombres { columns: 4 210px; column-gap: 32px; margin-top: 28px; }
 #nombres button {
   display: flex;
@@ -187,6 +211,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
 
 /* ---------- Efectos al pasar el cursor (no en pantallas táctiles) ---------- */
 @media (hover: hover) {
+  .tape:hover svg { transform: scale(1.12); }
   nav a:hover, .ficha:hover b { text-decoration: underline; text-underline-offset: 3px; }
   #circulos-portada path:first-child:hover,
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
@@ -203,7 +228,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
 @media (max-width: 560px) {
   html { scroll-padding-top: 104px; }
   header { flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
-  nav { order: 1; width: 100%; justify-content: space-between; gap: 8px; margin: 0; }
+  nav { order: 1; font-size: clamp(13.5px, 4vw, 16px); width: 100%; justify-content: space-between; gap: 8px; margin: 0; }
   #idioma { margin-left: auto; }
   #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
   #puntos { margin: 0; }

@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="stylesheet" href="estilos.css?v=5">
+  <link rel="stylesheet" href="estilos.css?v=6">
   <!-- Datos del sello para Google. No se ven en la página. -->
   <script type="application/ld+json">
 {
@@ -73,6 +73,7 @@
   <nav>
     <a href="#catalogo" data-en="Catalog">Catálogo</a>
     <a href="#tienda" data-en="Shop">Tienda</a>
+    <a href="#tapes">Tapes</a>
     <a href="#artistas" data-en="Artists">Artistas</a>
     <a href="#contacto" data-en="Contact">Contacto</a>
   </nav>
@@ -117,6 +118,13 @@
     <button id="mas-productos" class="ver-mas"></button>
   </section>
 
+  <section id="tapes" class="seccion">
+    <h2>CDMX Tapes</h2>
+    <p class="nota"><a href="https://www.nts.live/shows/naafi" target="_blank" rel="noopener" data-en="Our monthly show on NTS Radio">Nuestro programa mensual en NTS Radio</a></p>
+    <div id="programas" class="cuadricula"></div>
+    <button id="mas-tapes" class="ver-mas"></button>
+  </section>
+
   <section id="artistas" class="seccion">
     <h2 data-en="Artists">Artistas</h2>
     <div id="nombres"></div>
@@ -143,7 +151,16 @@
   <small data-en="N.A.A.F.I Mexico City Since 2010">N.A.A.F.I Ciudad de México Desde 2010</small>
 </footer>
 
-<script src="datos.js?v=3"></script>
-<script src="sitio.js?v=5"></script>
+<aside id="reproductor" hidden>
+  <div class="sonando">
+    <b id="sonando-titulo"></b>
+    <a id="sonando-enlace" target="_blank" rel="noopener" data-en="View on NTS">Ver en NTS</a>
+    <button id="cerrar-reproductor">×</button>
+  </div>
+  <div id="audio"></div>
+</aside>
+
+<script src="datos.js?v=4"></script>
+<script src="sitio.js?v=6"></script>
 </body>
 </html>

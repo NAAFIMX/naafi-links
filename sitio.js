@@ -3,7 +3,7 @@
 
 // Al entrar se ven filas completas; cuántas fichas caben por fila depende de la pantalla
 const FILAS_CATALOGO = 3;
-const FILAS_TIENDA = 2;
+const FILAS_TIENDA = 2; // también CDMX Tapes
 const FILAS_TIENDA_CELULAR = 3; // cuando solo caben dos columnas
 const DISCOS_EN_LISTA = 15;
 
@@ -59,8 +59,10 @@ function traduce() {
   $('idioma').textContent = t('EN', 'ES');
   $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
   pintaDetalles();
+  $('cerrar-reproductor').setAttribute('aria-label', t('Cerrar reproductor', 'Close player'));
   pintaCatalogo();
   pintaTienda();
+  pintaTapes();
 }
 $('idioma').onclick = () => {
   ingles = !ingles;
@@ -165,14 +167,18 @@ $('mas-discos').onclick = () => {
   if (cerrar) $('catalogo').scrollIntoView();
 };
 
+const topeFilas = id => {
+  const porFila = columnas(id);
+  return porFila * (porFila === 2 ? FILAS_TIENDA_CELULAR : FILAS_TIENDA);
+};
+
 /* ---------- Tienda ---------- */
 let tiendaCompleta = false;
 
 function pintaTienda() {
   const disponibles = productos.filter(p => p.precio);
   const agotados = productos.filter(p => !p.precio);
-  const porFila = columnas('productos');
-  const tope = porFila * (porFila === 2 ? FILAS_TIENDA_CELULAR : FILAS_TIENDA);
+  const tope = topeFilas('productos');
   // Si los disponibles no alcanzan para llenar las filas, se completan con agotados
   const todos = [...disponibles, ...agotados];
   const visibles = tiendaCompleta ? todos : todos.slice(0, tope);
@@ -188,6 +194,105 @@ $('mas-productos').onclick = () => {
   pintaTienda();
   if (!tiendaCompleta) $('tienda').scrollIntoView();
 };
+
+/* ---------- CDMX Tapes ---------- */
+const NTS = 'https://www.nts.live/api/v2/shows/naafi/episodes';
+const POR_PAGINA = 12; // máximo que entrega NTS por pedido
+let tapes = DATOS.tapes;
+let totalTapes = 0;    // 0 = NTS todavía no responde
+let tapesCompletos = false;
+let sonando = '';
+
+const deNTS = e => ({
+  titulo: e.name.replace(/^(cdmx( tapes)?|naafi)\s*(w\/|-)\s*/i, '').trim(),
+  fecha: e.broadcast.slice(0, 10),
+  ruta: e.episode_alias,
+  audio: ((e.audio_sources || [])[0] || {}).url || e.mixcloud || '',
+  foto: e.media.picture_medium_large,
+});
+const pideNTS = async desde => {
+  const r = await fetch(`${NTS}?offset=${desde}&limit=${POR_PAGINA}`);
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+};
+const fechaLarga = f => new Date(f).toLocaleDateString(t('es-MX', 'en-US'), { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+function pintaTapes() {
+  const visibles = tapesCompletos ? tapes : tapes.slice(0, topeFilas('programas'));
+  $('programas').innerHTML = visibles.map(p => `<button class="ficha tape" data-ruta="${escapa(p.ruta)}" aria-pressed="${p.ruta === sonando}">
+    <span class="caratula"><img class="foto" src="${escapa(p.foto)}" width="400" height="400" alt="" loading="lazy"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 14v20l16-10z"/></svg></span>
+    <b>${escapa(p.titulo)}</b><span>${fechaLarga(p.fecha)}</span></button>`).join('');
+  $('programas').querySelectorAll('img').forEach(i => { i.onerror = () => { i.style.visibility = 'hidden'; }; });
+  $('mas-tapes').hidden = !totalTapes;
+  $('mas-tapes').textContent = tapesCompletos
+    ? t('Ver menos', 'Show less')
+    : t(`Ver los ${totalTapes} programas`, `Show all ${totalTapes} shows`);
+}
+
+function toca(p) {
+  sonando = p.ruta;
+  const direccion = encodeURIComponent(p.audio.split('?')[0]);
+  const reproductor = document.createElement('iframe');
+  reproductor.title = p.titulo;
+  reproductor.allow = 'autoplay; encrypted-media';
+  reproductor.src = p.audio.includes('mixcloud.com')
+    ? `https://www.mixcloud.com/widget/iframe/?hide_cover=1&autoplay=1&feed=${encodeURIComponent(new URL(p.audio).pathname)}`
+    : `https://w.soundcloud.com/player/?url=${direccion}&auto_play=true&color=%23000000&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false`;
+  $('audio').replaceChildren(reproductor);
+  $('sonando-titulo').textContent = `CDMX Tapes: ${p.titulo}`;
+  $('sonando-enlace').href = `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(p.ruta)}`;
+  $('reproductor').hidden = false;
+  marcaSonando();
+}
+const marcaSonando = () => {
+  document.body.classList.toggle('con-musica', Boolean(sonando));
+  document.querySelectorAll('.tape').forEach(b => b.setAttribute('aria-pressed', b.dataset.ruta === sonando));
+};
+
+$('programas').onclick = e => {
+  const boton = e.target.closest('.tape');
+  const p = boton && tapes.find(x => x.ruta === boton.dataset.ruta);
+  if (p && p.ruta !== sonando) toca(p);
+};
+$('cerrar-reproductor').onclick = () => {
+  sonando = '';
+  $('audio').replaceChildren();
+  $('reproductor').hidden = true;
+  marcaSonando();
+};
+$('mas-tapes').onclick = async () => {
+  if (tapesCompletos) {
+    tapesCompletos = false;
+    pintaTapes();
+    $('tapes').scrollIntoView();
+    return;
+  }
+  if (tapes.length < totalTapes) {
+    $('mas-tapes').disabled = true;
+    $('mas-tapes').textContent = t('Cargando…', 'Loading…');
+    try {
+      const paginas = await Promise.all(Array.from({ length: Math.ceil(totalTapes / POR_PAGINA) }, (_, i) => pideNTS(i * POR_PAGINA)));
+      tapes = paginas.flatMap(p => p.results).map(deNTS).filter(p => p.audio);
+    } catch {
+      open('https://www.nts.live/shows/naafi', '_blank', 'noopener');
+      pintaTapes();
+      return;
+    } finally {
+      $('mas-tapes').disabled = false;
+    }
+  }
+  tapesCompletos = true;
+  pintaTapes();
+};
+
+// Los programas nuevos se suman solos. Si NTS no responde, se queda la lista de datos.js
+pideNTS(0).then(j => {
+  const recientes = j.results.map(deNTS).filter(p => p.audio);
+  const rutas = new Set(recientes.map(p => p.ruta));
+  tapes = [...recientes, ...tapes.filter(p => !rutas.has(p.ruta))];
+  totalTapes = j.metadata.resultset.count;
+  pintaTapes();
+}).catch(() => {});
 
 /* ---------- Artistas ---------- */
 const conteo = new Map();
@@ -207,7 +312,9 @@ $('nombres').onclick = e => {
 document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a => a.addEventListener('click', () => {
   irA(0);
   tiendaCompleta = false;
+  tapesCompletos = false;
   pintaTienda();
+  pintaTapes();
   $('lista').classList.remove('lista');
   $('vista').setAttribute('aria-pressed', false);
   muestra();
@@ -216,9 +323,9 @@ document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a =>
 traduce();
 
 /* ---------- Al cambiar el tamaño de la ventana, las filas se vuelven a completar ---------- */
-const acomodo = { lista: columnas('lista'), productos: columnas('productos') };
+const acomodo = { lista: columnas('lista'), productos: columnas('productos'), programas: columnas('programas') };
 addEventListener('resize', () => {
-  for (const [id, pinta] of [['lista', pintaCatalogo], ['productos', pintaTienda]]) {
+  for (const [id, pinta] of [['lista', pintaCatalogo], ['productos', pintaTienda], ['programas', pintaTapes]]) {
     const ahora = columnas(id);
     if (ahora !== acomodo[id]) { acomodo[id] = ahora; pinta(); }
   }
