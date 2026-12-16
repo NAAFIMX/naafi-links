@@ -22,3 +22,5 @@ Apps de portadas (instalables en el teléfono, funcionan sin internet):
   - `singles/`: Singles NAAFI, círculo del catálogo + artista y título, portada de 3000 × 3000. En naafi.mx/singles.
   - `ep-lp/`: NAAFI EP/LP, portadas de 3000 × 3000 para EPs y LPs. En naafi.mx/ep-lp.
   Para actualizar una app se reemplaza su `index.html`. No borrar estas carpetas.
+
+`sitemap.xml` y `robots.txt`: para Google. Los multi links nuevos también los encuentra por `links/`, así que no es obligatorio sumarlos.
