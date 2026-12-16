@@ -370,6 +370,18 @@ document.addEventListener('click', e => {
   else if (abreCompra(x.href)) e.preventDefault();
 });
 const ordena = orden => $('audio').firstElementChild?.contentWindow.postMessage(JSON.stringify({ method: orden }), 'https://w.soundcloud.com');
+// En celular SoundCloud puede no arrancar solo: cuando avisa que está listo, se le pide tocar, una vez por disco
+let yaPedido = null;
+addEventListener('message', e => {
+  const marco = $('audio').firstElementChild;
+  if (e.origin !== 'https://w.soundcloud.com' || !marco || e.source !== marco.contentWindow || marco === yaPedido) return;
+  if (!matchMedia('(hover: none)').matches) return;
+  let aviso = e.data;
+  try { if (typeof aviso === 'string') aviso = JSON.parse(aviso); } catch { return; }
+  if (aviso?.method !== 'ready') return;
+  yaPedido = marco;
+  ordena('play');
+});
 $('cancion-antes').onclick = () => ordena('prev');
 $('cancion-sigue').onclick = () => ordena('next');
 $('cerrar-reproductor').onclick = () => {
