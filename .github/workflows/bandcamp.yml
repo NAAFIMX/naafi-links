@@ -17,6 +17,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet beautifulsoup4 pillow
+      - name: Diagnostico
+        run: |
+          python - <<'PY'
+          import sys,re; sys.path.insert(0,'robot')
+          from actualizar import baja
+          from bs4 import BeautifulSoup
+          for u in ('music','merch'):
+              h=baja(f'https://naafi.bandcamp.com/{u}').decode()
+              s=BeautifulSoup(h,'html.parser')
+              print(f"::notice::{u} len={len(h)} titulo={re.search('<title>(.*?)</title>',h,re.S)[1].strip()!r} cruda={h.count('id=\"music-grid\"')},{h.count('music-grid-item')},{h.count('merch-grid-item')} sopa={len(s.select('li.music-grid-item'))},{len(s.select('li.merch-grid-item'))} grid={bool(s.select_one('#music-grid'))} i={[h[m.start()-30:m.start()+60] for m in re.finditer('music-grid',h)][:3]}")
+          PY
       - name: Leer Bandcamp y actualizar
         run: |
           set -o pipefail
