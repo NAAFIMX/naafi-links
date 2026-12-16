@@ -1,4 +1,7 @@
-// Lo escribe robot/actualizar.py a partir de Bandcamp. Se pueden corregir títulos, artistas y tipos: el robot los respeta.
+// Contenido de naafi.mx. Este es el archivo que se edita al sacar algo nuevo.
+// - discos: el más nuevo va arriba. "ruta" es su dirección en Bandcamp (subdominio/album o track/nombre).
+// - carrusel: láminas en orden; cada una apunta a un disco (por su ruta) o a un producto (por su id).
+// - productos: "precio" en null es agotado. "id" es el número del producto en Bandcamp.
 const DATOS = {
   "discos": [
     {"titulo": "Running / Supa Cheeks", "artista": "OMAAR", "ruta": "omaarmusic/album/running-supa-cheeks", "foto": "portadas/126.jpg"},
