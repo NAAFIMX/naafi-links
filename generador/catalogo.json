@@ -610,6 +610,75 @@
    "up": 1797443529407,
    "cw": 400,
    "cover": "/kings/cover.jpg"
+  },
+  "85603f76-40cd-4c64-bc57-41be6776f918": {
+   "title": "Running / Supa Cheeks",
+   "artists": "Omaar",
+   "cat": "NF124",
+   "date": "",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/running-supa-cheeks-2",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://omaarmusic.bandcamp.com/album/running-supa-cheeks"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/omaar/releases/4yg3aak2/running-supa-cheeks"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/running-supa-cheeks/7797630"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/running-supa-cheeks-omaar/on8qdk3nq393v"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/mx/album/running-supa-cheeks-single/6843121839"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/omaar-running-supa-cheeks?si=bcf1acad1fb14f0a8edbf3cfdd4b7ad7&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0Qf11A4KYsTb3T3ttYglxQ"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/585180499"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797450048572,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1770631495_10.jpg",
+   "pl": "",
+   "up": 1797450093205,
+   "cw": 400,
+   "cover": "/running-supa-cheeks-2/cover.jpg"
   }
  },
  "extra": [
