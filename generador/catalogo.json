@@ -338,6 +338,74 @@
    "up": 1797440487427,
    "cw": 400,
    "cover": "/progressive-tribes/cover.jpg"
+  },
+  "425bb428-ca20-40b7-8156-7f8820fd3c4d": {
+   "title": "Aguacero",
+   "artists": "Nick León",
+   "cat": "NF035",
+   "date": "2020-06-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/aguacero",
+   "upc": "8445162103862",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://nicknoexit.bandcamp.com/album/aguacero"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/nick-leon/releases/i3kwm4nf/aguacero"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/aguacero/4122723"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/aguacero-nick-leon/bi1zzj11d90nc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/aguacero/1513331633"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/nick-leon-aguacero"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/36oLq23Xk4NDNXVrAiyHXm"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/417178298"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797440636040,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a930625165_10.jpg",
+   "up": 1797440663405,
+   "cw": 400,
+   "cover": "/aguacero/cover.jpg"
   }
  },
  "extra": [
