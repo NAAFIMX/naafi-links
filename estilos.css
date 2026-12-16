@@ -181,6 +181,11 @@ nav a { padding-block: 12px; }
 .sonando b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sonando a { flex: none; text-decoration: underline; text-underline-offset: 3px; }
 .sonando button { width: 52px; padding: 0; border: 0; border-radius: 0; font-size: 28px; line-height: 1; }
+.sonando button[hidden] { display: none; }
+#cancion-antes, #cancion-sigue { flex: none; width: 44px; display: grid; place-items: center; }
+#cancion-antes { margin-right: -16px; }
+.sonando button svg { width: 22px; height: 22px; fill: currentColor; }
+#audio.oscuro { background: #333; }
 #reproductor iframe { display: block; width: 100%; height: 120px; border: 0; }
 .con-musica { padding-bottom: 170px; }
 
@@ -239,6 +244,8 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   #idioma { margin-left: auto; }
   #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
   #puntos { margin: 0; }
+  .sonando { gap: 8px; }
+  #cancion-antes { margin-right: -8px; }
   .lamina { grid-template-columns: minmax(0, 1fr); align-content: start; }
   .filtros { gap: 8px; }
   #busca { flex-basis: 100%; }

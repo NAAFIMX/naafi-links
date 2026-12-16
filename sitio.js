@@ -65,6 +65,8 @@ function traduce() {
   $('idioma').textContent = t('EN', 'ES');
   $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
   pintaDetalles();
+  $('cancion-antes').setAttribute('aria-label', t('Canción anterior', 'Previous track'));
+  $('cancion-sigue').setAttribute('aria-label', t('Canción siguiente', 'Next track'));
   $('cerrar-reproductor').setAttribute('aria-label', t('Cerrar reproductor', 'Close player'));
   pintaCatalogo();
   pintaTienda();
@@ -280,10 +282,14 @@ function toca({ clave, titulo, reproductor, pagina, esDisco }) {
   marco.allow = 'autoplay; encrypted-media';
   marco.src = reproductor;
   $('audio').replaceChildren(marco);
+  $('audio').classList.toggle('oscuro', reproductor.includes('bandcamp.com'));
+  // Los discos con varias canciones en SoundCloud llevan botones de anterior y siguiente
+  const conSaltos = reproductor.includes('w.soundcloud.com') && reproductor.includes('%2Fsets%2F');
+  ['cancion-antes', 'cancion-sigue'].forEach(id => { $(id).hidden = !conSaltos; });
   $('sonando-titulo').textContent = titulo;
   $('sonando-enlace').href = pagina;
-  $('sonando-enlace').dataset.es = esDisco ? 'Comprar en Bandcamp' : 'Ver en NTS';
-  $('sonando-enlace').dataset.en = esDisco ? 'Buy on Bandcamp' : 'View on NTS';
+  $('sonando-enlace').dataset.es = esDisco ? 'Comprar' : 'Ver en NTS';
+  $('sonando-enlace').dataset.en = esDisco ? 'Buy' : 'View on NTS';
   $('sonando-enlace').textContent = t($('sonando-enlace').dataset.es, $('sonando-enlace').dataset.en);
   $('sonando-enlace').toggleAttribute('data-compra', esDisco);
   $('reproductor').hidden = false;
@@ -294,12 +300,15 @@ function marcaSonando() {
   document.querySelectorAll('[data-disco], [data-tape]').forEach(e =>
     e.classList.toggle('activa', (e.dataset.disco || e.dataset.tape) === sonando));
 }
+const deSoundCloud = url => `https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&auto_play=true&color=%23000000&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false`;
 function tocaDisco(ruta) {
   const d = discos.find(x => x.ruta === ruta);
   toca({
     clave: ruta,
     titulo: `${d.titulo}, ${d.artista}`,
-    reproductor: `https://bandcamp.com/EmbeddedPlayer/${d.bandcamp}/size=medium/bgcol=ffffff/linkcol=000000/tracklist=true/transparent=true/`,
+    reproductor: d.soundcloud
+      ? deSoundCloud(`https://soundcloud.com/${d.soundcloud}`)
+      : `https://bandcamp.com/EmbeddedPlayer/${d.bandcamp}/size=medium/bgcol=333333/linkcol=ffffff/tracklist=true/`,
     pagina: urlBandcamp(ruta),
     esDisco: true,
   });
@@ -311,7 +320,7 @@ function tocaTape(ruta) {
     titulo: `CDMX Tapes: ${p.titulo}`,
     reproductor: p.audio.includes('mixcloud.com')
       ? `https://www.mixcloud.com/widget/iframe/?hide_cover=1&autoplay=1&feed=${encodeURIComponent(new URL(p.audio).pathname)}`
-      : `https://w.soundcloud.com/player/?url=${encodeURIComponent(p.audio.split('?')[0])}&auto_play=true&color=%23000000&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false`,
+      : deSoundCloud(p.audio.split('?')[0]),
     pagina: `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(ruta)}`,
     esDisco: false,
   });
@@ -333,6 +342,9 @@ document.addEventListener('click', e => {
   else if (x.dataset.tape) tocaTape(x.dataset.tape);
   else if (abreCompra(x.href)) e.preventDefault();
 });
+const ordena = orden => $('audio').firstElementChild?.contentWindow.postMessage(JSON.stringify({ method: orden }), 'https://w.soundcloud.com');
+$('cancion-antes').onclick = () => ordena('prev');
+$('cancion-sigue').onclick = () => ordena('next');
 $('cerrar-reproductor').onclick = () => {
   sonando = '';
   $('audio').replaceChildren();
