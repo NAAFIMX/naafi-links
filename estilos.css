@@ -188,7 +188,12 @@ nav a { padding-block: 12px; }
 #reproductor[hidden] { display: none; }
 .sonando { display: flex; align-items: center; gap: 16px; padding-left: max(16px, 3vw); }
 .sonando b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.sonando a { flex: none; text-decoration: underline; text-underline-offset: 3px; }
+#plataformas { display: flex; align-items: center; flex: none; }
+#plataformas a, #plataformas .compartir { display: grid; place-items: center; width: 46px; min-height: 48px; margin: 0; }
+#plataformas .nts { width: auto; padding-right: 10px; text-decoration: underline; text-underline-offset: 3px; }
+#plataformas a svg { width: 25px; height: 25px; fill: currentColor; }
+#plataformas text { font: 700 11px Simplex, Helvetica, Arial, sans-serif; fill: #000; }
+#plataformas .compartir svg { width: 25px; height: 25px; fill: none; }
 .sonando button { width: 52px; padding: 0; border: 0; border-radius: 0; font-size: 28px; line-height: 1; }
 .sonando button[hidden] { display: none !important; }
 #cancion-antes, #cancion-sigue { flex: none; width: 44px; display: grid; place-items: center; }
@@ -238,7 +243,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
 @media (hover: hover) {
   .reproduce:hover .boton-play { transform: scale(1.15); }
   .lamina h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
-  .compartir:hover { opacity: .55; }
+  .compartir:hover, #plataformas a:hover { opacity: .55; }
   nav a:hover, .nombre:hover b { text-decoration: underline; text-underline-offset: 3px; }
   #circulos-portada path:first-child:hover,
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
@@ -259,7 +264,10 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   #idioma { margin-left: auto; }
   #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
   #puntos { margin: 0; }
-  .sonando { gap: 8px; }
+  .sonando { flex-wrap: wrap; gap: 0 8px; }
+  #plataformas { order: 1; flex: 0 0 100%; margin-left: -11px; }
+  .con-musica { padding-bottom: 218px; }
+  .con-musica #aviso { bottom: 238px; }
   #cancion-antes { margin-right: -8px; }
   .lamina { grid-template-columns: minmax(0, 1fr); align-content: start; }
   .filtros { gap: 8px; }
