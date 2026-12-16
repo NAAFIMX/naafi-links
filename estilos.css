@@ -75,7 +75,18 @@ nav a { padding-block: 12px; }
 #circulos-portada .mitad { display: none; }
 
 /* ---------- Carrusel ---------- */
-#destacado { padding-block: clamp(32px, 5vw, 72px) clamp(20px, 3vw, 36px); }
+#destacado {
+  display: grid;
+  grid-template: "antes pista sigue" auto "puntos puntos puntos" auto / auto minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: clamp(16px, 3vw, 44px);
+  padding-block: clamp(32px, 5vw, 72px) clamp(20px, 3vw, 36px);
+}
+#antes { grid-area: antes; }
+#pista { grid-area: pista; }
+#sigue { grid-area: sigue; }
+#puntos { grid-area: puntos; }
+.flecha { width: 48px; padding: 0; font-size: 22px; line-height: 1; }
 #pista {
   display: flex;
   gap: 32px;
@@ -97,7 +108,7 @@ nav a { padding-block: 12px; }
 .lamina h2 { margin-bottom: 12px; font-size: clamp(30px, 5.4vw, 72px); overflow-wrap: break-word; }
 .lamina p { font-size: clamp(17px, 2vw, 24px); }
 #puntos { display: flex; justify-content: center; margin-top: clamp(12px, 2vw, 24px); }
-#puntos[hidden] { display: none; }
+#destacado [hidden] { display: none; }
 #puntos button { display: grid; place-items: center; width: 32px; padding: 0; border: 0; }
 #puntos button::before { content: ""; width: 12px; height: 12px; border: 2px solid currentColor; border-radius: 50%; }
 #puntos button[aria-current="true"]::before { background: currentColor; }
@@ -179,6 +190,7 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   nav a:hover, .ficha:hover b { text-decoration: underline; text-underline-offset: 3px; }
   #circulos-portada path:first-child:hover,
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
+  .flecha:hover { background: var(--fondo); color: var(--tinta); }
   #nombres button:hover { border-color: var(--tinta); }
   #redes a:hover { opacity: .55; }
 }
@@ -193,6 +205,8 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   header { flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
   nav { order: 1; width: 100%; justify-content: space-between; gap: 8px; margin: 0; }
   #idioma { margin-left: auto; }
+  #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
+  #puntos { margin: 0; }
   .lamina { grid-template-columns: minmax(0, 1fr); align-content: start; }
   .filtros { gap: 8px; }
   #busca { flex-basis: 100%; }

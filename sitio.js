@@ -49,6 +49,8 @@ function traduce() {
   });
   $('busca').placeholder = t('Buscar artista o título', 'Search artist or title');
   $('busca').setAttribute('aria-label', $('busca').placeholder);
+  $('antes').setAttribute('aria-label', t('Anterior', 'Previous'));
+  $('sigue').setAttribute('aria-label', t('Siguiente', 'Next'));
   $('idioma').textContent = t('EN', 'ES');
   $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
   pintaDetalles();
@@ -79,7 +81,7 @@ pista.innerHTML = laminasDatos.map((d, i) => `${enlace('lamina', urlBandcamp(d.r
   <div><h2>${escapa(d.titulo)}</h2><p></p></div></a>`).join('');
 $('puntos').innerHTML = laminasDatos.map((d, i) =>
   `<button aria-label="${i + 1} / ${laminasDatos.length}: ${escapa(d.titulo)}"></button>`).join('');
-$('puntos').hidden = laminasDatos.length < 2;
+['puntos', 'antes', 'sigue'].forEach(id => { $(id).hidden = laminasDatos.length < 2; });
 
 const laminas = [...pista.children];
 const puntos = [...$('puntos').children];
@@ -94,6 +96,8 @@ pista.addEventListener('keydown', e => {
   if (paso) { e.preventDefault(); irA(actual() + paso); }
 });
 puntos.forEach((p, i) => { p.onclick = () => irA(i); });
+$('antes').onclick = () => irA(actual() - 1);
+$('sigue').onclick = () => irA(actual() + 1);
 marcaPunto();
 
 /* ---------- Catálogo ---------- */

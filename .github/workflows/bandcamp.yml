@@ -17,7 +17,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet beautifulsoup4 pillow
-      - run: python robot/actualizar.py
+      - name: Leer Bandcamp y actualizar
+        run: |
+          set -o pipefail
+          python robot/actualizar.py 2>&1 | tee salida.txt || { echo "::error::$(tail -n 12 salida.txt | tr '\n' '~')"; exit 1; }
+          echo "::notice::$(tail -n 3 salida.txt | tr '\n' ' ')"
       - name: Publicar si hubo cambios
         env:
           GH_TOKEN: ${{ github.token }}
