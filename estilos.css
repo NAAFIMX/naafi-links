@@ -97,6 +97,7 @@ nav a { padding-block: 12px; }
 .lamina h2 { margin-bottom: 12px; font-size: clamp(30px, 5.4vw, 72px); overflow-wrap: break-word; }
 .lamina p { font-size: clamp(17px, 2vw, 24px); }
 #puntos { display: flex; justify-content: center; margin-top: clamp(12px, 2vw, 24px); }
+#puntos[hidden] { display: none; }
 #puntos button { display: grid; place-items: center; width: 32px; padding: 0; border: 0; }
 #puntos button::before { content: ""; width: 12px; height: 12px; border: 2px solid currentColor; border-radius: 50%; }
 #puntos button[aria-current="true"]::before { background: currentColor; }

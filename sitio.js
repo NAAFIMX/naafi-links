@@ -1,4 +1,4 @@
-// Funciones de naafi.mx. Los discos, productos y destacados se editan en datos.js.
+// Funciones de naafi.mx. Los discos, productos y carrusel salen de datos.js.
 'use strict';
 
 const DISCOS_AL_INICIO = 15;
@@ -8,23 +8,32 @@ const $ = id => document.getElementById(id);
 const escapa = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const sinAcentos = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const urlBandcamp = ruta => ruta.replace(/^([^/]+)/, 'https://$1.bandcamp.com');
-const filas = texto => texto.trim().split('\n').map(l => l.split('|').map(x => x.trim()));
 const enlace = (clase, url) => `<a class="${clase}" href="${url}" target="_blank" rel="noopener"`;
 
 /* ---------- Datos ---------- */
-const discos = filas(DISCOS).map(([titulo, artista, ruta], i, todos) => ({
-  titulo,
-  artista,
-  url: urlBandcamp(ruta),
-  foto: `portadas/${String(todos.length - i).padStart(3, '0')}.jpg`,
-  compilacion: artista === 'V/A' || artista === 'N.A.A.F.I',
-  artistas: artista.split(/ & |, /),
+const discos = DATOS.discos.map(d => ({
+  ...d,
+  compilacion: d.artista === 'V/A' || d.artista === 'N.A.A.F.I',
+  artistas: d.artista.split(/ & |, /),
 }));
-const productos = filas(PRODUCTOS).map(([titulo, tipo, precio, ruta], i) => ({
-  titulo, tipo, precio,
-  url: urlBandcamp(ruta),
-  foto: `tienda/${String(i + 1).padStart(2, '0')}.jpg`,
-}));
+const productos = DATOS.productos;
+
+// Tipos de producto: [español, inglés]
+const TIPOS = {
+  c3: ['3 CD', '3 CD'],
+  cd: ['CD', 'CD'],
+  lp: ['Vinilo', 'Vinyl'],
+  pl: ['Playera', 'T-shirt'],
+  su: ['Sudadera', 'Hoodie'],
+  ca: ['Casete', 'Cassette'],
+  ri: ['Rifa', 'Raffle'],
+  ll: ['Llavero', 'Keychain'],
+  oc: ['Ocarina', 'Ocarina'],
+};
+const describe = p => [
+  p.tipo && t(...(TIPOS[p.tipo] || [p.tipo, p.tipo])),
+  p.precio || t('agotado', 'sold out'),
+].filter(Boolean).join(', ');
 
 /* ---------- Idioma ---------- */
 let ingles = false;
@@ -42,6 +51,7 @@ function traduce() {
   $('busca').setAttribute('aria-label', $('busca').placeholder);
   $('idioma').textContent = t('EN', 'ES');
   $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
+  pintaDetalles();
   pintaCatalogo();
   pintaTienda();
 }
@@ -53,15 +63,27 @@ $('idioma').onclick = () => {
 
 /* ---------- Carrusel ---------- */
 const pista = $('pista');
-pista.innerHTML = DESTACADOS.map((d, i) => `${enlace('lamina', urlBandcamp(d.ruta))}>
+const laminasDatos = DATOS.carrusel.map(c => {
+  const d = c.disco ? discos.find(x => x.ruta === c.disco) : productos.find(x => x.id === c.producto);
+  return d && { ...d, foto: c.foto, producto: Boolean(c.producto) };
+}).filter(Boolean);
+
+function pintaDetalles() {
+  pista.querySelectorAll('.lamina p').forEach((p, i) => {
+    const d = laminasDatos[i];
+    p.textContent = d.producto ? [d.artista, describe(d)].filter(Boolean).join('. ') : d.artista;
+  });
+}
+pista.innerHTML = laminasDatos.map((d, i) => `${enlace('lamina', urlBandcamp(d.ruta))}>
   <img class="foto" src="${d.foto}" width="800" height="800" alt=""${i ? ' loading="lazy"' : ''}>
-  <div><h2>${escapa(d.titulo)}</h2><p>${escapa(d.detalle)}</p></div></a>`).join('');
-$('puntos').innerHTML = DESTACADOS.map((d, i) =>
-  `<button aria-label="${i + 1} / ${DESTACADOS.length}: ${escapa(d.titulo)}"></button>`).join('');
+  <div><h2>${escapa(d.titulo)}</h2><p></p></div></a>`).join('');
+$('puntos').innerHTML = laminasDatos.map((d, i) =>
+  `<button aria-label="${i + 1} / ${laminasDatos.length}: ${escapa(d.titulo)}"></button>`).join('');
+$('puntos').hidden = laminasDatos.length < 2;
 
 const laminas = [...pista.children];
 const puntos = [...$('puntos').children];
-const ancho = () => laminas[1].offsetLeft - laminas[0].offsetLeft;
+const ancho = () => (laminas[1] ? laminas[1].offsetLeft - laminas[0].offsetLeft : pista.clientWidth) || 1;
 const actual = () => Math.round(pista.scrollLeft / ancho());
 const irA = i => pista.scrollTo({ left: ((i + laminas.length) % laminas.length) * ancho() });
 const marcaPunto = () => puntos.forEach((p, i) => p.setAttribute('aria-current', i === actual()));
@@ -91,7 +113,7 @@ function pintaCatalogo() {
   const tope = DISCOS_AL_INICIO + (dosColumnas.matches ? DISCOS_AL_INICIO % 2 : 0);
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
-  $('lista').innerHTML = visibles.map(d => `${enlace('ficha', d.url)}>
+  $('lista').innerHTML = visibles.map(d => `${enlace('ficha', urlBandcamp(d.ruta))}>
     <img class="foto" src="${d.foto}" width="400" height="400" alt="" loading="lazy">
     <b>${escapa(d.titulo)}</b><span>${escapa(d.artista)}</span></a>`).join('');
 
@@ -141,9 +163,9 @@ function pintaTienda() {
   const disponibles = productos.filter(p => p.precio);
   const agotados = productos.filter(p => !p.precio);
   const visibles = tiendaCompleta ? [...disponibles, ...agotados] : disponibles.slice(0, PRODUCTOS_AL_INICIO);
-  $('productos').innerHTML = visibles.map(p => `${enlace(p.precio ? 'ficha' : 'ficha agotado', p.url)}>
+  $('productos').innerHTML = visibles.map(p => `${enlace(p.precio ? 'ficha' : 'ficha agotado', urlBandcamp(p.ruta))}>
     <img class="foto" src="${p.foto}" width="400" height="400" alt="" loading="lazy">
-    <b>${escapa(p.titulo)}</b><span>${t(...TIPOS[p.tipo])}, ${p.precio ? `$${p.precio} USD` : t('agotado', 'sold out')}</span></a>`).join('');
+    <b>${escapa([p.artista, p.titulo].filter(Boolean).join(', '))}</b><span>${escapa(describe(p))}</span></a>`).join('');
   $('mas-productos').textContent = tiendaCompleta
     ? t('Ver menos', 'Show less')
     : t(`Ver los ${productos.length} productos`, `Show all ${productos.length} products`);

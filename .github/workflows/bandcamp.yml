@@ -1,17 +1,32 @@
+# Una vez al día revisa Bandcamp y, si algo cambió, actualiza naafi.mx.
 name: Actualizar desde Bandcamp
 on:
+  schedule:
+    - cron: '17 12 * * *' # 6:17 am en la Ciudad de México
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ['.github/workflows/bandcamp.yml']
+    branches: [robot]
 permissions:
-  contents: read
+  contents: write
+  pages: write
+concurrency: bandcamp
 jobs:
-  prueba:
+  actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Probar acceso
+      - uses: actions/checkout@v4
+      - run: pip install --quiet beautifulsoup4 pillow
+      - run: python robot/actualizar.py
+      - name: Publicar si hubo cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          for u in https://naafi.bandcamp.com/music https://naafi.bandcamp.com/merch https://f4.bcbits.com/img/a1770631495_16.jpg; do
-            code=$(curl -sS -o /tmp/x -w '%{http_code}' "$u"); echo "::notice::$u $code bytes=$(wc -c </tmp/x) discos=$(grep -c music-grid-item /tmp/x || true) productos=$(grep -c merch-grid-item /tmp/x || true)"
-          done
+          git add -A portadas tienda carrusel datos.js index.html
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git config user.name "robot naafi.mx"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Actualización desde Bandcamp"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
+          if [ "$GITHUB_REF_NAME" = main ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi

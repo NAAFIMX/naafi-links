@@ -1,8 +1,9 @@
 # naafi.mx
 
 - Página principal de NAAFI:
-  - `datos.js`: discos, carrusel y productos. Es lo que se edita al sacar algo nuevo.
-  - `portadas/` y `tienda/`: fotos.
+  - `datos.js`: discos, carrusel y productos. **Lo escribe solo `robot/actualizar.py`** una vez al día a partir de Bandcamp. Los títulos, artistas y tipos que ya están se respetan, así que se pueden corregir a mano.
+  - `portadas/`, `tienda/` y `carrusel/`: fotos. También las baja y las borra el robot.
+  - `.github/workflows/bandcamp.yml`: el horario del robot. Para correrlo en el momento: Actions > Actualizar desde Bandcamp > Run workflow.
   - `index.html`, `estilos.css`, `sitio.js`, `fuentes/`: estructura, diseño, funciones y tipografía.
   - Al cambiar `estilos.css`, `datos.js` o `sitio.js`, subir el número `?v=` en `index.html` para que los navegadores carguen lo nuevo.
 - `links/`: lista de multi links.

@@ -1,189 +1,170 @@
-// Contenido de naafi.mx. Este es el archivo que se edita al sacar algo nuevo.
-
-// DISCOS: título | artista | ruta en Bandcamp (subdominio/album o track/nombre)
-// El más nuevo va arriba. Su portada (400 x 400) se guarda en portadas/ con el número que sigue: 127.jpg, 128.jpg...
-const DISCOS = `
-Running / Supa Cheeks|OMAAR|omaarmusic/album/running-supa-cheeks
-Tribal 2014|N.A.A.F.I|naafi/album/tribal-2014
-Atrabancado|DNZA, Undrwght & Entrañas|dnza/album/atrabancado
-Loss Index|Imaabs & Other Islands|imaabs/album/loss-index
-Driving Force|WRACK|wrack90/album/driving-force
-Cascabel|Marc Homer|marchomer/track/cascabel-2
-Insurgencia|Nene Moné|nenemone/album/insurgencia
-Se Picó|Cucarazha|cucarazha/track/se-pic
-NXE 2|Endgame & Dj Narciso|endgamexo/album/nxe-2
-Veneno|Haro|iamharo/album/veneno
-PIRATA 7|N.A.A.F.I|naafi/album/pirata-7
-Ravengue|Keynoise|keynoise/album/ravengue
-SE LO WA METER|Three Corners|three33corners/track/se-lo-wa-meter
-Sclera|Manuka Honey & T.NO|manuka-honey/track/sclera
-Visions|BJF|djbjf/album/visions
-Epic & Ella Quiere Party|DJMouse & Alan Rosales|alanrosales/album/epic-ella-quiere-party
-Potpourri|Debit|yourdebit/album/potpourri
-Kunuku|Candy Coup|candycoup/album/kunuku
-TVNKVNTVN|Amantra, Genosidra|amantra1/album/tvnkvntvn
-Tábano|LAO|laolaolao/track/t-bano
-Soraya|Elika & Keynoise|elikair/album/soraya
-Mechabatuca|Eisebelle|eisebelle/album/mechabatuca
-Lotus Chasm & Tanaka|Sonia Calico & WRACK|wrack90/album/lotus-chasm-tanaka
-Camomila|Lupone|lupone/track/camomila
-VAI DJ + FORTY|Clementaum|clementaum/album/vai-dj-forty
-TRIBAL 2025|N.A.A.F.I|naafi/album/tribal-2025
-NAAFI.zip 2025|N.A.A.F.I|naafi/album/naafi-zip-2025
-Rituales|Tufi|tufi/album/rituales
-Abismo|Clap Freckles|clapfreckles/track/abismo
-En El Fondo Hay asiento|Entrañas & Zunfo|entranas/track/en-el-fondo-hay-asiento
-Ce Eh|jtamul|jtamulmusic/album/ce-eh
-Na Pista|King Kami|kingkami01/track/na-pista
-Hotwire|J. Córdova|jcordova/album/hotwire
-Kaosmetrik|fransia 98|fransia98/album/kaosmetrik
-Negdedunn - Mizik pou la Klib|Negdedunn|negdedunn/track/negdedunn-mizik-pou-la-klib
-SUPE|WRACK|wrack90/album/supe
-Laser Donker|DNZA|dnza/track/laser-donker
-LUXURIA|FLOR2K & XXVENECO|flor2k/track/luxuria
-Sin Afuera|Imaabs & Other Islands|imaabs/album/sin-afuera
-Memory Index 3035|Microhm|microhm/track/memory-index-3035
-Senssorial|Freebot|freebot/album/senssorial
-CHAMA|TRA FO|tra-fo/album/chama
-Gashadokuro|Candy Coup|candycoup/track/gashadokuro
-Altar|Zutzut|zutzut/album/altar
-CRIMINALA NEKIUCHEK|Goro|goro108/track/criminala-nekiuchek
-Zozobra|Loe|loebeats/album/zozobra
-Furia Bajío|Ruido con H|ruidoconh/track/furia-baj-o-2
-BALKAN PRINCE CHRONICLES VOL. 2|Goro|goro108/album/balkan-prince-chronicles-vol-2
-El Infierno|Dj Fucci & Jensen Interceptor|djfucci/album/el-infierno
-Fragments|Blck Mamba|blckmamba/album/fragments
-BADDDMANNN|WOST & Pedro Da Linha|wostmusic/track/badddmannn
-Kings|OMAAR|omaarmusic/album/kings
-Ceiba|juanny|dj-juanny/track/ceiba
-Elixyr|Tatyana Jane|tatyanajane/album/elixyr
-Tehuacán|El Chico Callado|elchicocallado/track/tehuac-n
-Surge|MALO2K|malo2k/album/surge
-BUZZBUZZ|WRACK|wrack90/track/buzzbuzz
-Sinais Remixes|Bianca Oblivion & ONHELL|biancaoblivion/album/sinais-remixes
-Sinais (The Glitch Mob Remix)|Bianca Oblivion & ONHELL|biancaoblivion/track/sinais-the-glitch-mob-remix
-Chapultepec|LAO|laolaolao/album/chapultepec
-Badda (Sinais VIP)|Bianca Oblivion|biancaoblivion/track/badda-sinais-vip
-NAAFI.zip|N.A.A.F.I|naafi/album/naafi-zip
-Santo Tambor|Nico|nicodf/track/santo-tambor
-Sobrio|Isaac Soto|isaacsotomusic/album/sobrio
-FRESEO|Dj Fucci|djfucci/track/freseo
-Ñañaras|Loe|naafi/track/a-aras
-PIRATA 666|V/A|naafi/album/pirata-666
-Desgarradura|Abssys|abssys/album/desgarradura
-Tinker|WRACK|wrack90/album/tinker
-Sinais|Bianca Oblivion & ONHELL|biancaoblivion/track/sinais
-Costa Brava|Imaabs & Merca Bae|imaabs/album/costa-brava
-Milpa|Dj Fucci|djfucci/album/milpa
-Formato Funky|OMAAR & Cid Rim|omaarmusic/track/formato-funky
-Sendero|LAO|laolaolao/album/sendero-2
-HA DA HE HE|Dj Babatr|djbabatr/track/ha-da-he-he
-El fin de un mundo en común|Crisis|cr1s1s666/album/el-fin-de-un-mundo-en-com-n
-Si|Nico|nicodf/album/si
-Guacamaya|LAO & Dj Fucci|laolaolao/track/guacamaya
-Pesadillas y caramelos|Moro la Flor|morolaflor/album/pesadillas-y-caramelos
-Marcha|OMAAR|omaarmusic/album/marcha
-MERDEKA|Animistic Beliefs|animisticbeliefs/album/merdeka
-Vestigio|El Irreal Veintiuno|elirrealveintiuno/album/vestigio
-PIRATA 5|V/A|naafi/album/pirata-5
-Stamina|Bapari|bapari/album/stamina
-Desire Path|Lila Tirando a Violeta|naafi/album/desire-path
-Fauna|Dj Fucci|djfucci/album/fauna
-SUCHITOTO|juanny|dj-juanny/album/suchitoto
-A Time To Die|Angel-Ho|angelho/album/a-time-to-die
-Descifrar|Imaabs|imaabs/album/descifrar-2
-Industrial Princess|Manuka Honey|manuka-honey/album/industrial-princess
-Drum Temple|OMAAR|omaarmusic/album/drum-temple
-GET FREE|TYGAPAW|tygapaw/album/get-free
-Fiebre|DNGDNGDNG / Dengue Dengue Dengue|denguedenguedengue/album/fiebre
-Seguridad|Gaika|gaika/album/seguridad
-Aguacero|Nick León|nicknoexit/album/aguacero
-NAAFI X|V/A|naafi/album/naafi-x
-Tierra del Fuego|TAYHANA|tayhana/album/tierra-del-fuego
-Despertar 醒|WRACK|wrack90/album/despertar
-SYSTEM|Debit|yourdebit/album/system
-fake dói|LAO|laolaolao/track/fake-d-i
-Turbio|Wasted Fates|wastedfates/album/turbio
-Solo|LAO|laolaolao/track/solo
-Time to Waste ft. Bclip|LAO|laolaolao/track/time-to-waste-ft-bclip
-Vs|Defensa|naafi/album/vs
-Testigo|Lechuga Zafiro|lechugazafiro/album/testigo
-La Siniestra Extravagancia / Político Pobre|Espectro Caudillo|naafi/album/la-siniestra-extravagancia-pol-tico-pobre
-Mundialero|Wasted Fates|wastedfates/album/mundialero
-Animus|Debit|yourdebit/album/animus
-TOTOTO RMXS|MC Bin Laden|naafi/album/tototo-rmxs
-Progressive Tribes|OMAAR|omaarmusic/album/progressive-tribes
-Tototo|MC Bin Laden|naafi/album/tototo
-PIRATA 4|N.A.A.F.I|naafi/album/pirata-4-2
-TRÅ|Füete Billete|naafi/album/tr
-#Geminiss|Smurphy|naafi/album/geminiss
-Catedral|LAO|laolaolao/album/catedral
-Distancia|Imaabs|imaabs/album/distancia
-Extravío|Imaabs|imaabs/album/extrav-o
-GTR|OMAAR|omaarmusic/album/gtr
-NO!|OMAAR|omaarmusic/album/no
-La Devoración|Kali Mutsa & Imaabs|naafi/album/la-devoraci-n
-NAAFI 2.0|V/A|naafi/album/naafi-20
-Perfil|LAO|laolaolao/album/perfil
-Placas|Zutzut|zutzut/album/placas
-PIRATA 3|N.A.A.F.I|naafi/album/pirata-3
-PIRATA 2|N.A.A.F.I|naafi/album/pirata-2
-PIRATA|N.A.A.F.I|naafi/album/pirata
-`;
-
-// DESTACADOS: las láminas del carrusel, en orden. Fotos de 800 x 800.
-const DESTACADOS = [
-  { titulo: 'Running / Supa Cheeks', detalle: 'OMAAR', ruta: 'omaarmusic/album/running-supa-cheeks', foto: 'portadas/destacado.jpg' },
-  { titulo: 'Atrabancado', detalle: 'DNZA, Undrwght & Entrañas', ruta: 'dnza/album/atrabancado', foto: 'portadas/d-atrabancado.jpg' },
-  { titulo: 'Loss Index', detalle: 'Imaabs & Other Islands', ruta: 'imaabs/album/loss-index', foto: 'portadas/d-loss-index.jpg' },
-  { titulo: 'Tribal 2014', detalle: '3 CD, $20 USD', ruta: 'naafi/album/tribal-2014', foto: 'tienda/d-tribal-2014.jpg' },
-  { titulo: 'Loss Index', detalle: 'Imaabs & Other Islands. CD, $12 USD', ruta: 'imaabs/album/loss-index', foto: 'tienda/d-loss-index.jpg' },
-];
-
-// PRODUCTOS: título | tipo | precio en USD (vacío = agotado) | ruta en Bandcamp
-// La foto es tienda/NN.jpg según su lugar en la lista, así que los productos nuevos van al final.
-const PRODUCTOS = `
-Tribal 2014|c3|20|naafi/album/tribal-2014
-Imaabs & Other Islands, Loss Index|cd|12|imaabs/album/loss-index
-DJ KEYCHAIN|ll||naafi/merch/dj-keychain
-NAAFI RAFFLE|ri||naafi/merch/naafi-raffle-2
-TRIBAL 2025|pl|35|naafi/merch/tribal-2025
-NAAFI XV|pl|35|naafi/merch/naafi-xv
-Raffle + NAAFI.zip|ri||naafi/merch/raffle-naafi-zip
-HUAUTLA|pl||naafi/merch/huautla
-★ LA NOCHE|pl||naafi/merch/la-noche
-CAIFÁN|pl||naafi/merch/caif-n
-NAAFI SUMMER RAFFLE 2023|ri||naafi/merch/naafi-summer-raffle-2023
-ANGEL|pl|25|naafi/merch/angel
-DOG|pl|25|naafi/merch/dog
-NAAFI RAFFLE 2022|ri||naafi/merch/naafi-raffle-2022
-NAAFI BPM TARGET HOODIE|su||naafi/merch/naafi-bpm-target-hoodie
-NAAFI BPM TARGET|pl||naafi/merch/naafi-bpm-target
-Animistic Beliefs, MERDEKA (2 × 12")|lp|35|animisticbeliefs/album/merdeka
-NAAFI HOCICO|pl||naafi/merch/naafi-hocico
-Lila Tirando a Violeta, Desire Path|oc||naafi/album/desire-path
-Lila Tirando a Violeta, Desire Path|ca||naafi/album/desire-path
-Imaabs, Descifrar|lp|25|imaabs/album/descifrar-2
-Manuka Honey, Industrial Princess|pl||manuka-honey/merch/industrial-princess-limited-tshirt
-OMAAR, Drum Temple|lp|25|omaarmusic/album/drum-temple
-CD|pl|30|naafi/merch/cd
-MAGIC|pl|30|naafi/merch/magic
-NA*A*FI|pl||naafi/merch/na-a-fi
-NAAFI PILL|pl||naafi/merch/naafi-pill
-NAAFI SK8|pl||naafi/merch/naafi-sk8
-NAAFI* CROP|pl||naafi/merch/naafi-crop
-VINYL|pl|25|naafi/merch/vinyl
-`;
-
-// Tipos de producto: [español, inglés]
-const TIPOS = {
-  c3: ['3 CD', '3 CD'],
-  cd: ['CD', 'CD'],
-  lp: ['Vinilo', 'Vinyl'],
-  pl: ['Playera', 'T-shirt'],
-  su: ['Sudadera', 'Hoodie'],
-  ca: ['Casete', 'Cassette'],
-  ri: ['Rifa', 'Raffle'],
-  ll: ['Llavero', 'Keychain'],
-  oc: ['Ocarina', 'Ocarina'],
+// Lo escribe robot/actualizar.py a partir de Bandcamp. Se pueden corregir títulos, artistas y tipos: el robot los respeta.
+const DATOS = {
+  "discos": [
+    {"titulo": "Running / Supa Cheeks", "artista": "OMAAR", "ruta": "omaarmusic/album/running-supa-cheeks", "foto": "portadas/126.jpg"},
+    {"titulo": "Tribal 2014", "artista": "N.A.A.F.I", "ruta": "naafi/album/tribal-2014", "foto": "portadas/125.jpg"},
+    {"titulo": "Atrabancado", "artista": "DNZA, Undrwght & Entrañas", "ruta": "dnza/album/atrabancado", "foto": "portadas/124.jpg"},
+    {"titulo": "Loss Index", "artista": "Imaabs & Other Islands", "ruta": "imaabs/album/loss-index", "foto": "portadas/123.jpg"},
+    {"titulo": "Driving Force", "artista": "WRACK", "ruta": "wrack90/album/driving-force", "foto": "portadas/122.jpg"},
+    {"titulo": "Cascabel", "artista": "Marc Homer", "ruta": "marchomer/track/cascabel-2", "foto": "portadas/121.jpg"},
+    {"titulo": "Insurgencia", "artista": "Nene Moné", "ruta": "nenemone/album/insurgencia", "foto": "portadas/120.jpg"},
+    {"titulo": "Se Picó", "artista": "Cucarazha", "ruta": "cucarazha/track/se-pic", "foto": "portadas/119.jpg"},
+    {"titulo": "NXE 2", "artista": "Endgame & Dj Narciso", "ruta": "endgamexo/album/nxe-2", "foto": "portadas/118.jpg"},
+    {"titulo": "Veneno", "artista": "Haro", "ruta": "iamharo/album/veneno", "foto": "portadas/117.jpg"},
+    {"titulo": "PIRATA 7", "artista": "N.A.A.F.I", "ruta": "naafi/album/pirata-7", "foto": "portadas/116.jpg"},
+    {"titulo": "Ravengue", "artista": "Keynoise", "ruta": "keynoise/album/ravengue", "foto": "portadas/115.jpg"},
+    {"titulo": "SE LO WA METER", "artista": "Three Corners", "ruta": "three33corners/track/se-lo-wa-meter", "foto": "portadas/114.jpg"},
+    {"titulo": "Sclera", "artista": "Manuka Honey & T.NO", "ruta": "manuka-honey/track/sclera", "foto": "portadas/113.jpg"},
+    {"titulo": "Visions", "artista": "BJF", "ruta": "djbjf/album/visions", "foto": "portadas/112.jpg"},
+    {"titulo": "Epic & Ella Quiere Party", "artista": "DJMouse & Alan Rosales", "ruta": "alanrosales/album/epic-ella-quiere-party", "foto": "portadas/111.jpg"},
+    {"titulo": "Potpourri", "artista": "Debit", "ruta": "yourdebit/album/potpourri", "foto": "portadas/110.jpg"},
+    {"titulo": "Kunuku", "artista": "Candy Coup", "ruta": "candycoup/album/kunuku", "foto": "portadas/109.jpg"},
+    {"titulo": "TVNKVNTVN", "artista": "Amantra, Genosidra", "ruta": "amantra1/album/tvnkvntvn", "foto": "portadas/108.jpg"},
+    {"titulo": "Tábano", "artista": "LAO", "ruta": "laolaolao/track/t-bano", "foto": "portadas/107.jpg"},
+    {"titulo": "Soraya", "artista": "Elika & Keynoise", "ruta": "elikair/album/soraya", "foto": "portadas/106.jpg"},
+    {"titulo": "Mechabatuca", "artista": "Eisebelle", "ruta": "eisebelle/album/mechabatuca", "foto": "portadas/105.jpg"},
+    {"titulo": "Lotus Chasm & Tanaka", "artista": "Sonia Calico & WRACK", "ruta": "wrack90/album/lotus-chasm-tanaka", "foto": "portadas/104.jpg"},
+    {"titulo": "Camomila", "artista": "Lupone", "ruta": "lupone/track/camomila", "foto": "portadas/103.jpg"},
+    {"titulo": "VAI DJ + FORTY", "artista": "Clementaum", "ruta": "clementaum/album/vai-dj-forty", "foto": "portadas/102.jpg"},
+    {"titulo": "TRIBAL 2025", "artista": "N.A.A.F.I", "ruta": "naafi/album/tribal-2025", "foto": "portadas/101.jpg"},
+    {"titulo": "NAAFI.zip 2025", "artista": "N.A.A.F.I", "ruta": "naafi/album/naafi-zip-2025", "foto": "portadas/100.jpg"},
+    {"titulo": "Rituales", "artista": "Tufi", "ruta": "tufi/album/rituales", "foto": "portadas/099.jpg"},
+    {"titulo": "Abismo", "artista": "Clap Freckles", "ruta": "clapfreckles/track/abismo", "foto": "portadas/098.jpg"},
+    {"titulo": "En El Fondo Hay asiento", "artista": "Entrañas & Zunfo", "ruta": "entranas/track/en-el-fondo-hay-asiento", "foto": "portadas/097.jpg"},
+    {"titulo": "Ce Eh", "artista": "jtamul", "ruta": "jtamulmusic/album/ce-eh", "foto": "portadas/096.jpg"},
+    {"titulo": "Na Pista", "artista": "King Kami", "ruta": "kingkami01/track/na-pista", "foto": "portadas/095.jpg"},
+    {"titulo": "Hotwire", "artista": "J. Córdova", "ruta": "jcordova/album/hotwire", "foto": "portadas/094.jpg"},
+    {"titulo": "Kaosmetrik", "artista": "fransia 98", "ruta": "fransia98/album/kaosmetrik", "foto": "portadas/093.jpg"},
+    {"titulo": "Negdedunn - Mizik pou la Klib", "artista": "Negdedunn", "ruta": "negdedunn/track/negdedunn-mizik-pou-la-klib", "foto": "portadas/092.jpg"},
+    {"titulo": "SUPE", "artista": "WRACK", "ruta": "wrack90/album/supe", "foto": "portadas/091.jpg"},
+    {"titulo": "Laser Donker", "artista": "DNZA", "ruta": "dnza/track/laser-donker", "foto": "portadas/090.jpg"},
+    {"titulo": "LUXURIA", "artista": "FLOR2K & XXVENECO", "ruta": "flor2k/track/luxuria", "foto": "portadas/089.jpg"},
+    {"titulo": "Sin Afuera", "artista": "Imaabs & Other Islands", "ruta": "imaabs/album/sin-afuera", "foto": "portadas/088.jpg"},
+    {"titulo": "Memory Index 3035", "artista": "Microhm", "ruta": "microhm/track/memory-index-3035", "foto": "portadas/087.jpg"},
+    {"titulo": "Senssorial", "artista": "Freebot", "ruta": "freebot/album/senssorial", "foto": "portadas/086.jpg"},
+    {"titulo": "CHAMA", "artista": "TRA FO", "ruta": "tra-fo/album/chama", "foto": "portadas/085.jpg"},
+    {"titulo": "Gashadokuro", "artista": "Candy Coup", "ruta": "candycoup/track/gashadokuro", "foto": "portadas/084.jpg"},
+    {"titulo": "Altar", "artista": "Zutzut", "ruta": "zutzut/album/altar", "foto": "portadas/083.jpg"},
+    {"titulo": "CRIMINALA NEKIUCHEK", "artista": "Goro", "ruta": "goro108/track/criminala-nekiuchek", "foto": "portadas/082.jpg"},
+    {"titulo": "Zozobra", "artista": "Loe", "ruta": "loebeats/album/zozobra", "foto": "portadas/081.jpg"},
+    {"titulo": "Furia Bajío", "artista": "Ruido con H", "ruta": "ruidoconh/track/furia-baj-o-2", "foto": "portadas/080.jpg"},
+    {"titulo": "BALKAN PRINCE CHRONICLES VOL. 2", "artista": "Goro", "ruta": "goro108/album/balkan-prince-chronicles-vol-2", "foto": "portadas/079.jpg"},
+    {"titulo": "El Infierno", "artista": "Dj Fucci & Jensen Interceptor", "ruta": "djfucci/album/el-infierno", "foto": "portadas/078.jpg"},
+    {"titulo": "Fragments", "artista": "Blck Mamba", "ruta": "blckmamba/album/fragments", "foto": "portadas/077.jpg"},
+    {"titulo": "BADDDMANNN", "artista": "WOST & Pedro Da Linha", "ruta": "wostmusic/track/badddmannn", "foto": "portadas/076.jpg"},
+    {"titulo": "Kings", "artista": "OMAAR", "ruta": "omaarmusic/album/kings", "foto": "portadas/075.jpg"},
+    {"titulo": "Ceiba", "artista": "juanny", "ruta": "dj-juanny/track/ceiba", "foto": "portadas/074.jpg"},
+    {"titulo": "Elixyr", "artista": "Tatyana Jane", "ruta": "tatyanajane/album/elixyr", "foto": "portadas/073.jpg"},
+    {"titulo": "Tehuacán", "artista": "El Chico Callado", "ruta": "elchicocallado/track/tehuac-n", "foto": "portadas/072.jpg"},
+    {"titulo": "Surge", "artista": "MALO2K", "ruta": "malo2k/album/surge", "foto": "portadas/071.jpg"},
+    {"titulo": "BUZZBUZZ", "artista": "WRACK", "ruta": "wrack90/track/buzzbuzz", "foto": "portadas/070.jpg"},
+    {"titulo": "Sinais Remixes", "artista": "Bianca Oblivion & ONHELL", "ruta": "biancaoblivion/album/sinais-remixes", "foto": "portadas/069.jpg"},
+    {"titulo": "Sinais (The Glitch Mob Remix)", "artista": "Bianca Oblivion & ONHELL", "ruta": "biancaoblivion/track/sinais-the-glitch-mob-remix", "foto": "portadas/068.jpg"},
+    {"titulo": "Chapultepec", "artista": "LAO", "ruta": "laolaolao/album/chapultepec", "foto": "portadas/067.jpg"},
+    {"titulo": "Badda (Sinais VIP)", "artista": "Bianca Oblivion", "ruta": "biancaoblivion/track/badda-sinais-vip", "foto": "portadas/066.jpg"},
+    {"titulo": "NAAFI.zip", "artista": "N.A.A.F.I", "ruta": "naafi/album/naafi-zip", "foto": "portadas/065.jpg"},
+    {"titulo": "Santo Tambor", "artista": "Nico", "ruta": "nicodf/track/santo-tambor", "foto": "portadas/064.jpg"},
+    {"titulo": "Sobrio", "artista": "Isaac Soto", "ruta": "isaacsotomusic/album/sobrio", "foto": "portadas/063.jpg"},
+    {"titulo": "FRESEO", "artista": "Dj Fucci", "ruta": "djfucci/track/freseo", "foto": "portadas/062.jpg"},
+    {"titulo": "Ñañaras", "artista": "Loe", "ruta": "naafi/track/a-aras", "foto": "portadas/061.jpg"},
+    {"titulo": "PIRATA 666", "artista": "V/A", "ruta": "naafi/album/pirata-666", "foto": "portadas/060.jpg"},
+    {"titulo": "Desgarradura", "artista": "Abssys", "ruta": "abssys/album/desgarradura", "foto": "portadas/059.jpg"},
+    {"titulo": "Tinker", "artista": "WRACK", "ruta": "wrack90/album/tinker", "foto": "portadas/058.jpg"},
+    {"titulo": "Sinais", "artista": "Bianca Oblivion & ONHELL", "ruta": "biancaoblivion/track/sinais", "foto": "portadas/057.jpg"},
+    {"titulo": "Costa Brava", "artista": "Imaabs & Merca Bae", "ruta": "imaabs/album/costa-brava", "foto": "portadas/056.jpg"},
+    {"titulo": "Milpa", "artista": "Dj Fucci", "ruta": "djfucci/album/milpa", "foto": "portadas/055.jpg"},
+    {"titulo": "Formato Funky", "artista": "OMAAR & Cid Rim", "ruta": "omaarmusic/track/formato-funky", "foto": "portadas/054.jpg"},
+    {"titulo": "Sendero", "artista": "LAO", "ruta": "laolaolao/album/sendero-2", "foto": "portadas/053.jpg"},
+    {"titulo": "HA DA HE HE", "artista": "Dj Babatr", "ruta": "djbabatr/track/ha-da-he-he", "foto": "portadas/052.jpg"},
+    {"titulo": "El fin de un mundo en común", "artista": "Crisis", "ruta": "cr1s1s666/album/el-fin-de-un-mundo-en-com-n", "foto": "portadas/051.jpg"},
+    {"titulo": "Si", "artista": "Nico", "ruta": "nicodf/album/si", "foto": "portadas/050.jpg"},
+    {"titulo": "Guacamaya", "artista": "LAO & Dj Fucci", "ruta": "laolaolao/track/guacamaya", "foto": "portadas/049.jpg"},
+    {"titulo": "Pesadillas y caramelos", "artista": "Moro la Flor", "ruta": "morolaflor/album/pesadillas-y-caramelos", "foto": "portadas/048.jpg"},
+    {"titulo": "Marcha", "artista": "OMAAR", "ruta": "omaarmusic/album/marcha", "foto": "portadas/047.jpg"},
+    {"titulo": "MERDEKA", "artista": "Animistic Beliefs", "ruta": "animisticbeliefs/album/merdeka", "foto": "portadas/046.jpg"},
+    {"titulo": "Vestigio", "artista": "El Irreal Veintiuno", "ruta": "elirrealveintiuno/album/vestigio", "foto": "portadas/045.jpg"},
+    {"titulo": "PIRATA 5", "artista": "V/A", "ruta": "naafi/album/pirata-5", "foto": "portadas/044.jpg"},
+    {"titulo": "Stamina", "artista": "Bapari", "ruta": "bapari/album/stamina", "foto": "portadas/043.jpg"},
+    {"titulo": "Desire Path", "artista": "Lila Tirando a Violeta", "ruta": "naafi/album/desire-path", "foto": "portadas/042.jpg"},
+    {"titulo": "Fauna", "artista": "Dj Fucci", "ruta": "djfucci/album/fauna", "foto": "portadas/041.jpg"},
+    {"titulo": "SUCHITOTO", "artista": "juanny", "ruta": "dj-juanny/album/suchitoto", "foto": "portadas/040.jpg"},
+    {"titulo": "A Time To Die", "artista": "Angel-Ho", "ruta": "angelho/album/a-time-to-die", "foto": "portadas/039.jpg"},
+    {"titulo": "Descifrar", "artista": "Imaabs", "ruta": "imaabs/album/descifrar-2", "foto": "portadas/038.jpg"},
+    {"titulo": "Industrial Princess", "artista": "Manuka Honey", "ruta": "manuka-honey/album/industrial-princess", "foto": "portadas/037.jpg"},
+    {"titulo": "Drum Temple", "artista": "OMAAR", "ruta": "omaarmusic/album/drum-temple", "foto": "portadas/036.jpg"},
+    {"titulo": "GET FREE", "artista": "TYGAPAW", "ruta": "tygapaw/album/get-free", "foto": "portadas/035.jpg"},
+    {"titulo": "Fiebre", "artista": "DNGDNGDNG / Dengue Dengue Dengue", "ruta": "denguedenguedengue/album/fiebre", "foto": "portadas/034.jpg"},
+    {"titulo": "Seguridad", "artista": "Gaika", "ruta": "gaika/album/seguridad", "foto": "portadas/033.jpg"},
+    {"titulo": "Aguacero", "artista": "Nick León", "ruta": "nicknoexit/album/aguacero", "foto": "portadas/032.jpg"},
+    {"titulo": "NAAFI X", "artista": "V/A", "ruta": "naafi/album/naafi-x", "foto": "portadas/031.jpg"},
+    {"titulo": "Tierra del Fuego", "artista": "TAYHANA", "ruta": "tayhana/album/tierra-del-fuego", "foto": "portadas/030.jpg"},
+    {"titulo": "Despertar 醒", "artista": "WRACK", "ruta": "wrack90/album/despertar", "foto": "portadas/029.jpg"},
+    {"titulo": "SYSTEM", "artista": "Debit", "ruta": "yourdebit/album/system", "foto": "portadas/028.jpg"},
+    {"titulo": "fake dói", "artista": "LAO", "ruta": "laolaolao/track/fake-d-i", "foto": "portadas/027.jpg"},
+    {"titulo": "Turbio", "artista": "Wasted Fates", "ruta": "wastedfates/album/turbio", "foto": "portadas/026.jpg"},
+    {"titulo": "Solo", "artista": "LAO", "ruta": "laolaolao/track/solo", "foto": "portadas/025.jpg"},
+    {"titulo": "Time to Waste ft. Bclip", "artista": "LAO", "ruta": "laolaolao/track/time-to-waste-ft-bclip", "foto": "portadas/024.jpg"},
+    {"titulo": "Vs", "artista": "Defensa", "ruta": "naafi/album/vs", "foto": "portadas/023.jpg"},
+    {"titulo": "Testigo", "artista": "Lechuga Zafiro", "ruta": "lechugazafiro/album/testigo", "foto": "portadas/022.jpg"},
+    {"titulo": "La Siniestra Extravagancia / Político Pobre", "artista": "Espectro Caudillo", "ruta": "naafi/album/la-siniestra-extravagancia-pol-tico-pobre", "foto": "portadas/021.jpg"},
+    {"titulo": "Mundialero", "artista": "Wasted Fates", "ruta": "wastedfates/album/mundialero", "foto": "portadas/020.jpg"},
+    {"titulo": "Animus", "artista": "Debit", "ruta": "yourdebit/album/animus", "foto": "portadas/019.jpg"},
+    {"titulo": "TOTOTO RMXS", "artista": "MC Bin Laden", "ruta": "naafi/album/tototo-rmxs", "foto": "portadas/018.jpg"},
+    {"titulo": "Progressive Tribes", "artista": "OMAAR", "ruta": "omaarmusic/album/progressive-tribes", "foto": "portadas/017.jpg"},
+    {"titulo": "Tototo", "artista": "MC Bin Laden", "ruta": "naafi/album/tototo", "foto": "portadas/016.jpg"},
+    {"titulo": "PIRATA 4", "artista": "N.A.A.F.I", "ruta": "naafi/album/pirata-4-2", "foto": "portadas/015.jpg"},
+    {"titulo": "TRÅ", "artista": "Füete Billete", "ruta": "naafi/album/tr", "foto": "portadas/014.jpg"},
+    {"titulo": "#Geminiss", "artista": "Smurphy", "ruta": "naafi/album/geminiss", "foto": "portadas/013.jpg"},
+    {"titulo": "Catedral", "artista": "LAO", "ruta": "laolaolao/album/catedral", "foto": "portadas/012.jpg"},
+    {"titulo": "Distancia", "artista": "Imaabs", "ruta": "imaabs/album/distancia", "foto": "portadas/011.jpg"},
+    {"titulo": "Extravío", "artista": "Imaabs", "ruta": "imaabs/album/extrav-o", "foto": "portadas/010.jpg"},
+    {"titulo": "GTR", "artista": "OMAAR", "ruta": "omaarmusic/album/gtr", "foto": "portadas/009.jpg"},
+    {"titulo": "NO!", "artista": "OMAAR", "ruta": "omaarmusic/album/no", "foto": "portadas/008.jpg"},
+    {"titulo": "La Devoración", "artista": "Kali Mutsa & Imaabs", "ruta": "naafi/album/la-devoraci-n", "foto": "portadas/007.jpg"},
+    {"titulo": "NAAFI 2.0", "artista": "V/A", "ruta": "naafi/album/naafi-20", "foto": "portadas/006.jpg"},
+    {"titulo": "Perfil", "artista": "LAO", "ruta": "laolaolao/album/perfil", "foto": "portadas/005.jpg"},
+    {"titulo": "Placas", "artista": "Zutzut", "ruta": "zutzut/album/placas", "foto": "portadas/004.jpg"},
+    {"titulo": "PIRATA 3", "artista": "N.A.A.F.I", "ruta": "naafi/album/pirata-3", "foto": "portadas/003.jpg"},
+    {"titulo": "PIRATA 2", "artista": "N.A.A.F.I", "ruta": "naafi/album/pirata-2", "foto": "portadas/002.jpg"},
+    {"titulo": "PIRATA", "artista": "N.A.A.F.I", "ruta": "naafi/album/pirata", "foto": "portadas/001.jpg"}
+  ],
+  "carrusel": [
+    {"disco": "omaarmusic/album/running-supa-cheeks", "foto": "portadas/destacado.jpg"},
+    {"disco": "dnza/album/atrabancado", "foto": "portadas/d-atrabancado.jpg"},
+    {"disco": "imaabs/album/loss-index", "foto": "portadas/d-loss-index.jpg"},
+    {"producto": "2554604038", "foto": "tienda/d-tribal-2014.jpg"},
+    {"producto": "3229449686", "foto": "tienda/d-loss-index.jpg"}
+  ],
+  "productos": [
+    {"id": "2554604038", "titulo": "Tribal 2014", "artista": "", "tipo": "c3", "precio": "$20 USD", "ruta": "naafi/album/tribal-2014", "foto": "tienda/01.jpg"},
+    {"id": "3229449686", "titulo": "Loss Index", "artista": "Imaabs & Other Islands", "tipo": "cd", "precio": "$12 USD", "ruta": "imaabs/album/loss-index", "foto": "tienda/02.jpg"},
+    {"id": "1733252943", "titulo": "DJ KEYCHAIN", "artista": "", "tipo": "ll", "precio": null, "ruta": "naafi/merch/dj-keychain", "foto": "tienda/03.jpg"},
+    {"id": "176578931", "titulo": "NAAFI RAFFLE", "artista": "", "tipo": "ri", "precio": null, "ruta": "naafi/merch/naafi-raffle-2", "foto": "tienda/04.jpg"},
+    {"id": "3184196498", "titulo": "TRIBAL 2025", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/tribal-2025", "foto": "tienda/05.jpg"},
+    {"id": "3229319066", "titulo": "NAAFI XV", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/naafi-xv", "foto": "tienda/06.jpg"},
+    {"id": "2146973341", "titulo": "Raffle + NAAFI.zip", "artista": "", "tipo": "ri", "precio": null, "ruta": "naafi/merch/raffle-naafi-zip", "foto": "tienda/07.jpg"},
+    {"id": "2020862780", "titulo": "HUAUTLA", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/huautla", "foto": "tienda/08.jpg"},
+    {"id": "710223426", "titulo": "★ LA NOCHE", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/la-noche", "foto": "tienda/09.jpg"},
+    {"id": "538550686", "titulo": "CAIFÁN", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/caif-n", "foto": "tienda/10.jpg"},
+    {"id": "508326453", "titulo": "NAAFI SUMMER RAFFLE 2023", "artista": "", "tipo": "ri", "precio": null, "ruta": "naafi/merch/naafi-summer-raffle-2023", "foto": "tienda/11.jpg"},
+    {"id": "2581749184", "titulo": "ANGEL", "artista": "", "tipo": "pl", "precio": "$25 USD", "ruta": "naafi/merch/angel", "foto": "tienda/12.jpg"},
+    {"id": "3598284503", "titulo": "DOG", "artista": "", "tipo": "pl", "precio": "$25 USD", "ruta": "naafi/merch/dog", "foto": "tienda/13.jpg"},
+    {"id": "1884066731", "titulo": "NAAFI RAFFLE 2022", "artista": "", "tipo": "ri", "precio": null, "ruta": "naafi/merch/naafi-raffle-2022", "foto": "tienda/14.jpg"},
+    {"id": "3547722905", "titulo": "NAAFI BPM TARGET HOODIE", "artista": "", "tipo": "su", "precio": null, "ruta": "naafi/merch/naafi-bpm-target-hoodie", "foto": "tienda/15.jpg"},
+    {"id": "4136340874", "titulo": "NAAFI BPM TARGET", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/naafi-bpm-target", "foto": "tienda/16.jpg"},
+    {"id": "3726785809", "titulo": "MERDEKA (2 × 12\")", "artista": "Animistic Beliefs", "tipo": "lp", "precio": "$35 USD", "ruta": "animisticbeliefs/album/merdeka", "foto": "tienda/17.jpg"},
+    {"id": "1228049740", "titulo": "NAAFI HOCICO", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/naafi-hocico", "foto": "tienda/18.jpg"},
+    {"id": "3382330855", "titulo": "Desire Path", "artista": "Lila Tirando a Violeta", "tipo": "oc", "precio": null, "ruta": "naafi/album/desire-path", "foto": "tienda/19.jpg"},
+    {"id": "1588401160", "titulo": "Desire Path", "artista": "Lila Tirando a Violeta", "tipo": "ca", "precio": null, "ruta": "naafi/album/desire-path", "foto": "tienda/20.jpg"},
+    {"id": "1011057739", "titulo": "Descifrar", "artista": "Imaabs", "tipo": "lp", "precio": "$25 USD", "ruta": "imaabs/album/descifrar-2", "foto": "tienda/21.jpg"},
+    {"id": "3899082295", "titulo": "Industrial Princess", "artista": "Manuka Honey", "tipo": "pl", "precio": null, "ruta": "manuka-honey/merch/industrial-princess-limited-tshirt", "foto": "tienda/22.jpg"},
+    {"id": "2229625488", "titulo": "Drum Temple", "artista": "OMAAR", "tipo": "lp", "precio": "$25 USD", "ruta": "omaarmusic/album/drum-temple", "foto": "tienda/23.jpg"},
+    {"id": "502393897", "titulo": "CD", "artista": "", "tipo": "pl", "precio": "$30 USD", "ruta": "naafi/merch/cd", "foto": "tienda/24.jpg"},
+    {"id": "3576150114", "titulo": "MAGIC", "artista": "", "tipo": "pl", "precio": "$30 USD", "ruta": "naafi/merch/magic", "foto": "tienda/25.jpg"},
+    {"id": "1263054521", "titulo": "NA*A*FI", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/na-a-fi", "foto": "tienda/26.jpg"},
+    {"id": "3809485523", "titulo": "NAAFI PILL", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/naafi-pill", "foto": "tienda/27.jpg"},
+    {"id": "2764261355", "titulo": "NAAFI SK8", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/naafi-sk8", "foto": "tienda/28.jpg"},
+    {"id": "1654072374", "titulo": "NAAFI* CROP", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/naafi-crop", "foto": "tienda/29.jpg"},
+    {"id": "1072703006", "titulo": "VINYL", "artista": "", "tipo": "pl", "precio": "$25 USD", "ruta": "naafi/merch/vinyl", "foto": "tienda/30.jpg"}
+  ]
 };
