@@ -40,8 +40,6 @@ function traduce() {
   });
   $('busca').placeholder = t('Buscar artista o título', 'Search artist or title');
   $('busca').setAttribute('aria-label', $('busca').placeholder);
-  $('antes').setAttribute('aria-label', t('Anterior', 'Previous'));
-  $('sigue').setAttribute('aria-label', t('Siguiente', 'Next'));
   $('idioma').textContent = t('EN', 'ES');
   $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
   pintaCatalogo();
@@ -74,8 +72,6 @@ pista.addEventListener('keydown', e => {
   if (paso) { e.preventDefault(); irA(actual() + paso); }
 });
 puntos.forEach((p, i) => { p.onclick = () => irA(i); });
-$('antes').onclick = () => irA(actual() - 1);
-$('sigue').onclick = () => irA(actual() + 1);
 marcaPunto();
 
 /* ---------- Catálogo ---------- */

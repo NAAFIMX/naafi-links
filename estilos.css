@@ -96,9 +96,7 @@ nav a { padding-block: 12px; }
 .lamina:focus-visible { outline-offset: -3px; }
 .lamina h2 { margin-bottom: 12px; font-size: clamp(30px, 5.4vw, 72px); overflow-wrap: break-word; }
 .lamina p { font-size: clamp(17px, 2vw, 24px); }
-#controles { display: flex; align-items: center; gap: 6px; margin-top: clamp(16px, 2.4vw, 28px); }
-#controles > button { width: 48px; padding: 0; font-size: 22px; line-height: 1; }
-#puntos { display: flex; margin-left: auto; }
+#puntos { display: flex; justify-content: center; margin-top: clamp(12px, 2vw, 24px); }
 #puntos button { display: grid; place-items: center; width: 32px; padding: 0; border: 0; }
 #puntos button::before { content: ""; width: 12px; height: 12px; border: 2px solid currentColor; border-radius: 50%; }
 #puntos button[aria-current="true"]::before { background: currentColor; }
@@ -180,7 +178,6 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   nav a:hover, .ficha:hover b { text-decoration: underline; text-underline-offset: 3px; }
   #circulos-portada path:first-child:hover,
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
-  #controles > button:hover { background: var(--fondo); color: var(--tinta); }
   #nombres button:hover { border-color: var(--tinta); }
   #redes a:hover { opacity: .55; }
 }
