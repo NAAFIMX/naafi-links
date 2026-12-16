@@ -1,0 +1,17 @@
+name: Actualizar desde Bandcamp
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bandcamp.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probar acceso
+        run: |
+          for u in https://naafi.bandcamp.com/music https://naafi.bandcamp.com/merch https://f4.bcbits.com/img/a1770631495_16.jpg; do
+            code=$(curl -sS -o /tmp/x -w '%{http_code}' "$u"); echo "::notice::$u $code bytes=$(wc -c </tmp/x) discos=$(grep -c music-grid-item /tmp/x || true) productos=$(grep -c merch-grid-item /tmp/x || true)"
+          done
