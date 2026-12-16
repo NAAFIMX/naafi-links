@@ -39,7 +39,7 @@ dialog{border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding
 .r .n{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:8px}.r .n input{font-weight:700;border-color:transparent;padding-left:0;background:none}
 .go{align-self:center;padding:10px 4px;color:inherit;font-size:15px}.r button{padding:0;width:44px}
 </style>
-<header><h1>NAAFI Multi Link</h1><div class="acts"><span class="note" id="stat" role="status" style="align-self:center;margin:0"></span><button type="button" id="lb" aria-pressed="false">Catálogo</button><button type="button" id="new">Nuevo</button><button type="button" id="dup">Duplicar</button><button type="button" id="kb">Clave</button></div></header>
+<header><h1>NAAFI Multi Link</h1><div class="acts"><span class="note" id="stat" role="status" style="align-self:center;margin:0"></span><button type="button" id="new">Nuevo</button><button type="button" id="lb" aria-pressed="false">Catálogo</button><button type="button" id="kb">Clave</button></div></header>
 <style>
 #lib{padding:20px}.lt{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}.lt input{flex:1 1 240px;width:auto}.lt select{width:auto}
 #cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:30px 18px;align-items:start}
@@ -123,7 +123,7 @@ function cards(){if(!lib)return;const q=norm($('q').value),o=$('so').value;
     const c=el('button',{type:'button',className:'k',textContent:P?'Copiar link':going(k)?'Creando link…':'Aún sin link',style:P?'':'opacity:.55',onclick:()=>{if(P)clip(P,'Copiado: '+P,c);else if(going(k))$('lm').textContent='El link de '+r.title+' se está creando. Tarda unos minutos.';else if(saved.has(k)&&!drafts.has(k))publish(k);else $('lm').textContent=NOP}});
     const g=el('button',{type:'button',className:'k on',textContent:'Guardar',hidden:!drafts.has(k),onclick:async()=>{g.textContent='Guardando…';const ok=await save(k);if(!ok)$('lm').textContent='No se pudo guardar.'}});const d=el('details',{},el('summary',{textContent:R.length+(R.length===1?' plataforma':' plataformas')}),...R.map(x=>el('button',{type:'button',textContent:'Copiar '+x.n,onclick:()=>clip(link(x),'Copiado: '+x.n+' de '+r.title)})),...(R.length?[el('button',{type:'button',textContent:'Copiar todos',onclick:()=>clip([r.title+' - '+r.artists,...(P?[P]:[]),...R.map(x=>x.n+': '+link(x))].join('\n'),'Copiados los links de '+r.title)})]:[]));
     let sure=false;const z=el('button',{type:'button',textContent:'Borrar',style:'border:0;width:100%;font-weight:400;font-size:15px;text-decoration:underline',onclick:()=>{if(!sure){sure=true;z.textContent='¿Seguro? Toca otra vez';setTimeout(()=>{sure=false;z.textContent='Borrar'},4000);return}remove(k)}});return el('div',{className:'c'},b,d,g,c,z)}))}
-function show(v){lib=v;$('lib').hidden=!v;$('ed').hidden=v;$('lb').setAttribute('aria-pressed',v);$('dup').hidden=v;if(v)cards();else paint();scrollTo(0,0)}
+function show(v){lib=v;$('lib').hidden=!v;$('ed').hidden=v;$('lb').setAttribute('aria-pressed',v);if(v)cards();else paint();scrollTo(0,0)}
 const thumb=async src=>{const i=new Image();i.src=src;await i.decode();const c=document.createElement('canvas');c.width=c.height=320;c.getContext('2d').drawImage(i,0,0,320,320);return c.toDataURL('image/jpeg',.78)};
 const Q=encodeURIComponent,FIND={Bandcamp:q=>'https://bandcamp.com/search?item_type=a&q='+q,Beatport:q=>'https://www.beatport.com/search/releases?q='+q,Qobuz:q=>'https://www.qobuz.com/us-en/search/albums/'+q,'Apple Music':q=>'https://music.apple.com/us/search?term='+q,SoundCloud:()=>'https://soundcloud.com/naafi/albums',Spotify:q=>'https://open.spotify.com/search/'+q+'/albums',Tidal:q=>'https://tidal.com/search/albums?q='+q,YouTube:q=>'https://www.youtube.com/results?search_query='+q};
 const find=n=>{const t=[cur.title,cur.artists.split(/,|&/)[0].trim()].filter(Boolean).join(' ')||'NAAFI';return FIND[n]?FIND[n](Q(t)):'https://www.google.com/search?q='+Q(t+' NAAFI '+n)};
@@ -193,7 +193,7 @@ async function save(k){const d=drafts.get(k);if(!d||saving.has(k))return false;i
   if(w.length)tellK(k,'Guardado. Para crear su link falta '+w.join(' y ')+'.');else{tellK(k,'Guardado. Ya puedes copiar el link; abre en 1 a 3 minutos.');live(k,v)}return true}
 $('sv').onclick=()=>save(id);
 addEventListener('beforeunload',e=>{if(drafts.size){e.preventDefault();e.returnValue=''}});
-async function add(r,cov,t){const k=crypto.randomUUID();all.set(k,r);if(cov){covs.set(k,cov);covD.set(k,cov)}await open(k);if(t)touch();$('title').focus({preventScroll:true})}
+async function add(r,cov,t){const k=crypto.randomUUID();all.set(k,r);if(cov){covs.set(k,cov);covD.set(k,cov)}await open(k);if(t)touch();$('qs').focus({preventScroll:true})}
 function unCov(){if(!covs.get(id))return;covs.set(id,null);covD.set(id,null);cur.th='';cur.hd='';touch();say('Portada quitada.')}
 async function img(f){if(!f)return;if(!/^image\//.test(f.type)&&!IMG.test(f.name))return say('Ese archivo no es una imagen.');const k=id;
   try{const b=await createImageBitmap(f),s=Math.min(b.width,b.height);let o='',z=1200;
@@ -214,7 +214,6 @@ $$('[data-add]').forEach(b=>b.onclick=()=>{cur.rows.push({n:'Otra',g:b.dataset.a
 $('put').onclick=()=>{const ok=[],no=[];for(const w of $('paste').value.split(/[\s,]+/).filter(Boolean)){const u=url(w);if(!u){no.push(w);continue}const h=new URL(u).hostname,m=HOST.find(x=>x[0].test(h));if(!m){no.push(w);continue}let x=cur.rows.find(r=>r.n.toLowerCase()===m[1].toLowerCase());if(!x){x={n:m[1],g:ST.includes(m[1])?'b':'s',out:''};cur.rows.push(x)}x.out=u;ok.push(m[1])}
   $('paste').value=no.join('\n');$('pmsg').textContent=ok.length||no.length?[ok.length?'Listos: '+ok.join(', ')+'.':'',no.length?'No reconocí los que quedaron arriba; ponlos a mano.':''].join(' '):'Pega al menos un link.';if(ok.length){rows();touch()}};
 $('new').onclick=()=>{show(false);add(blank())};$('lb').onclick=()=>show(!lib);$('q').oninput=cards;$('so').onchange=cards;
-$('dup').onclick=()=>{const r=JSON.parse(JSON.stringify(cur));r.title+=' (copia)';r.page='';r.pages=[];r.upc='';r.cover='';delete r.up;r.at=Date.now();add(r,covs.get(id),true)};
 let armed=false;$('del').onclick=async()=>{if(!armed){armed=true;$('del').textContent='¿Seguro? Toca otra vez para borrar';return}
   remove(id)};
 async function remove(k){if(saved.has(k)){if(!key)return askKey(()=>remove(k));const t=saved.get(k).title;tellK(k,'Borrando…');try{await commit(async({cat})=>{delete cat.releases[k];return{}},'Quita del catálogo '+(t||'un lanzamiento'))}catch(e){return tellK(k,'No se pudo borrar. '+why(e))}$('lm').textContent='Se quitó del catálogo. Si ya tenía página, su link sigue funcionando.'}
