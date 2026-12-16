@@ -181,7 +181,7 @@ nav a { padding-block: 12px; }
 .sonando b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .sonando a { flex: none; text-decoration: underline; text-underline-offset: 3px; }
 .sonando button { width: 52px; padding: 0; border: 0; border-radius: 0; font-size: 28px; line-height: 1; }
-.sonando button[hidden] { display: none; }
+.sonando button[hidden] { display: none !important; }
 #cancion-antes, #cancion-sigue { flex: none; width: 44px; display: grid; place-items: center; }
 #cancion-antes { margin-right: -16px; }
 .sonando button svg { width: 22px; height: 22px; fill: currentColor; }
