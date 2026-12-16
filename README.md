@@ -13,3 +13,7 @@ Al agregar un multi link, crear su carpeta y sumarlo a `links/index.html`. No re
 Los links publicados no se borran ni se renombran: si un lanzamiento necesita un link nuevo, se crea otra carpeta (`atrabancado-2/`) y la anterior se queda funcionando.
 
 `herramientas/publicar.py` crea la página de un multi link. Lo usa la tarea "Publicar multi link de NAAFI", que arranca al guardar en el generador NAAFI Multi Link. No borrar esa carpeta.
+
+`generador/`: el generador de multi links, en naafi.mx/generador. Guarda directo en este repositorio con la clave de GitHub de quien lo usa.
+  - `generador/catalogo.json`: lanzamientos guardados (`releases`) y los que se suman al buscador (`extra`). No borrar ni cambiar su forma.
+  - `generador/portadas/`: portadas de lanzamientos que aún no tienen página.

@@ -1,0 +1,392 @@
+{
+ "releases": {
+  "6227ce40-2707-4ea0-82a6-b6aee1a9e66c": {
+   "artists": "V/A",
+   "at": 1797409912626,
+   "cat": "",
+   "city": "CDMX",
+   "date": "2026-09-04",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata-7",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://naafi.bandcamp.com/album/pirata-7"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "PIRATA 7",
+   "upc": "",
+   "cover": "/pirata-7/cover.jpg",
+   "up": 1797409912626,
+   "cw": 400,
+   "hd": "https://f4.bcbits.com/img/a3292127126_10.jpg"
+  },
+  "ba9cc4d9-c17f-46e2-81bd-f8a9fd0802a9": {
+   "artists": "Zutzut",
+   "at": 1797408753168,
+   "cat": "NF083",
+   "city": "CDMX",
+   "date": "2025-05-23",
+   "lang": "en",
+   "page": "https://naafi.mx/altar",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://zutzut.bandcamp.com/album/altar"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/zutzut/releases/hctblik2/altar"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/altar/5047254"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/altar-zutzut/qbx9g9kf5ozib"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/us/album/altar-ep/1809623528"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/altar"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/2n4hkKpBjThYOsTp2RnZ9a"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/431116570"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Altar",
+   "upc": "840200591829",
+   "cover": "/altar/cover.jpg",
+   "up": 1797408753168,
+   "cw": 400,
+   "hd": "https://f4.bcbits.com/img/a1550863529_10.jpg"
+  },
+  "dbc4d1ff-b24a-4d3e-a2a3-cae0c7c35d3d": {
+   "artists": "Imaabs & Other Islands",
+   "at": 1797409369584,
+   "cat": "",
+   "city": "CDMX",
+   "date": "",
+   "lang": "en",
+   "page": "https://naafi.mx/loss-index",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://imaabs.bandcamp.com/album/loss-index"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/imaabs-other-islands/releases/wrne7xxn/loss-index"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/loss-index/7625575"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/loss-index-imaabs-other-islands/upi70znkedd17"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/loss-index"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/6h4DSlweByp0DQBBHb5kyj"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/571410187"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Loss Index",
+   "upc": "",
+   "cover": "/loss-index/cover.jpg",
+   "up": 1797409369584,
+   "cw": 800,
+   "hd": "https://f4.bcbits.com/img/a0769667526_10.jpg"
+  },
+  "atrabancado": {
+   "title": "Atrabancado",
+   "artists": "DNZA, Undrwght & Entrañas",
+   "cat": "NF122",
+   "date": "2026-12-08",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/atrabancado",
+   "pages": [],
+   "upc": "840200581967",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://dnza.bandcamp.com/album/atrabancado"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dnza-undrwght-entranas/releases/dbeld31x/atrabancado"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/atrabancado/7757506"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": "https://www.traxsource.com/title/2924358/atrabancado"
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/atrabancado-dnza-undrwght-entranas/ngj0ohx03n3xr"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/atrabancado-ep/6838361976"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/atrabancado"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7zgBL6rwSFIJtA5IBoxiDh"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/581572043/u"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": "https://www.youtube.com/watch?v=ddzs3KryIgI"
+    }
+   ],
+   "at": 1797402600000,
+   "up": 1797402600000,
+   "cover": "/atrabancado/cover.jpg",
+   "cw": 1200
+  }
+ },
+ "extra": [
+  {
+   "a": "Espectro Caudillo",
+   "c": "",
+   "d": "2018-06-29",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/la-siniestra-extravagancia-pol-tico-pobre",
+    "SoundCloud": "https://soundcloud.com/naafi/sets/espectro-caudillo-la-siniestra-extravagancia-politico-pobre"
+   },
+   "t": "La Siniestra Extravagancia / Político Pobre",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2025-12-01",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/naafi-zip-2025",
+    "SoundCloud": "https://soundcloud.com/naafi/sets/naafi-zip-2025"
+   },
+   "t": "NAAFI.zip 2025",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2014-07-01",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/pirata"
+   },
+   "t": "PIRATA",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2015-07-28",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/pirata-2"
+   },
+   "t": "PIRATA 2",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2016-07-20",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/pirata-3",
+    "SoundCloud": "https://soundcloud.com/naafi/sets/pirata-3"
+   },
+   "t": "PIRATA 3",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2017-07-24",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/pirata-4-2"
+   },
+   "t": "PIRATA 4",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2022-06-20",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/pirata-5",
+    "SoundCloud": "https://soundcloud.com/naafi/sets/pirata-5"
+   },
+   "t": "PIRATA 5",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2023-07-25",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/pirata-666"
+   },
+   "t": "PIRATA 666",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2026-09-04",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/pirata-7"
+   },
+   "t": "PIRATA 7",
+   "u": ""
+  },
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2026-12-11",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/tribal-2014"
+   },
+   "t": "Tribal 2014",
+   "u": ""
+  },
+  {
+   "a": "Defensa",
+   "c": "",
+   "d": "2018-10-26",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/vs",
+    "Boomkat": "https://boomkat.com/artists/defensa/releases/hfnxf7xx/vs"
+   },
+   "t": "Vs",
+   "u": ""
+  }
+ ]
+}
