@@ -17,3 +17,8 @@ Los links publicados no se borran ni se renombran: si un lanzamiento necesita un
 `generador/`: el generador de multi links, en naafi.mx/generador. Guarda directo en este repositorio con la clave de GitHub de quien lo usa.
   - `generador/catalogo.json`: lanzamientos guardados (`releases`) y los que se suman al buscador (`extra`). No borrar ni cambiar su forma.
   - `generador/portadas/`: portadas de lanzamientos que aún no tienen página.
+
+Apps de portadas (instalables en el teléfono, funcionan sin internet):
+  - `singles/`: Singles NAAFI, círculo del catálogo + artista y título, portada de 3000 × 3000. En naafi.mx/singles.
+  - `ep-lp/`: NAAFI EP/LP, portadas de 3000 × 3000 para EPs y LPs. En naafi.mx/ep-lp.
+  Para actualizar una app se reemplaza su `index.html`. No borrar estas carpetas.
