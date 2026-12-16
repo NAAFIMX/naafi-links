@@ -39,7 +39,7 @@ dialog{border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding
 .r .n{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:8px}.r .n input{font-weight:700;border-color:transparent;padding-left:0;background:none}
 .go{align-self:center;padding:10px 4px;color:inherit;font-size:15px}.r button{padding:0;width:44px}
 </style>
-<header><h1>NAAFI Multi Link</h1><div class="acts"><span class="note" id="stat" role="status" style="align-self:center;margin:0"></span><button type="button" id="new">Nuevo</button><button type="button" id="lb" aria-pressed="false">Catálogo</button><button type="button" id="kb">Clave</button></div></header>
+<header><h1>NAAFI Multi Link</h1><div class="acts"><span class="note" id="stat" role="status" style="align-self:center;margin:0"></span><button type="button" id="new">Nuevo</button><button type="button" id="lb" aria-pressed="false">Catálogo</button></div></header>
 <style>
 #lib{padding:20px}.lt{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}.lt input{flex:1 1 240px;width:auto}.lt select{width:auto}
 #cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:30px 18px;align-items:start}
@@ -165,7 +165,7 @@ function final(r,k,slug,w){const t=esc(r.title),u=SITE+'/'+slug+'/';let h=html(r
   if(/^https:\/\/f4\.bcbits\.com\/img\/\w+\.jpg$/.test(r.hd||''))h=h.replace('src="cover.jpg"',()=>`src="${r.hd}" onerror="this.onerror=null;this.src='cover.jpg'"`);return h}
 function inList(l,r,slug,w){const li=`<li><a href="../${slug}/"><img src="../${slug}/cover.jpg" alt="" width="${w}" height="${w}" loading="lazy"><b>${esc(r.title)}</b><span>${esc(r.artists)}</span><span>${esc(r.cat)}</span></a></li>`,a=l.indexOf(`<li><a href="../${slug}/">`);
   if(a>=0){const b=l.indexOf('</li>',a)+5;return l.slice(0,a)+li+l.slice(b)}return l.replace('<ul>\n',()=>'<ul>\n'+li+'\n')}
-function why(e){return e.status===401?'La clave no sirve o ya venció. Pon una nueva con el botón Clave.':e.status===403||e.status===404?'Esta clave no tiene permiso para guardar en naafi-links.':e.status?'GitHub no respondió bien ('+e.status+'). Prueba otra vez en un minuto.':'No hay conexión con GitHub. Revisa tu internet y prueba otra vez.'}
+function why(e){return e.status===401?'La clave no sirve o ya venció. Pon una nueva.':e.status===403||e.status===404?'Esta clave no tiene permiso para guardar en naafi-links.':e.status?'GitHub no respondió bien ('+e.status+'). Prueba otra vez en un minuto.':'No hay conexión con GitHub. Revisa tu internet y prueba otra vez.'}
 const tellK=(k,t)=>{if(k===id&&!lib)say(t);else $('lm').textContent=t};
 /* GitHub tarda de 1 a 3 minutos en poner la página en línea */
 async function live(k,r){for(let i=0;i<40;i++){await new Promise(x=>setTimeout(x,9000));try{const t=await(await fetch('/'+slugOf(r)+'/?'+Date.now(),{cache:'no-store'})).text();if(t.includes(`name="naafi-at" content="${+r.up}"`))return tellK(k,'Listo: '+r.page.replace('https://','')+' ya abre.')}catch{}}tellK(k,'El link de '+r.title+' está tardando más de lo normal en abrir. Prueba en unos minutos.')}
@@ -186,7 +186,7 @@ async function save(k){const d=drafts.get(k);if(!d||saving.has(k))return false;i
         v.cover='/'+s+'/cover.jpg';out[s+'/index.html']={text:final(v,k,s,wd)};const l=await file('links/index.html',head);if(l)out['links/index.html']={text:inList(l.text(),v,s,wd)}}
       else if(jpg){out[keep]={b64:jpg.split(',')[1]};out[keep.replace('.jpg','.png')]={b64:ic};v.cover='/'+keep}else if(newC)v.cover='';
       cat.releases[k]=v;return out},(w.length?'Guarda ':'Multi link de ')+(v.title||'un lanzamiento'))}
-  catch(e){saving.delete(k);if(k===id)paint();tellK(k,'No se guardó. '+(e.message==='Falta la portada'?'Vuelve a poner la portada.':why(e))+' Tus cambios siguen aquí.');if(e.status===401)askKey();return false}
+  catch(e){saving.delete(k);if(k===id)paint();tellK(k,'No se guardó. '+(e.message==='Falta la portada'?'Vuelve a poner la portada.':why(e))+' Tus cambios siguen aquí.');if([401,403,404].includes(e.status)&&e.status)askKey();return false}
   saving.delete(k);saved.set(k,v);if(newC&&covD.get(k)===cv)covD.delete(k);const now=drafts.get(k);
   if(now&&JSON.stringify(now)===was){drafts.delete(k);if(k===id){delete cur.th;Object.assign(cur,{page:v.page,pages:v.pages,cover:v.cover,up:v.up,cw:v.cw});all.set(k,cur);$('page').value=cur.page||''}else all.set(k,cl1(v))}else{if(now){now.page=v.page;now.pages=v.pages;now.cover=v.cover}bp.set(k,v.page||'')}
   if(k===id)draw();list();
@@ -253,13 +253,13 @@ id=crypto.randomUUID();all.set(id,blank());open(id);
 /* clave y carga del catálogo */
 let after=null;
 function askKey(f){after=f||null;$('ke').textContent='';$('ki').value='';$('kx').hidden=!key;$('kd').showModal();$('ki').focus()}
-$('kb').onclick=()=>askKey();$('kc').onclick=()=>$('kd').close();$('kd').onclose=()=>{after=null};
-$('kx').onclick=()=>{key='';try{localStorage.removeItem('naafi-clave')}catch{}$('kd').close();who()};
+/* sin botón: la pide al guardar, o en naafi.mx/generador/#clave */
+const hash=()=>{if(location.hash==='#clave'){history.replaceState(null,'',location.pathname);askKey()}};addEventListener('hashchange',hash);$('kc').onclick=()=>$('kd').close();$('kd').onclose=()=>{after=null};
+$('kx').onclick=()=>{key='';try{localStorage.removeItem('naafi-clave')}catch{}$('kd').close()};
 $('ki').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('ks').click()}};
 $('ks').onclick=async()=>{const v=$('ki').value.trim(),o=key;if(!v)return $('ke').textContent='Pega la clave.';$('ks').disabled=true;$('ke').textContent='Revisando…';key=v;
-  try{await gh('/git/blobs',{content:'ok',encoding:'utf-8'});try{if($('kr').checked)localStorage.setItem('naafi-clave',v);else localStorage.removeItem('naafi-clave')}catch{}const f=after;$('ki').value='';$('kd').close();who();await load();say('Clave lista.');if(f)f()}
-  catch(e){key=o;$('ke').textContent=why(e).replace(' Pon una nueva con el botón Clave.',' Revisa que la copiaste completa.')}finally{$('ks').disabled=false}};
-const who=()=>{$('kb').textContent=key?'Clave ✓':'Poner clave'};
+  try{await gh('/git/blobs',{content:'ok',encoding:'utf-8'});try{if($('kr').checked)localStorage.setItem('naafi-clave',v);else localStorage.removeItem('naafi-clave')}catch{}const f=after;$('ki').value='';$('kd').close();await load();say('Clave lista.');if(f)f()}
+  catch(e){key=o;$('ke').textContent=why(e).replace(' Pon una nueva.',' Revisa que la copiaste completa.')}finally{$('ks').disabled=false}};
 let last=0;
 async function load(){let c;try{c=key?JSON.parse((await file(CATF,'main')).text()):await(await fetch('catalogo.json?'+Date.now(),{cache:'no-store'})).json()}catch(e){if(key&&e.status===401){stat('');say(why(e))}try{c=await(await fetch('catalogo.json?'+Date.now(),{cache:'no-store'})).json()}catch{return stat('No se pudo cargar el catálogo. Recarga la página.')}}
   const f=!last;last=Date.now();db=true;extra(c.extra||[]);const m=new Map(Object.entries(c.releases||{}).filter(x=>Array.isArray(x[1].rows)));
@@ -268,6 +268,6 @@ async function load(){let c;try{c=key?JSON.parse((await file(CATF,'main')).text(
   saved=m;all=new Map(m);for(const[k,v]of drafts)all.set(k,v);
   if(f&&!drafts.has(id)&&m.size){id=null;return open([...m].sort((a,b)=>(b[1].up||b[1].at||0)-(a[1].up||a[1].at||0))[0][0])}
   if(!drafts.has(id)){if(!m.has(id))all.set(id,cur);else if(m.get(id).up!==cur.up)return open(id)}paint();list()}
-who();stat('Cargando…');load();
+stat('Cargando…');load().then(hash);
 addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>6e4&&!saving.size&&!$('f').contains(document.activeElement))load()});
 }</script></body></html>
