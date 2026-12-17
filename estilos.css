@@ -311,8 +311,8 @@ footer small { font-size: 14px; }
   .filtros button { flex: 1 1 auto; padding: 0 10px; font-size: 15px; }
   .lista .nombre { grid-template-columns: minmax(0, 1fr); }
   .historia { grid-template-columns: minmax(0, 1fr); }
-  #muro { grid: none; }
-  #muro li:nth-child(6) { border-bottom: 0; }
+  #muro { column-gap: 14px; font-size: 5.7vw; }
+  #muro button, #muro span { padding-block: .4em; }
   .sellos { grid-template-columns: minmax(0, 1fr); }
   .sellos > a { flex-direction: row; gap: 18px; text-align: left; }
   .sellos svg { flex: none; width: 124px; }
