@@ -64,7 +64,7 @@ header {
   background: var(--fondo);
 }
 header > a { width: clamp(92px, 12vw, 132px); padding-block: 12px; }
-nav { display: flex; gap: clamp(14px, 3vw, 32px); margin-left: auto; }
+nav { display: flex; gap: clamp(12px, 2.4vw, 32px); margin-left: auto; white-space: nowrap; }
 nav a { padding-block: 12px; }
 #idioma { width: 44px; min-height: 44px; padding: 0; border: 0; background: var(--tinta); color: var(--fondo); }
 
@@ -234,10 +234,25 @@ nav a { padding-block: 12px; }
 #nombres span { color: var(--medio); }
 
 /* ---------- Acerca de ---------- */
-.entrada { max-width: 20em; margin-top: clamp(24px, 3vw, 40px); font-size: clamp(27px, 4.6vw, 60px); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
-.historia { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px 48px; margin-top: clamp(26px, 3.4vw, 48px); font-size: clamp(17px, 1.5vw, 20px); }
-.historia p { max-width: 34em; }
-.historia p + p { margin-top: 20px; }
+.entrada { max-width: 20em; margin-top: clamp(24px, 3vw, 40px); font-size: clamp(36px, 5.9vw, 84px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+.origen { max-width: 44em; margin-top: clamp(22px, 2.8vw, 36px); font-size: clamp(17px, 1.6vw, 20px); }
+/* Los nombres llevan a sus discos en el catálogo; entre uno y otro va un sello */
+#muro { display: flex; flex-wrap: wrap; gap: .04em .22em; margin: clamp(18px, 2vw, 26px) 0 0; padding: 0; list-style: none; font-size: clamp(38px, 7.1vw, 104px); line-height: 1.08; letter-spacing: -.02em; }
+#muro li { display: flex; align-items: center; gap: .22em; }
+#muro button { min-height: 0; padding: 0; border: 0; border-radius: 0; letter-spacing: inherit; text-align: left; }
+#muro svg { flex: none; width: .8em; height: .8em; overflow: visible; fill: currentColor; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+.historia { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(32px, 4.6vw, 60px); margin-top: clamp(26px, 3.2vw, 48px); font-size: clamp(17px, 1.5vw, 20px); }
+.historia p { max-width: 36em; }
+/* El sello grande sale del borde de abajo y gira conforme se baja la página */
+#acerca { padding-bottom: 0; }
+.sol { margin: clamp(32px, 4.4vw, 60px) calc(-1 * max(16px, 3vw)) 0; aspect-ratio: 2 / .92; min-height: 0; overflow: clip; }
+.sol svg { display: block; width: 92%; margin-inline: auto; overflow: visible; fill: currentColor; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sol svg { animation: gira linear both; animation-timeline: view(); }
+  }
+}
+@keyframes gira { from { transform: rotate(-60deg); } to { transform: rotate(60deg); } }
 
 /* ---------- Contacto ---------- */
 footer { border-top: 2px solid var(--tinta); }
@@ -260,6 +275,8 @@ footer small { font-size: 14px; }
   .lamina h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
   .compartir:hover, #plataformas a:hover { opacity: .55; }
   nav a:hover, .nombre:hover b { text-decoration: underline; text-underline-offset: 3px; }
+  #muro button:hover { text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .12em; }
+  #muro li:hover svg,
   .sellos a:hover svg,
   #circulos-portada path:first-child:hover,
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
@@ -273,11 +290,13 @@ footer small { font-size: 14px; }
   #circulos-portada .completo { position: absolute; width: 0; height: 0; }
   #circulos-portada .mitad { display: block; }
 }
+@media (max-width: 760px) {
+  nav .largo { display: none; } /* en celular el menú dice solo "Tapes" para que quepa todo */
+}
 @media (max-width: 560px) {
   html { scroll-padding-top: 104px; }
   header { flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
   nav { order: 1; font-size: clamp(13px, 3.9vw, 16px); width: 100%; justify-content: space-between; gap: 6px; margin: 0; white-space: nowrap; }
-  nav .largo { display: none; } /* en celular el menú dice solo "Tapes" para que quepa todo */
   #idioma { margin-left: auto; }
   #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
   #puntos { margin: 0; }
@@ -289,6 +308,7 @@ footer small { font-size: 14px; }
   #busca { flex-basis: 100%; }
   .filtros button { flex: 1 1 auto; padding: 0 10px; font-size: 15px; }
   .lista .nombre { grid-template-columns: minmax(0, 1fr); }
+  .historia { grid-template-columns: minmax(0, 1fr); }
   .sellos { grid-template-columns: minmax(0, 1fr); }
   .sellos > a { flex-direction: row; gap: 18px; text-align: left; }
   .sellos svg { flex: none; width: 124px; }

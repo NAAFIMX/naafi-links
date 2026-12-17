@@ -452,12 +452,13 @@ $('mas-artistas').onclick = () => {
   pintaArtistas();
   if (!artistasCompletos) $('artistas').scrollIntoView();
 };
-$('nombres').onclick = e => {
+// Los nombres de esta lista y los de "Acerca de" (#muro) llevan a sus discos
+['nombres', 'muro'].forEach(id => $(id).addEventListener('click', e => {
   const boton = e.target.closest('button');
   if (!boton) return;
   muestra({ artista: boton.dataset.artista });
   $('catalogo').scrollIntoView();
-};
+}));
 
 /* ---------- Compartir ---------- */
 // En celular abre el menú de compartir del teléfono; en computadora copia el link
