@@ -3,6 +3,7 @@
 - Página principal de NAAFI:
   - `datos.js`: discos, carrusel, productos y respaldo de CDMX Tapes (los programas nuevos llegan solos de NTS). Es lo que se edita al sacar algo nuevo.
   - En cada disco, `enlaces` lleva sus páginas en Boomkat, Spotify y Apple Music. Salen como íconos en el reproductor; la que falte no sale. Los links se pueden tomar de `generador/`.
+  - En cada disco, `multi` es la carpeta de su multi link (naafi.mx/carpeta). Es lo que manda el botón de compartir.
   - `portadas/` y `tienda/`: fotos.
   - `index.html`, `estilos.css`, `sitio.js`, `fuentes/`: estructura, diseño, funciones y tipografía.
   - Al cambiar `estilos.css`, `datos.js` o `sitio.js`, subir el número `?v=` en `index.html` para que los navegadores carguen lo nuevo.

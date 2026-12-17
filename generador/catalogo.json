@@ -174,7 +174,7 @@
     {
      "g": "s",
      "n": "Apple Music",
-     "out": ""
+     "out": "https://music.apple.com/us/album/loss-index/6830505832"
     },
     {
      "g": "s",
@@ -200,7 +200,7 @@
    "title": "Loss Index",
    "upc": "",
    "cover": "/loss-index/cover.jpg",
-   "up": 1797409369584,
+   "up": 1797539140035,
    "cw": 800,
    "hd": "https://f4.bcbits.com/img/a0769667526_10.jpg"
   },
@@ -679,6 +679,75 @@
    "up": 1797450093205,
    "cw": 400,
    "cover": "/running-supa-cheeks-2/cover.jpg"
+  },
+  "club-singles-26": {
+   "title": "Club Singles '26",
+   "artists": "V/A",
+   "cat": "NF125",
+   "date": "2026-12-17",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/club-singles-26",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/club-singles-26"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797539139979,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1358179346_10.jpg",
+   "pl": "album=1821554338",
+   "up": 1797539139979,
+   "cover": "/club-singles-26/cover.jpg",
+   "cw": 800
   }
  },
  "extra": [

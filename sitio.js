@@ -29,7 +29,9 @@ const destino = d => `href="${escapa(d.url)}" target="_blank" rel="noopener"${d.
 const caratula = (d, lado, carga = ' loading="lazy"') => `<div class="caratula">
     <a ${destino(d)} tabindex="-1" aria-hidden="true"><img class="foto" src="${escapa(d.foto)}" width="${lado}" height="${lado}" alt=""${carga}></a>
     ${d.suena ? `<button class="reproduce" ${d.suena} aria-label="${t('Reproducir', 'Play')} ${escapa(d.titulo)}">${ICONO_PLAY}</button>` : ''}</div>`;
-const compartir = d => `<button class="compartir" data-comparte="${escapa(d.url)}" data-titulo="${escapa(d.titulo)}" aria-label="${t('Compartir', 'Share')} ${escapa(d.titulo)}" title="${t('Compartir', 'Share')}">${ICONO_COMPARTIR}</button>`;
+// Cada disco comparte su multi link (naafi.mx/carpeta); lo que no tiene comparte su página de Bandcamp o NTS
+const linkDe = d => d.multi ? `https://naafi.mx/${d.multi}/` : urlBandcamp(d.ruta);
+const compartir = d => `<button class="compartir" data-comparte="${escapa(d.comparte || d.url)}" data-titulo="${escapa(d.titulo)}" aria-label="${t('Compartir', 'Share')} ${escapa(d.titulo)}" title="${t('Compartir', 'Share')}">${ICONO_COMPARTIR}</button>`;
 const ficha = (d, clase = '') => `<article class="ficha ${clase}">
   ${caratula(d, 400)}
   <div class="texto"><a class="nombre" ${destino(d)}><b>${escapa(d.titulo)}</b><span>${escapa(d.detalle)}</span></a>${compartir(d)}</div></article>`;
@@ -111,7 +113,7 @@ function pintaDetalles() {
     p.textContent = d.producto ? [d.artista, describe(d)].filter(Boolean).join('. ') : d.artista;
   });
 }
-const laminaDe = d => ({ url: urlBandcamp(d.ruta), foto: d.foto, titulo: d.titulo, compra: d.producto, suena: !d.producto && d.bandcamp && `data-disco="${d.ruta}"` });
+const laminaDe = d => ({ url: urlBandcamp(d.ruta), comparte: linkDe(d), foto: d.foto, titulo: d.titulo, compra: d.producto, suena: !d.producto && d.bandcamp && `data-disco="${d.ruta}"` });
 pista.innerHTML = laminasDatos.map((d, i) => `<article class="lamina">
   ${caratula(laminaDe(d), 800, i ? undefined : '')}
   <div><h2><a ${destino(laminaDe(d))}>${escapa(d.titulo)}</a></h2><p></p>${compartir(laminaDe(d))}</div></article>`).join('');
@@ -152,7 +154,7 @@ function pintaCatalogo() {
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
   $('lista').innerHTML = visibles.map(d => ficha({
-    url: urlBandcamp(d.ruta), foto: d.foto, titulo: d.titulo, detalle: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
+    url: urlBandcamp(d.ruta), comparte: linkDe(d), foto: d.foto, titulo: d.titulo, detalle: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
   })).join('');
 
   const n = encontrados.length;
@@ -295,17 +297,17 @@ function pintaTapes() {
 /* ---------- Reproductor ---------- */
 // Uno solo para todo: discos (Bandcamp) y programas (SoundCloud o Mixcloud)
 // Al escoger un disco salen los íconos de las plataformas donde está; los programas llevan su página de NTS
-let abierto = null; // { titulo, pagina, enlaces } de lo que suena
+let abierto = null; // { titulo, pagina, comparte, enlaces } de lo que suena
 function pintaPlataformas() {
   if (!abierto) return;
-  const { titulo, pagina, enlaces } = abierto;
+  const { titulo, pagina, comparte, enlaces } = abierto;
   $('plataformas').innerHTML = (enlaces
     ? PLATAFORMAS.filter(([clave]) => enlaces[clave]).map(([clave, nombre, icono]) =>
       `<a href="${escapa(enlaces[clave])}" target="_blank" rel="noopener" aria-label="${nombre}" title="${nombre}"${clave === 'bandcamp' ? ' data-compra' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icono}</svg></a>`).join('')
     : `<a class="nts" href="${escapa(pagina)}" target="_blank" rel="noopener">${t('Ver en NTS', 'View on NTS')}</a>`)
-    + compartir({ url: pagina, titulo });
+    + compartir({ url: comparte, titulo });
 }
-function toca({ clave, titulo, reproductor, pagina, enlaces }) {
+function toca({ clave, titulo, reproductor, pagina, comparte = pagina, enlaces }) {
   if (clave === sonando) return;
   sonando = clave;
   const marco = document.createElement('iframe');
@@ -318,7 +320,7 @@ function toca({ clave, titulo, reproductor, pagina, enlaces }) {
   const conSaltos = reproductor.includes('w.soundcloud.com') && reproductor.includes('%2Fsets%2F');
   ['cancion-antes', 'cancion-sigue'].forEach(id => { $(id).hidden = !conSaltos; });
   $('sonando-titulo').textContent = titulo;
-  abierto = { titulo, pagina, enlaces };
+  abierto = { titulo, pagina, comparte, enlaces };
   pintaPlataformas();
   $('reproductor').hidden = false;
   marcaSonando();
@@ -338,6 +340,7 @@ function tocaDisco(ruta) {
       ? deSoundCloud(`https://soundcloud.com/${d.soundcloud}`)
       : `https://bandcamp.com/EmbeddedPlayer/${d.bandcamp}/size=medium/bgcol=333333/linkcol=ffffff/tracklist=true/`,
     pagina: urlBandcamp(ruta),
+    comparte: linkDe(d),
     enlaces: { bandcamp: urlBandcamp(ruta), soundcloud: d.soundcloud && `https://soundcloud.com/${d.soundcloud}`, ...d.enlaces },
   });
 }
