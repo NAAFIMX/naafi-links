@@ -234,21 +234,20 @@ nav a { padding-block: 12px; }
 #nombres span { color: var(--medio); }
 
 /* ---------- Acerca de ---------- */
-.entrada { max-width: 20em; margin-top: clamp(24px, 3vw, 40px); font-size: clamp(36px, 5.9vw, 84px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
-.origen { max-width: 44em; margin-top: clamp(22px, 2.8vw, 36px); font-size: clamp(17px, 1.6vw, 20px); }
+/* Mismas proporciones que las demás secciones: texto a la izquierda, índice de artistas a la derecha */
+.acerca { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(32px, 5vw, 80px); align-items: start; margin-top: clamp(20px, 3vw, 36px); }
+.historia p + p { margin-top: 1.1em; }
+.historia .entrada { font-size: clamp(20px, 2vw, 26px); line-height: 1.25; }
 /* Índice de artistas: cada nombre lleva su sello y manda a sus discos en el catálogo */
-#muro { display: grid; grid: repeat(6, auto) / auto-flow minmax(0, 1fr); column-gap: clamp(24px, 4.6vw, 60px); margin: clamp(24px, 2.8vw, 40px) 0 0; padding: 0; list-style: none; font-size: clamp(32px, 5vw, 76px); line-height: 1.1; letter-spacing: -.02em; }
-#muro li { border-top: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
-#muro li:nth-child(6n) { border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
-#muro li > * { display: flex; align-items: center; gap: .3em; width: 100%; min-height: 0; padding: .16em 0; }
-#muro button { border: 0; border-radius: 0; letter-spacing: inherit; text-align: left; }
-#muro svg { flex: none; width: .95em; height: .95em; overflow: visible; fill: currentColor; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
-.historia { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(32px, 4.6vw, 60px); margin-top: clamp(26px, 3.2vw, 48px); font-size: clamp(17px, 1.5vw, 20px); }
-.historia p { max-width: 36em; }
-/* El sello grande sale del borde de abajo y gira conforme se baja la página */
+#muro { display: grid; grid: repeat(6, auto) / auto-flow minmax(0, 1fr); column-gap: clamp(14px, 2vw, 32px); margin: 0; padding: 0; list-style: none; font-size: clamp(17px, 1.7vw, 22px); line-height: 1.2; }
+#muro li { border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
+#muro li > * { display: flex; align-items: center; gap: .5em; width: 100%; min-height: 48px; padding: 0; }
+#muro button { border: 0; border-radius: 0; text-align: left; }
+#muro svg { flex: none; width: 1.5em; height: 1.5em; overflow: visible; fill: currentColor; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+/* El sello sale del borde de abajo y gira conforme se baja la página */
 #acerca { padding-bottom: 0; }
-.sol { margin: clamp(32px, 4.4vw, 60px) calc(-1 * max(16px, 3vw)) 0; aspect-ratio: 2 / .92; min-height: 0; overflow: clip; }
-.sol svg { display: block; width: 92%; margin-inline: auto; overflow: visible; fill: currentColor; }
+.sol { width: min(340px, 62%); margin: clamp(28px, 4vw, 52px) auto 0; aspect-ratio: 2 / .98; min-height: 0; overflow: clip; overflow-clip-margin: 0; }
+.sol svg { display: block; width: 100%; overflow: visible; fill: currentColor; }
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .sol svg { animation: gira linear both; animation-timeline: view(); }
@@ -277,7 +276,7 @@ footer small { font-size: 14px; }
   .lamina h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
   .compartir:hover, #plataformas a:hover { opacity: .55; }
   nav a:hover, .nombre:hover b { text-decoration: underline; text-underline-offset: 3px; }
-  #muro button:hover { text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .12em; }
+  #muro button:hover { text-decoration: underline; text-underline-offset: 3px; }
   #muro li:hover svg,
   .sellos a:hover svg,
   #circulos-portada path:first-child:hover,
@@ -293,6 +292,7 @@ footer small { font-size: 14px; }
   #circulos-portada .mitad { display: block; }
 }
 @media (max-width: 760px) {
+  .acerca { grid-template-columns: minmax(0, 1fr); }
   nav .largo { display: none; } /* en celular el menú dice solo "Tapes" para que quepa todo */
 }
 @media (max-width: 560px) {
@@ -310,9 +310,6 @@ footer small { font-size: 14px; }
   #busca { flex-basis: 100%; }
   .filtros button { flex: 1 1 auto; padding: 0 10px; font-size: 15px; }
   .lista .nombre { grid-template-columns: minmax(0, 1fr); }
-  .historia { grid-template-columns: minmax(0, 1fr); }
-  #muro { column-gap: 14px; font-size: 5.7vw; }
-  #muro button, #muro span { padding-block: .4em; }
   .sellos { grid-template-columns: minmax(0, 1fr); }
   .sellos > a { flex-direction: row; gap: 18px; text-align: left; }
   .sellos svg { flex: none; width: 124px; }
