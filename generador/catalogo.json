@@ -1,687 +1,15 @@
 {
- "releases": {
-  "6227ce40-2707-4ea0-82a6-b6aee1a9e66c": {
-   "artists": "V/A",
-   "at": 1797409912626,
-   "cat": "",
-   "city": "CDMX",
-   "date": "2026-09-04",
-   "lang": "en",
-   "page": "https://naafi.mx/pirata-7",
-   "pages": [],
-   "rows": [
-    {
-     "g": "b",
-     "n": "Bandcamp",
-     "out": "https://naafi.bandcamp.com/album/pirata-7"
-    },
-    {
-     "g": "b",
-     "n": "Boomkat",
-     "out": ""
-    },
-    {
-     "g": "b",
-     "n": "Beatport",
-     "out": ""
-    },
-    {
-     "g": "b",
-     "n": "Traxsource",
-     "out": ""
-    },
-    {
-     "g": "b",
-     "n": "Qobuz",
-     "out": ""
-    },
-    {
-     "g": "s",
-     "n": "Apple Music",
-     "out": ""
-    },
-    {
-     "g": "s",
-     "n": "SoundCloud",
-     "out": ""
-    },
-    {
-     "g": "s",
-     "n": "Spotify",
-     "out": ""
-    },
-    {
-     "g": "s",
-     "n": "Tidal",
-     "out": ""
-    },
-    {
-     "g": "s",
-     "n": "YouTube",
-     "out": ""
-    }
-   ],
-   "title": "PIRATA 7",
-   "upc": "",
-   "cover": "/pirata-7/cover.jpg",
-   "up": 1797409912626,
-   "cw": 400,
-   "hd": "https://f4.bcbits.com/img/a3292127126_10.jpg"
-  },
-  "ba9cc4d9-c17f-46e2-81bd-f8a9fd0802a9": {
-   "artists": "Zutzut",
-   "at": 1797408753168,
-   "cat": "NF083",
-   "city": "CDMX",
-   "date": "2025-05-23",
-   "lang": "en",
-   "page": "https://naafi.mx/altar",
-   "pages": [],
-   "rows": [
-    {
-     "g": "b",
-     "n": "Bandcamp",
-     "out": "https://zutzut.bandcamp.com/album/altar"
-    },
-    {
-     "g": "b",
-     "n": "Boomkat",
-     "out": "https://boomkat.com/artists/zutzut/releases/hctblik2/altar"
-    },
-    {
-     "g": "b",
-     "n": "Beatport",
-     "out": "https://www.beatport.com/release/altar/5047254"
-    },
-    {
-     "g": "b",
-     "n": "Traxsource",
-     "out": ""
-    },
-    {
-     "g": "b",
-     "n": "Qobuz",
-     "out": "https://www.qobuz.com/us-en/album/altar-zutzut/qbx9g9kf5ozib"
-    },
-    {
-     "g": "s",
-     "n": "Apple Music",
-     "out": "https://music.apple.com/us/album/altar-ep/1809623528"
-    },
-    {
-     "g": "s",
-     "n": "SoundCloud",
-     "out": "https://soundcloud.com/naafi/sets/altar"
-    },
-    {
-     "g": "s",
-     "n": "Spotify",
-     "out": "https://open.spotify.com/album/2n4hkKpBjThYOsTp2RnZ9a"
-    },
-    {
-     "g": "s",
-     "n": "Tidal",
-     "out": "https://tidal.com/album/431116570"
-    },
-    {
-     "g": "s",
-     "n": "YouTube",
-     "out": ""
-    }
-   ],
-   "title": "Altar",
-   "upc": "840200591829",
-   "cover": "/altar/cover.jpg",
-   "up": 1797408753168,
-   "cw": 400,
-   "hd": "https://f4.bcbits.com/img/a1550863529_10.jpg"
-  },
-  "dbc4d1ff-b24a-4d3e-a2a3-cae0c7c35d3d": {
-   "artists": "Imaabs & Other Islands",
-   "at": 1797409369584,
-   "cat": "",
-   "city": "CDMX",
-   "date": "",
-   "lang": "en",
-   "page": "https://naafi.mx/loss-index",
-   "pages": [],
-   "rows": [
-    {
-     "g": "b",
-     "n": "Bandcamp",
-     "out": "https://imaabs.bandcamp.com/album/loss-index"
-    },
-    {
-     "g": "b",
-     "n": "Boomkat",
-     "out": "https://boomkat.com/artists/imaabs-other-islands/releases/wrne7xxn/loss-index"
-    },
-    {
-     "g": "b",
-     "n": "Beatport",
-     "out": "https://www.beatport.com/release/loss-index/7625575"
-    },
-    {
-     "g": "b",
-     "n": "Traxsource",
-     "out": ""
-    },
-    {
-     "g": "b",
-     "n": "Qobuz",
-     "out": "https://www.qobuz.com/us-en/album/loss-index-imaabs-other-islands/upi70znkedd17"
-    },
-    {
-     "g": "s",
-     "n": "Apple Music",
-     "out": ""
-    },
-    {
-     "g": "s",
-     "n": "SoundCloud",
-     "out": "https://soundcloud.com/naafi/sets/loss-index"
-    },
-    {
-     "g": "s",
-     "n": "Spotify",
-     "out": "https://open.spotify.com/album/6h4DSlweByp0DQBBHb5kyj"
-    },
-    {
-     "g": "s",
-     "n": "Tidal",
-     "out": "https://tidal.com/album/571410187"
-    },
-    {
-     "g": "s",
-     "n": "YouTube",
-     "out": ""
-    }
-   ],
-   "title": "Loss Index",
-   "upc": "",
-   "cover": "/loss-index/cover.jpg",
-   "up": 1797409369584,
-   "cw": 800,
-   "hd": "https://f4.bcbits.com/img/a0769667526_10.jpg"
-  },
-  "atrabancado": {
-   "title": "Atrabancado",
-   "artists": "DNZA, Undrwght & Entrañas",
-   "cat": "NF122",
-   "date": "2026-12-08",
-   "city": "CDMX",
-   "lang": "en",
-   "page": "https://naafi.mx/atrabancado",
-   "pages": [],
-   "upc": "840200581967",
-   "rows": [
-    {
-     "n": "Bandcamp",
-     "g": "b",
-     "out": "https://dnza.bandcamp.com/album/atrabancado"
-    },
-    {
-     "n": "Boomkat",
-     "g": "b",
-     "out": "https://boomkat.com/artists/dnza-undrwght-entranas/releases/dbeld31x/atrabancado"
-    },
-    {
-     "n": "Beatport",
-     "g": "b",
-     "out": "https://www.beatport.com/release/atrabancado/7757506"
-    },
-    {
-     "n": "Traxsource",
-     "g": "b",
-     "out": "https://www.traxsource.com/title/2924358/atrabancado"
-    },
-    {
-     "n": "Qobuz",
-     "g": "b",
-     "out": "https://www.qobuz.com/us-en/album/atrabancado-dnza-undrwght-entranas/ngj0ohx03n3xr"
-    },
-    {
-     "n": "Apple Music",
-     "g": "s",
-     "out": "https://music.apple.com/us/album/atrabancado-ep/6838361976"
-    },
-    {
-     "n": "SoundCloud",
-     "g": "s",
-     "out": "https://soundcloud.com/naafi/sets/atrabancado"
-    },
-    {
-     "n": "Spotify",
-     "g": "s",
-     "out": "https://open.spotify.com/album/7zgBL6rwSFIJtA5IBoxiDh"
-    },
-    {
-     "n": "Tidal",
-     "g": "s",
-     "out": "https://tidal.com/album/581572043/u"
-    },
-    {
-     "n": "YouTube",
-     "g": "s",
-     "out": "https://www.youtube.com/watch?v=ddzs3KryIgI"
-    }
-   ],
-   "at": 1797402600000,
-   "up": 1797402600000,
-   "cover": "/atrabancado/cover.jpg",
-   "cw": 1200
-  },
-  "d1dcba0f-2c7d-4ab8-bc56-855168bced1a": {
-   "title": "Progressive Tribes",
-   "artists": "Omaar",
-   "cat": "NF019",
-   "date": "2017-11-17",
-   "city": "CDMX",
-   "lang": "en",
-   "page": "https://naafi.mx/progressive-tribes",
-   "upc": "8429006106400",
-   "rows": [
-    {
-     "n": "Bandcamp",
-     "g": "b",
-     "out": "https://omaarmusic.bandcamp.com/album/progressive-tribes"
-    },
-    {
-     "n": "Boomkat",
-     "g": "b",
-     "out": "https://boomkat.com/artists/omaar/releases/mms2gy1o/progressive-tribes"
-    },
-    {
-     "n": "Beatport",
-     "g": "b",
-     "out": "https://www.beatport.com/es/release/progressive-tribes/2706382?srsltid=AY6E963FMBsc1UImZsyzG_OgM1A1DuObs82i5absLqh4qWCn7jsTNoul"
-    },
-    {
-     "n": "Traxsource",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Qobuz",
-     "g": "b",
-     "out": "https://www.qobuz.com/us-en/album/progressive-tribes-omaar/iqrx5iy5axylb"
-    },
-    {
-     "n": "Apple Music",
-     "g": "s",
-     "out": "https://music.apple.com/us/album/progressive-tribes/1689821684"
-    },
-    {
-     "n": "SoundCloud",
-     "g": "s",
-     "out": "https://soundcloud.com/naafi/sets/omaar-progressive-tribes-nf019"
-    },
-    {
-     "n": "Spotify",
-     "g": "s",
-     "out": "https://open.spotify.com/album/1vjnY5Whyj1ymXvW7u2Hyx"
-    },
-    {
-     "n": "Tidal",
-     "g": "s",
-     "out": "https://tidal.com/album/297001569"
-    },
-    {
-     "n": "YouTube",
-     "g": "s",
-     "out": ""
-    }
-   ],
-   "at": 1797440004849,
-   "pages": [],
-   "hd": "https://f4.bcbits.com/img/a3913180065_10.jpg",
-   "up": 1797440487427,
-   "cw": 400,
-   "cover": "/progressive-tribes/cover.jpg"
-  },
-  "425bb428-ca20-40b7-8156-7f8820fd3c4d": {
-   "title": "Aguacero",
-   "artists": "Nick León",
-   "cat": "NF035",
-   "date": "2020-06-05",
-   "city": "CDMX",
-   "lang": "en",
-   "page": "https://naafi.mx/aguacero",
-   "upc": "8445162103862",
-   "rows": [
-    {
-     "n": "Bandcamp",
-     "g": "b",
-     "out": "https://nicknoexit.bandcamp.com/album/aguacero"
-    },
-    {
-     "n": "Boomkat",
-     "g": "b",
-     "out": "https://boomkat.com/artists/nick-leon/releases/i3kwm4nf/aguacero"
-    },
-    {
-     "n": "Beatport",
-     "g": "b",
-     "out": "https://www.beatport.com/release/aguacero/4122723"
-    },
-    {
-     "n": "Traxsource",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Qobuz",
-     "g": "b",
-     "out": "https://www.qobuz.com/us-en/album/aguacero-nick-leon/bi1zzj11d90nc"
-    },
-    {
-     "n": "Apple Music",
-     "g": "s",
-     "out": "https://music.apple.com/us/album/aguacero/1513331633"
-    },
-    {
-     "n": "SoundCloud",
-     "g": "s",
-     "out": "https://soundcloud.com/naafi/sets/nick-leon-aguacero"
-    },
-    {
-     "n": "Spotify",
-     "g": "s",
-     "out": "https://open.spotify.com/album/36oLq23Xk4NDNXVrAiyHXm"
-    },
-    {
-     "n": "Tidal",
-     "g": "s",
-     "out": "https://tidal.com/album/417178298"
-    },
-    {
-     "n": "YouTube",
-     "g": "s",
-     "out": ""
-    }
-   ],
-   "at": 1797440636040,
-   "pages": [],
-   "hd": "https://f4.bcbits.com/img/a930625165_10.jpg",
-   "up": 1797440663405,
-   "cw": 400,
-   "cover": "/aguacero/cover.jpg"
-  },
-  "a95c5b52-c29b-426b-b058-4ba1f06e9a03": {
-   "title": "PIRATA",
-   "artists": "V/A",
-   "cat": "",
-   "date": "2014-07-01",
-   "city": "CDMX",
-   "lang": "en",
-   "page": "https://naafi.mx/pirata",
-   "upc": "",
-   "rows": [
-    {
-     "n": "Bandcamp",
-     "g": "b",
-     "out": "https://naafi.bandcamp.com/album/pirata"
-    },
-    {
-     "n": "Boomkat",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Beatport",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Traxsource",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Qobuz",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Apple Music",
-     "g": "s",
-     "out": ""
-    },
-    {
-     "n": "SoundCloud",
-     "g": "s",
-     "out": ""
-    },
-    {
-     "n": "Spotify",
-     "g": "s",
-     "out": ""
-    },
-    {
-     "n": "Tidal",
-     "g": "s",
-     "out": ""
-    },
-    {
-     "n": "YouTube",
-     "g": "s",
-     "out": ""
-    }
-   ],
-   "at": 1797441826298,
-   "pages": [],
-   "hd": "https://f4.bcbits.com/img/a508389471_10.jpg",
-   "up": 1797441857330,
-   "cw": 400,
-   "cover": "/pirata/cover.jpg"
-  },
-  "d5b6bb07-2682-44de-bd38-639c7e76f1f6": {
-   "title": "Driving Force",
-   "artists": "WRACK",
-   "cat": "",
-   "date": "",
-   "city": "CDMX",
-   "lang": "en",
-   "page": "https://naafi.mx/driving-force",
-   "upc": "",
-   "rows": [
-    {
-     "n": "Bandcamp",
-     "g": "b",
-     "out": "https://wrack90.bandcamp.com/album/driving-force"
-    },
-    {
-     "n": "Boomkat",
-     "g": "b",
-     "out": "https://boomkat.com/artists/wrack/releases/ztshonn5/driving-force"
-    },
-    {
-     "n": "Beatport",
-     "g": "b",
-     "out": "https://www.beatport.com/release/driving-force/7605305"
-    },
-    {
-     "n": "Traxsource",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Qobuz",
-     "g": "b",
-     "out": "https://www.qobuz.com/us-en/album/driving-force-wrack/yk5zs2205t7k2"
-    },
-    {
-     "n": "Apple Music",
-     "g": "s",
-     "out": "https://music.apple.com/mx/album/driving-force-ep/6822588783"
-    },
-    {
-     "n": "SoundCloud",
-     "g": "s",
-     "out": "https://soundcloud.com/naafi/sets/driving-force"
-    },
-    {
-     "n": "Spotify",
-     "g": "s",
-     "out": "https://open.spotify.com/album/5DlaiFnspbQ2FRkZ3tr1H0"
-    },
-    {
-     "n": "Tidal",
-     "g": "s",
-     "out": "https://tidal.com/album/569693507"
-    },
-    {
-     "n": "YouTube",
-     "g": "s",
-     "out": ""
-    }
-   ],
-   "at": 1797442160832,
-   "pages": [],
-   "hd": "https://f4.bcbits.com/img/a2236393767_10.jpg",
-   "up": 1797442246733,
-   "cw": 400,
-   "cover": "/driving-force/cover.jpg"
-  },
-  "d5d35a29-dc0c-47f2-9d47-a1a49a6c2cc4": {
-   "title": "Kings",
-   "artists": "Omaar",
-   "cat": "NF076",
-   "date": "2024-06-28",
-   "city": "CDMX",
-   "lang": "en",
-   "page": "https://naafi.mx/kings",
-   "upc": "840200586375",
-   "rows": [
-    {
-     "n": "Bandcamp",
-     "g": "b",
-     "out": "https://omaarmusic.bandcamp.com/album/kings"
-    },
-    {
-     "n": "Boomkat",
-     "g": "b",
-     "out": "https://boomkat.com/artists/omaar/releases/z9zgongy/kings"
-    },
-    {
-     "n": "Beatport",
-     "g": "b",
-     "out": "https://www.beatport.com/release/kings/4569381"
-    },
-    {
-     "n": "Traxsource",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Qobuz",
-     "g": "b",
-     "out": "https://www.qobuz.com/us-en/album/kings-omaar/ch82o0137lopb"
-    },
-    {
-     "n": "Apple Music",
-     "g": "s",
-     "out": "https://music.apple.com/us/album/kings-ep/1745897600"
-    },
-    {
-     "n": "SoundCloud",
-     "g": "s",
-     "out": "https://soundcloud.com/naafi/sets/kings"
-    },
-    {
-     "n": "Spotify",
-     "g": "s",
-     "out": "https://open.spotify.com/album/1t9HqD3IfHwqMFLMqz1ssy"
-    },
-    {
-     "n": "Tidal",
-     "g": "s",
-     "out": "https://tidal.com/album/362714622"
-    },
-    {
-     "n": "YouTube",
-     "g": "s",
-     "out": ""
-    }
-   ],
-   "at": 1797443517158,
-   "pages": [],
-   "hd": "https://f4.bcbits.com/img/a2222235885_10.jpg",
-   "up": 1797443529407,
-   "cw": 400,
-   "cover": "/kings/cover.jpg"
-  },
-  "85603f76-40cd-4c64-bc57-41be6776f918": {
-   "title": "Running / Supa Cheeks",
-   "artists": "Omaar",
-   "cat": "NF124",
-   "date": "",
-   "city": "CDMX",
-   "lang": "en",
-   "page": "https://naafi.mx/running-supa-cheeks-2",
-   "upc": "",
-   "rows": [
-    {
-     "n": "Bandcamp",
-     "g": "b",
-     "out": "https://omaarmusic.bandcamp.com/album/running-supa-cheeks"
-    },
-    {
-     "n": "Boomkat",
-     "g": "b",
-     "out": "https://boomkat.com/artists/omaar/releases/4yg3aak2/running-supa-cheeks"
-    },
-    {
-     "n": "Beatport",
-     "g": "b",
-     "out": "https://www.beatport.com/release/running-supa-cheeks/7797630"
-    },
-    {
-     "n": "Traxsource",
-     "g": "b",
-     "out": ""
-    },
-    {
-     "n": "Qobuz",
-     "g": "b",
-     "out": "https://www.qobuz.com/us-en/album/running-supa-cheeks-omaar/on8qdk3nq393v"
-    },
-    {
-     "n": "Apple Music",
-     "g": "s",
-     "out": "https://music.apple.com/mx/album/running-supa-cheeks-single/6843121839"
-    },
-    {
-     "n": "SoundCloud",
-     "g": "s",
-     "out": "https://soundcloud.com/naafi/sets/omaar-running-supa-cheeks?si=bcf1acad1fb14f0a8edbf3cfdd4b7ad7&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
-    },
-    {
-     "n": "Spotify",
-     "g": "s",
-     "out": "https://open.spotify.com/album/0Qf11A4KYsTb3T3ttYglxQ"
-    },
-    {
-     "n": "Tidal",
-     "g": "s",
-     "out": "https://tidal.com/album/585180499"
-    },
-    {
-     "n": "YouTube",
-     "g": "s",
-     "out": ""
-    }
-   ],
-   "at": 1797450048572,
-   "pages": [],
-   "hd": "https://f4.bcbits.com/img/a1770631495_10.jpg",
-   "pl": "",
-   "up": 1797450093205,
-   "cw": 400,
-   "cover": "/running-supa-cheeks-2/cover.jpg"
-  }
- },
  "extra": [
+  {
+   "a": "V/A",
+   "c": "",
+   "d": "2026-12-17",
+   "l": {
+    "Bandcamp": "https://naafi.bandcamp.com/album/club-singles-26"
+   },
+   "t": "Club Singles '26",
+   "u": ""
+  },
   {
    "a": "Espectro Caudillo",
    "c": "",
@@ -797,5 +125,687 @@
    "t": "Vs",
    "u": ""
   }
- ]
+ ],
+ "releases": {
+  "425bb428-ca20-40b7-8156-7f8820fd3c4d": {
+   "artists": "Nick León",
+   "at": 1797440636040,
+   "cat": "NF035",
+   "city": "CDMX",
+   "cover": "/aguacero/cover.jpg",
+   "cw": 400,
+   "date": "2020-06-05",
+   "hd": "https://f4.bcbits.com/img/a930625165_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/aguacero",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://nicknoexit.bandcamp.com/album/aguacero"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/nick-leon/releases/i3kwm4nf/aguacero"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/aguacero/4122723"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/aguacero-nick-leon/bi1zzj11d90nc"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/us/album/aguacero/1513331633"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/nick-leon-aguacero"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/36oLq23Xk4NDNXVrAiyHXm"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/417178298"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Aguacero",
+   "up": 1797440663405,
+   "upc": "8445162103862"
+  },
+  "6227ce40-2707-4ea0-82a6-b6aee1a9e66c": {
+   "artists": "V/A",
+   "at": 1797409912626,
+   "cat": "",
+   "city": "CDMX",
+   "cover": "/pirata-7/cover.jpg",
+   "cw": 400,
+   "date": "2026-09-04",
+   "hd": "https://f4.bcbits.com/img/a3292127126_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata-7",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://naafi.bandcamp.com/album/pirata-7"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "PIRATA 7",
+   "up": 1797409912626,
+   "upc": ""
+  },
+  "85603f76-40cd-4c64-bc57-41be6776f918": {
+   "artists": "Omaar",
+   "at": 1797450048572,
+   "cat": "NF124",
+   "city": "CDMX",
+   "cover": "/running-supa-cheeks-2/cover.jpg",
+   "cw": 400,
+   "date": "",
+   "hd": "https://f4.bcbits.com/img/a1770631495_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/running-supa-cheeks-2",
+   "pages": [],
+   "pl": "",
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://omaarmusic.bandcamp.com/album/running-supa-cheeks"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/omaar/releases/4yg3aak2/running-supa-cheeks"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/running-supa-cheeks/7797630"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/running-supa-cheeks-omaar/on8qdk3nq393v"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/mx/album/running-supa-cheeks-single/6843121839"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/omaar-running-supa-cheeks?si=bcf1acad1fb14f0a8edbf3cfdd4b7ad7&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/0Qf11A4KYsTb3T3ttYglxQ"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/585180499"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Running / Supa Cheeks",
+   "up": 1797450093205,
+   "upc": ""
+  },
+  "a95c5b52-c29b-426b-b058-4ba1f06e9a03": {
+   "artists": "V/A",
+   "at": 1797441826298,
+   "cat": "",
+   "city": "CDMX",
+   "cover": "/pirata/cover.jpg",
+   "cw": 400,
+   "date": "2014-07-01",
+   "hd": "https://f4.bcbits.com/img/a508389471_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://naafi.bandcamp.com/album/pirata"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "PIRATA",
+   "up": 1797441857330,
+   "upc": ""
+  },
+  "atrabancado": {
+   "artists": "DNZA, Undrwght & Entrañas",
+   "at": 1797402600000,
+   "cat": "NF122",
+   "city": "CDMX",
+   "cover": "/atrabancado/cover.jpg",
+   "cw": 1200,
+   "date": "2026-12-08",
+   "lang": "en",
+   "page": "https://naafi.mx/atrabancado",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://dnza.bandcamp.com/album/atrabancado"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/dnza-undrwght-entranas/releases/dbeld31x/atrabancado"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/atrabancado/7757506"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": "https://www.traxsource.com/title/2924358/atrabancado"
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/atrabancado-dnza-undrwght-entranas/ngj0ohx03n3xr"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/us/album/atrabancado-ep/6838361976"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/atrabancado"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/7zgBL6rwSFIJtA5IBoxiDh"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/581572043/u"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": "https://www.youtube.com/watch?v=ddzs3KryIgI"
+    }
+   ],
+   "title": "Atrabancado",
+   "up": 1797402600000,
+   "upc": "840200581967"
+  },
+  "ba9cc4d9-c17f-46e2-81bd-f8a9fd0802a9": {
+   "artists": "Zutzut",
+   "at": 1797408753168,
+   "cat": "NF083",
+   "city": "CDMX",
+   "cover": "/altar/cover.jpg",
+   "cw": 400,
+   "date": "2025-05-23",
+   "hd": "https://f4.bcbits.com/img/a1550863529_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/altar",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://zutzut.bandcamp.com/album/altar"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/zutzut/releases/hctblik2/altar"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/altar/5047254"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/altar-zutzut/qbx9g9kf5ozib"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/us/album/altar-ep/1809623528"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/altar"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/2n4hkKpBjThYOsTp2RnZ9a"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/431116570"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Altar",
+   "up": 1797408753168,
+   "upc": "840200591829"
+  },
+  "d1dcba0f-2c7d-4ab8-bc56-855168bced1a": {
+   "artists": "Omaar",
+   "at": 1797440004849,
+   "cat": "NF019",
+   "city": "CDMX",
+   "cover": "/progressive-tribes/cover.jpg",
+   "cw": 400,
+   "date": "2017-11-17",
+   "hd": "https://f4.bcbits.com/img/a3913180065_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/progressive-tribes",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://omaarmusic.bandcamp.com/album/progressive-tribes"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/omaar/releases/mms2gy1o/progressive-tribes"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/es/release/progressive-tribes/2706382?srsltid=AY6E963FMBsc1UImZsyzG_OgM1A1DuObs82i5absLqh4qWCn7jsTNoul"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/progressive-tribes-omaar/iqrx5iy5axylb"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/us/album/progressive-tribes/1689821684"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/omaar-progressive-tribes-nf019"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/1vjnY5Whyj1ymXvW7u2Hyx"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/297001569"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Progressive Tribes",
+   "up": 1797440487427,
+   "upc": "8429006106400"
+  },
+  "d5b6bb07-2682-44de-bd38-639c7e76f1f6": {
+   "artists": "WRACK",
+   "at": 1797442160832,
+   "cat": "",
+   "city": "CDMX",
+   "cover": "/driving-force/cover.jpg",
+   "cw": 400,
+   "date": "",
+   "hd": "https://f4.bcbits.com/img/a2236393767_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/driving-force",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://wrack90.bandcamp.com/album/driving-force"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/wrack/releases/ztshonn5/driving-force"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/driving-force/7605305"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/driving-force-wrack/yk5zs2205t7k2"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/mx/album/driving-force-ep/6822588783"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/driving-force"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/5DlaiFnspbQ2FRkZ3tr1H0"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/569693507"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Driving Force",
+   "up": 1797442246733,
+   "upc": ""
+  },
+  "d5d35a29-dc0c-47f2-9d47-a1a49a6c2cc4": {
+   "artists": "Omaar",
+   "at": 1797443517158,
+   "cat": "NF076",
+   "city": "CDMX",
+   "cover": "/kings/cover.jpg",
+   "cw": 400,
+   "date": "2024-06-28",
+   "hd": "https://f4.bcbits.com/img/a2222235885_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/kings",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://omaarmusic.bandcamp.com/album/kings"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/omaar/releases/z9zgongy/kings"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/kings/4569381"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/kings-omaar/ch82o0137lopb"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": "https://music.apple.com/us/album/kings-ep/1745897600"
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/kings"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/1t9HqD3IfHwqMFLMqz1ssy"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/362714622"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Kings",
+   "up": 1797443529407,
+   "upc": "840200586375"
+  },
+  "dbc4d1ff-b24a-4d3e-a2a3-cae0c7c35d3d": {
+   "artists": "Imaabs & Other Islands",
+   "at": 1797409369584,
+   "cat": "",
+   "city": "CDMX",
+   "cover": "/loss-index/cover.jpg",
+   "cw": 800,
+   "date": "",
+   "hd": "https://f4.bcbits.com/img/a0769667526_10.jpg",
+   "lang": "en",
+   "page": "https://naafi.mx/loss-index",
+   "pages": [],
+   "rows": [
+    {
+     "g": "b",
+     "n": "Bandcamp",
+     "out": "https://imaabs.bandcamp.com/album/loss-index"
+    },
+    {
+     "g": "b",
+     "n": "Boomkat",
+     "out": "https://boomkat.com/artists/imaabs-other-islands/releases/wrne7xxn/loss-index"
+    },
+    {
+     "g": "b",
+     "n": "Beatport",
+     "out": "https://www.beatport.com/release/loss-index/7625575"
+    },
+    {
+     "g": "b",
+     "n": "Traxsource",
+     "out": ""
+    },
+    {
+     "g": "b",
+     "n": "Qobuz",
+     "out": "https://www.qobuz.com/us-en/album/loss-index-imaabs-other-islands/upi70znkedd17"
+    },
+    {
+     "g": "s",
+     "n": "Apple Music",
+     "out": ""
+    },
+    {
+     "g": "s",
+     "n": "SoundCloud",
+     "out": "https://soundcloud.com/naafi/sets/loss-index"
+    },
+    {
+     "g": "s",
+     "n": "Spotify",
+     "out": "https://open.spotify.com/album/6h4DSlweByp0DQBBHb5kyj"
+    },
+    {
+     "g": "s",
+     "n": "Tidal",
+     "out": "https://tidal.com/album/571410187"
+    },
+    {
+     "g": "s",
+     "n": "YouTube",
+     "out": ""
+    }
+   ],
+   "title": "Loss Index",
+   "up": 1797409369584,
+   "upc": ""
+  }
+ }
 }
