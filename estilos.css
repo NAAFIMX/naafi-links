@@ -236,11 +236,13 @@ nav a { padding-block: 12px; }
 /* ---------- Acerca de ---------- */
 .entrada { max-width: 20em; margin-top: clamp(24px, 3vw, 40px); font-size: clamp(36px, 5.9vw, 84px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
 .origen { max-width: 44em; margin-top: clamp(22px, 2.8vw, 36px); font-size: clamp(17px, 1.6vw, 20px); }
-/* Los nombres llevan a sus discos en el catálogo; entre uno y otro va un sello */
-#muro { display: flex; flex-wrap: wrap; gap: .04em .22em; margin: clamp(18px, 2vw, 26px) 0 0; padding: 0; list-style: none; font-size: clamp(38px, 7.1vw, 104px); line-height: 1.08; letter-spacing: -.02em; }
-#muro li { display: flex; align-items: center; gap: .22em; }
-#muro button { min-height: 0; padding: 0; border: 0; border-radius: 0; letter-spacing: inherit; text-align: left; }
-#muro svg { flex: none; width: .8em; height: .8em; overflow: visible; fill: currentColor; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+/* Índice de artistas: cada nombre lleva su sello y manda a sus discos en el catálogo */
+#muro { display: grid; grid: repeat(6, auto) / auto-flow minmax(0, 1fr); column-gap: clamp(24px, 4.6vw, 60px); margin: clamp(24px, 2.8vw, 40px) 0 0; padding: 0; list-style: none; font-size: clamp(32px, 5vw, 76px); line-height: 1.1; letter-spacing: -.02em; }
+#muro li { border-top: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
+#muro li:nth-child(6n) { border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
+#muro li > * { display: flex; align-items: center; gap: .3em; width: 100%; min-height: 0; padding: .16em 0; }
+#muro button { border: 0; border-radius: 0; letter-spacing: inherit; text-align: left; }
+#muro svg { flex: none; width: .95em; height: .95em; overflow: visible; fill: currentColor; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
 .historia { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(32px, 4.6vw, 60px); margin-top: clamp(26px, 3.2vw, 48px); font-size: clamp(17px, 1.5vw, 20px); }
 .historia p { max-width: 36em; }
 /* El sello grande sale del borde de abajo y gira conforme se baja la página */
@@ -309,6 +311,8 @@ footer small { font-size: 14px; }
   .filtros button { flex: 1 1 auto; padding: 0 10px; font-size: 15px; }
   .lista .nombre { grid-template-columns: minmax(0, 1fr); }
   .historia { grid-template-columns: minmax(0, 1fr); }
+  #muro { grid: none; }
+  #muro li:nth-child(6) { border-bottom: 0; }
   .sellos { grid-template-columns: minmax(0, 1fr); }
   .sellos > a { flex-direction: row; gap: 18px; text-align: left; }
   .sellos svg { flex: none; width: 124px; }
