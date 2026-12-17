@@ -199,13 +199,19 @@ nav a { padding-block: 12px; }
 #cancion-antes, #cancion-sigue { flex: none; width: 44px; display: grid; place-items: center; }
 #cancion-antes { margin-right: -16px; }
 .sonando button svg { width: 22px; height: 22px; fill: currentColor; }
-#audio.oscuro { background: #333; }
+#audio.oscuro { overflow: hidden; background: #333; }
 #reproductor iframe { display: block; width: 100%; height: 120px; border: 0; }
-.con-musica { padding-bottom: 170px; }
+.con-musica { padding-bottom: var(--alto, 170px); }
+/* Bandcamp a todo lo ancho: se agranda y se ven solo los controles, porque el título ya está en la barra */
+@media (min-width: 701px) {
+  #audio.oscuro { height: calc(60px * var(--escala, 1)); }
+  #audio.oscuro iframe { width: 700px; transform: scale(var(--escala, 1)) translateY(-54px); transform-origin: 0 0; }
+}
 
 #aviso { position: fixed; left: 50%; bottom: 24px; z-index: 7; translate: -50% 0; max-width: 90vw; padding: 12px 22px; border: 2px solid #fff; border-radius: 99px; background: #000; color: #fff; opacity: 0; pointer-events: none; transition: opacity .2s; overflow-wrap: anywhere; }
 #aviso.visible { opacity: 1; }
-.con-musica #aviso { bottom: 190px; }
+.con-musica #aviso { bottom: calc(var(--alto, 170px) + 20px); }
+
 
 /* ---------- Artistas ---------- */
 #artistas { border-top: 2px solid var(--tinta); }
@@ -266,8 +272,6 @@ footer small { display: block; margin-top: 28px; font-size: 14px; color: var(--m
   #puntos { margin: 0; }
   .sonando { flex-wrap: wrap; gap: 0 8px; }
   #plataformas { order: 1; flex: 0 0 100%; margin-left: -11px; }
-  .con-musica { padding-bottom: 218px; }
-  .con-musica #aviso { bottom: 238px; }
   #cancion-antes { margin-right: -8px; }
   .lamina { grid-template-columns: minmax(0, 1fr); align-content: start; }
   .filtros { gap: 8px; }

@@ -748,6 +748,8010 @@
    "up": 1797539139979,
    "cover": "/club-singles-26/cover.jpg",
    "cw": 800
+  },
+  "pirata-2": {
+   "title": "PIRATA 2",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2015-07-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata-2",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/pirata-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/pirata-2"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402475000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2856916066_10.jpg",
+   "pl": "album=3937004590",
+   "up": 1797402475000,
+   "cover": "/pirata-2/cover.jpg",
+   "cw": 400
+  },
+  "pirata-3": {
+   "title": "PIRATA 3",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2016-07-20",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata-3",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/pirata-3"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/pirata-3"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402476000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a4186159526_10.jpg",
+   "pl": "album=3476589225",
+   "up": 1797402476000,
+   "cover": "/pirata-3/cover.jpg",
+   "cw": 400
+  },
+  "placas": {
+   "title": "Placas",
+   "artists": "Zutzut",
+   "cat": "NF014",
+   "date": "2017-02-24",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/placas",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://zutzut.bandcamp.com/album/placas"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/zutzut/releases/kr8epgqe/placas"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/placas-zutzut/nh1vws78m689a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/placas-ep/1689288765"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/zutzut-placas"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5kl8OAzbXtSnerrVM6blap"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296427797"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402477000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2455536363_10.jpg",
+   "pl": "album=2147229050",
+   "up": 1797402477000,
+   "cover": "/placas/cover.jpg",
+   "cw": 400
+  },
+  "perfil": {
+   "title": "Perfil",
+   "artists": "LAO",
+   "cat": "NF015",
+   "date": "2017-04-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/perfil",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/album/perfil"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lao/releases/rhhatmx8/perfil"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/perfil-lao/nmyixhujnwi2b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/perfil-ep/1689674656"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/lao-perfil"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7xkxqDSIP90SKzPTzCKBN1"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296877100"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402478000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2480114400_10.jpg",
+   "pl": "album=3832246852",
+   "up": 1797402478000,
+   "cover": "/perfil/cover.jpg",
+   "cw": 400
+  },
+  "naafi-2-0": {
+   "title": "NAAFI 2.0",
+   "artists": "V/A",
+   "cat": "NF016",
+   "date": "2017-06-09",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/naafi-2-0",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/naafi-20"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/various-artists/releases/wxtr9ejt/naafi-2-0"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/naafi-20-various-artists/xxx6myl3nmxya"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/naafi-2-0-ep/1689667002"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/naafi-2-0"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1ZZPLOMqwXkFsmvKaPWFQ0"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296869023"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402479000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3985205254_10.jpg",
+   "pl": "album=2586146381",
+   "up": 1797402479000,
+   "cover": "/naafi-2-0/cover.jpg",
+   "cw": 400
+  },
+  "la-devoracion": {
+   "title": "La Devoración",
+   "artists": "Kali Mutsa & Imaabs",
+   "cat": "NF017",
+   "date": "2017-06-30",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/la-devoracion",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/la-devoraci-n"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/kali-mutsa-imaabs/releases/qw1yfmqq/la-devoracion"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/la-devoracion-kali-mutsa-imaabs/izlby60ueoita"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/la-devoraci%C3%B3n-ep/1689658508"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/kali-mutsa-imaabs-la-devoracion"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/67KXrUZAW3QQg6NlEitNhb"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296851989"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402480000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2162258588_10.jpg",
+   "pl": "album=1243381927",
+   "up": 1797402480000,
+   "cover": "/la-devoracion/cover.jpg",
+   "cw": 400
+  },
+  "no": {
+   "title": "NO!",
+   "artists": "OMAAR",
+   "cat": "NF007",
+   "date": "2014-01-01",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/no",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://omaarmusic.bandcamp.com/album/no"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/omaar/releases/5tk5t9tr/no-330375"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/no-omaar/g0xose9qnwboc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/no-ep/1689666906"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/omaar-no"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4CgG05oXzlPMdRrdESZrBO"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296900345"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402481000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3803388072_10.jpg",
+   "pl": "album=2260178889",
+   "up": 1797402481000,
+   "cover": "/no/cover.jpg",
+   "cw": 400
+  },
+  "gtr": {
+   "title": "GTR",
+   "artists": "OMAAR",
+   "cat": "NF009",
+   "date": "2017-07-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/gtr",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://omaarmusic.bandcamp.com/album/gtr"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/omaar/releases/qaeo3lsd/gtr-d4ab8e"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/gtr-omaar/yayrrs9jhrwlc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/gtr-single/1689474729"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/omaar-gtr"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2PW3ovmbqAPkEcQsAMwqcz"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296668806"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402482000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3909466386_10.jpg",
+   "pl": "album=2759995802",
+   "up": 1797402482000,
+   "cover": "/gtr/cover.jpg",
+   "cw": 400
+  },
+  "extravio": {
+   "title": "Extravío",
+   "artists": "Imaabs",
+   "cat": "NF013",
+   "date": "2017-07-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/extravio",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://imaabs.bandcamp.com/album/extrav-o"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/imaabs/releases/nhrkmtnk/extravio-dc3c42"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/extravio-imaabs/rxpjb9khhfura"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/extrav%C3%ADo-single/1688626593"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/imaabs-extravio"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0c3VasJ5PbXXThL63TBRy3"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/295667670"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402483000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a713792611_10.jpg",
+   "pl": "album=3217097799",
+   "up": 1797402483000,
+   "cover": "/extravio/cover.jpg",
+   "cw": 400
+  },
+  "distancia": {
+   "title": "Distancia",
+   "artists": "Imaabs",
+   "cat": "NF008",
+   "date": "2017-07-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/distancia",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://imaabs.bandcamp.com/album/distancia"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/imaabs/releases/6tdidf27/distancia"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/distancia-imaabs/pxx23crbpguia"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/distancia-ep/1686989072"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/imaabs-distancia"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7JjriAFhmsa6UqCmR2cjtd"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/293879657"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402484000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a22807176_10.jpg",
+   "pl": "album=1513659808",
+   "up": 1797402484000,
+   "cover": "/distancia/cover.jpg",
+   "cw": 400
+  },
+  "catedral": {
+   "title": "Catedral",
+   "artists": "LAO",
+   "cat": "NF005",
+   "date": "2017-07-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/catedral",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/album/catedral"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lao/releases/jm6dghp1/catedral-bfbbc7"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/catedral-lao/zo3fwl9p3k4ac"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/catedral-ep/1688069263"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/lao-catedral-nf005"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1U1F1x9YQyymhnpyL8yzjt"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/295028453"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402485000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1025048136_10.jpg",
+   "pl": "album=3879686254",
+   "up": 1797402485000,
+   "cover": "/catedral/cover.jpg",
+   "cw": 400
+  },
+  "geminiss": {
+   "title": "#Geminiss",
+   "artists": "Smurphy",
+   "cat": "NF006",
+   "date": "2017-07-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/geminiss",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/geminiss"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/s-murphy/releases/82jkyrre/geminiss"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/geminiss-s-murphy/zpiaw1jww9qpa"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/geminiss-ep/1688627302"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/smurphy-geminiss"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1IUnPpo5frLSym6iXwJZnd"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402486000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3502684886_10.jpg",
+   "pl": "album=3496116412",
+   "up": 1797402486000,
+   "cover": "/geminiss/cover.jpg",
+   "cw": 400
+  },
+  "tra": {
+   "title": "TRÅ",
+   "artists": "Füete Billete",
+   "cat": "NF012",
+   "date": "2016-01-01",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tra",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/tr"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/fuete-billete/releases/92hpzeyy/tra-399f46"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/tra-fuete-billete/ucbfm36b8sueb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tr%C3%A5-single/1689850798"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/fueete-billete-tra-una-changa"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7KdjPgL8Vws636AofWrfFu"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/297051415"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402487000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3098106078_10.jpg",
+   "pl": "album=3354721976",
+   "up": 1797402487000,
+   "cover": "/tra/cover.jpg",
+   "cw": 400
+  },
+  "pirata-4": {
+   "title": "PIRATA 4",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2017-07-24",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata-4",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/pirata-4-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402488000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a501250211_10.jpg",
+   "pl": "album=138926397",
+   "up": 1797402488000,
+   "cover": "/pirata-4/cover.jpg",
+   "cw": 400
+  },
+  "tototo": {
+   "title": "Tototo",
+   "artists": "MC Bin Laden",
+   "cat": "NF018",
+   "date": "2017-07-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tototo",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/tototo"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/mc-bin-laden/releases/d7fryhqn/tototo"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tototo-single/1689837702"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/mc-bin-laden-tototo-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2MlkVa4Idw8Mhqi7wmGchx"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/297035049"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402489000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1017951552_10.jpg",
+   "pl": "album=4229544102",
+   "up": 1797402489000,
+   "cover": "/tototo/cover.jpg",
+   "cw": 400
+  },
+  "tototo-rmxs": {
+   "title": "TOTOTO RMXS",
+   "artists": "MC Bin Laden",
+   "cat": "NF020",
+   "date": "2018-01-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tototo-rmxs",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/tototo-rmxs"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/mc-bin-laden/releases/vjctvwwb/tototo-remixes"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tototo-remixes-ep/1689650518"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/mc-bin-laden-tototo-rmxs"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5JBcB9osdM3AbRvtaTNFf5"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296845675"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402491000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3027904004_10.jpg",
+   "pl": "album=3634389949",
+   "up": 1797402491000,
+   "cover": "/tototo-rmxs/cover.jpg",
+   "cw": 400
+  },
+  "animus": {
+   "title": "Animus",
+   "artists": "Debit",
+   "cat": "NF021",
+   "date": "2018-02-23",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/animus",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://yourdebit.bandcamp.com/album/animus"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/products/animus-71bdf693-6f42-4748-8cc8-785fe98ff408"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/animus/6831524811"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/debit-animus-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2PpQIIGDHesicpsOHVObEp"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/576547254"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402492000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a496446548_10.jpg",
+   "pl": "album=2054686894",
+   "up": 1797402492000,
+   "cover": "/animus/cover.jpg",
+   "cw": 400
+  },
+  "mundialero": {
+   "title": "Mundialero",
+   "artists": "Wasted Fates",
+   "cat": "NF022",
+   "date": "2018-05-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/mundialero",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wastedfates.bandcamp.com/album/mundialero"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wasted-fates/releases/eewuabxa/mundialero-4432b7"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/mundialero-wasted-fates/c83zi6eq8lr4b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/mundialero-ep/1689658566"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/wasted-fates-mundialero"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2wMFV6dgQk8NY2JeSM8p96"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/419547005"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402493000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a699370658_10.jpg",
+   "pl": "album=1539733786",
+   "up": 1797402493000,
+   "cover": "/mundialero/cover.jpg",
+   "cw": 400
+  },
+  "la-siniestra-extravagancia-politico-pobre": {
+   "title": "La Siniestra Extravagancia / Político Pobre",
+   "artists": "Espectro Caudillo",
+   "cat": "",
+   "date": "2018-06-29",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/la-siniestra-extravagancia-politico-pobre",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/la-siniestra-extravagancia-pol-tico-pobre"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/la-siniestra-extravagancia-single/1701641830"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/espectro-caudillo-la-siniestra-extravagancia-politico-pobre"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402494000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a367516136_10.jpg",
+   "pl": "album=3672812102",
+   "up": 1797402494000,
+   "cover": "/la-siniestra-extravagancia-politico-pobre/cover.jpg",
+   "cw": 400
+  },
+  "testigo": {
+   "title": "Testigo",
+   "artists": "Lechuga Zafiro",
+   "cat": "NF024",
+   "date": "2018-08-16",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/testigo",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://lechugazafiro.bandcamp.com/album/testigo"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lechuga-zafiro/releases/q3elgswv/testigo-08e46d"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/testigo-lechuga-zafiro/ga42qgzxyzudc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/testigo-ep/1413298452"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/lechuga-zafiro-testigo"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7l6cpyZ5C1DyN9GS1Gjxk9"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/297035051"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402495000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3127557357_10.jpg",
+   "pl": "album=4274939241",
+   "up": 1797402495000,
+   "cover": "/testigo/cover.jpg",
+   "cw": 400
+  },
+  "vs": {
+   "title": "Vs",
+   "artists": "Defensa",
+   "cat": "",
+   "date": "2018-10-26",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/vs",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/vs"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/defensa/releases/hfnxf7xx/vs"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/vs/1517841026"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402496000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2897558313_10.jpg",
+   "pl": "album=756832828",
+   "up": 1797402496000,
+   "cover": "/vs/cover.jpg",
+   "cw": 400
+  },
+  "time-to-waste-ft-bclip": {
+   "title": "Time to Waste ft. Bclip",
+   "artists": "LAO",
+   "cat": "NF026",
+   "date": "2018-11-30",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/time-to-waste-ft-bclip",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/track/time-to-waste-ft-bclip"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lao-speak/releases/pwa7zw8q/time-to-waste"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/time-to-waste/2706389"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/time-to-waste-lao-speak/zehfuuhmiso0a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/time-to-waste-feat-bclip-single/1689837670"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/laoofficial/time-to-waste-feat-bclip"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7EEsLDRA5oWr7gkNCs2bq5"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/419611068"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402497000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2335229007_10.jpg",
+   "pl": "track=357709174",
+   "up": 1797402497000,
+   "cover": "/time-to-waste-ft-bclip/cover.jpg",
+   "cw": 400
+  },
+  "solo": {
+   "title": "Solo",
+   "artists": "LAO",
+   "cat": "",
+   "date": "2018-12-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/solo",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/track/solo"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lao-fntxy/releases/bpxvmdt8/solo"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/solo/2706377"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/solo-lao-fntxy/ptaoilq15pira"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/solo-single/1689820349"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/laoofficial/solo"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2HxdGOgtB0sap80iRYZfie"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/416312779"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402498000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a850099581_10.jpg",
+   "pl": "track=1269539325",
+   "up": 1797402498000,
+   "cover": "/solo/cover.jpg",
+   "cw": 400
+  },
+  "turbio": {
+   "title": "Turbio",
+   "artists": "Wasted Fates",
+   "cat": "NF029",
+   "date": "2019-04-19",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/turbio",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wastedfates.bandcamp.com/album/turbio"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wasted-fates/releases/khambm6g/turbio-791430"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/turbio/2706391"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/turbio-wasted-fates/c2ula7wz49eic"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/turbio/1688627108"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/wasted-fates-turbio"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1TnrD8iqCaocnGDHURa5vX"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/295666969"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402499000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3912292379_10.jpg",
+   "pl": "album=836209627",
+   "up": 1797402499000,
+   "cover": "/turbio/cover.jpg",
+   "cw": 400
+  },
+  "fake-doi": {
+   "title": "fake dói",
+   "artists": "LAO",
+   "cat": "NF030",
+   "date": "2019-06-12",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/fake-doi",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/track/fake-d-i"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/linn-da-quebrada-lao/releases/qvnf7xnw/fake-doi"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/fake-doi/2706392"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/fake-doi-linn-da-quebrada-lao/t1pgyjolw6bga"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/fake-d%C3%B3i-single/1467415918"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1O4DmeqHJGOB89IW3ctMi0"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/416803323"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402500000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3165473673_10.jpg",
+   "pl": "track=3343335777",
+   "up": 1797402500000,
+   "cover": "/fake-doi/cover.jpg",
+   "cw": 400
+  },
+  "system": {
+   "title": "SYSTEM",
+   "artists": "Debit",
+   "cat": "NF031",
+   "date": "2019-06-20",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/system",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://yourdebit.bandcamp.com/album/system"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/system/2706393"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/system-ep/1467414971"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2qkKkNA8wzmfPwtPsZMBuq"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/419710474"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402501000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a4160790785_10.jpg",
+   "pl": "album=349200278",
+   "up": 1797402501000,
+   "cover": "/system/cover.jpg",
+   "cw": 400
+  },
+  "despertar": {
+   "title": "Despertar 醒",
+   "artists": "WRACK",
+   "cat": "",
+   "date": "2019-08-26",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/despertar",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wrack90.bandcamp.com/album/despertar"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wrack/releases/scfmerdy/despertar-73ff2f"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/despertar/2706371"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/despertar-wrack/sd5zgqmjz84na"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/despertar-%E9%86%92-ep/1476454308"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6gw8UzeexWjvSrvHQYQ7Il"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/295029833"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402502000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1258484183_10.jpg",
+   "pl": "album=3509122438",
+   "up": 1797402502000,
+   "cover": "/despertar/cover.jpg",
+   "cw": 400
+  },
+  "tierra-del-fuego": {
+   "title": "Tierra del Fuego",
+   "artists": "TAYHANA",
+   "cat": "NF033",
+   "date": "2019-11-18",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tierra-del-fuego",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://tayhana.bandcamp.com/album/tierra-del-fuego"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/tayhana/releases/dwgqi6c2/tierra-del-fuego-6150bf"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/tierra-del-fuego/2784694"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/tierra-de-fuego-tayhana/uzbjdzqa0b04b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tierra-del-fuego/1487910542"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/tayhana-tierra-del-fuego"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4I7eUL2xm1JZPCtCQfwpsT"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/416840996"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402503000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a659846235_10.jpg",
+   "pl": "album=389347467",
+   "up": 1797402503000,
+   "cover": "/tierra-del-fuego/cover.jpg",
+   "cw": 400
+  },
+  "naafi-x": {
+   "title": "NAAFI X",
+   "artists": "V/A",
+   "cat": "NF034",
+   "date": "2020-04-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/naafi-x",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/naafi-x"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/various-artists/releases/exzdvh85/naafi-x-9cfa5c"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/naafi-x/4122722"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/naafi-x-various-artists/xfn0rl99g9iec"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/naafi-x/1507429518"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5nNTs2imQxQxiHT5JgCq5o"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/419291852"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402504000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1231336357_10.jpg",
+   "pl": "album=589442565",
+   "up": 1797402504000,
+   "cover": "/naafi-x/cover.jpg",
+   "cw": 400
+  },
+  "seguridad": {
+   "title": "Seguridad",
+   "artists": "Gaika",
+   "cat": "NF036",
+   "date": "2020-07-03",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/seguridad",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://gaika.bandcamp.com/album/seguridad"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/gaika/releases/u6fxxe2g/seguridad"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/seguridad/4144480"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/seguridad-gaika/i6ljwbulm2qua"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/seguridad/1519483085"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/gaikasays/sets/seguridad-4"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1CQ1wdSuP1WbEZg8Kd0Oca"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/297001582"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402506000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1567384387_10.jpg",
+   "pl": "album=2506714603",
+   "up": 1797402506000,
+   "cover": "/seguridad/cover.jpg",
+   "cw": 400
+  },
+  "fiebre": {
+   "title": "Fiebre",
+   "artists": "DNGDNGDNG / Dengue Dengue Dengue",
+   "cat": "NF038",
+   "date": "2020-10-16",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/fiebre",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://denguedenguedengue.bandcamp.com/album/fiebre"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dengue-dengue-dengue/releases/8t1nitly/fiebre"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/fiebre/3154059"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/fiebre-dengue-dengue-dengue/dpfn2w7y0qcqc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/fiebre/1531161158"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/dengue-dengue-dengue-fiebre-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5wNdNg2WQXOQYZBh3tjTJV"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/417369560"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402507000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a4094568923_10.jpg",
+   "pl": "album=1618714",
+   "up": 1797402507000,
+   "cover": "/fiebre/cover.jpg",
+   "cw": 400
+  },
+  "get-free": {
+   "title": "GET FREE",
+   "artists": "TYGAPAW",
+   "cat": "NF039",
+   "date": "2020-11-12",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/get-free",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://tygapaw.bandcamp.com/album/get-free"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/tygapaw/releases/u1sqxzd9/get-free"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/get-free/3169244"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/get-free-tygapaw/i4dg4o5hfk6oa"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/get-free/1689292219"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/tygapaw-get-free-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1zrBAQq44sIcISZVA1f2UC"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296427806"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402508000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a890739490_10.jpg",
+   "pl": "album=2101995501",
+   "up": 1797402508000,
+   "cover": "/get-free/cover.jpg",
+   "cw": 400
+  },
+  "drum-temple": {
+   "title": "Drum Temple",
+   "artists": "OMAAR",
+   "cat": "NF040",
+   "date": "2021-04-16",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/drum-temple",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://omaarmusic.bandcamp.com/album/drum-temple"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/omaar/releases/zu2qvzab/drum-temple"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/drum-temple/3313080"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/drum-temple-omaar/itq3smz9urixa"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/drum-temple/1552938768"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/omaar-drum-temple-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4WLoaCf3TsKsXl67DD4RTV"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/295669160"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402509000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a752848678_10.jpg",
+   "pl": "album=2845777714",
+   "up": 1797402509000,
+   "cover": "/drum-temple/cover.jpg",
+   "cw": 400
+  },
+  "industrial-princess": {
+   "title": "Industrial Princess",
+   "artists": "Manuka Honey",
+   "cat": "NF041",
+   "date": "2021-05-21",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/industrial-princess",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://manuka-honey.bandcamp.com/album/industrial-princess"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/manuka-honey/releases/cc3v6fpq/industrial-princess"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/industrial-princess/3364237"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/industrial-princess-manuka-honey/kv22n7epxzkac"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/industrial-princess-ep/1689487793"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/manuka-honey-industrial-princess"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0IvTxOMJ8WdxtmqKJo8wxC"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296681522"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402510000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2764869195_10.jpg",
+   "pl": "album=676443937",
+   "up": 1797402510000,
+   "cover": "/industrial-princess/cover.jpg",
+   "cw": 400
+  },
+  "descifrar": {
+   "title": "Descifrar",
+   "artists": "Imaabs",
+   "cat": "NF042",
+   "date": "2021-07-09",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/descifrar",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://imaabs.bandcamp.com/album/descifrar-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/imaabs/releases/vuoylndy/descifrar"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/descifrar/3439252"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/descifrar-imaabs/sg5qkni3vg0jc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/descifrar/1686991526"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/imaabs-descifrar-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4ca3cDelhpfSJgcgCOqKri"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/421189508"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402511000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a475421970_10.jpg",
+   "pl": "album=2064548310",
+   "up": 1797402511000,
+   "cover": "/descifrar/cover.jpg",
+   "cw": 400
+  },
+  "a-time-to-die": {
+   "title": "A Time To Die",
+   "artists": "Angel-Ho",
+   "cat": "NF043",
+   "date": "2021-09-03",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/a-time-to-die",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://angelho.bandcamp.com/album/a-time-to-die"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/angel-ho/releases/66ebjppd/a-time-to-die"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/a-time-to-die/3495520"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/a-time-to-die-angel-ho/ttf9y9q1jalnc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/a-time-to-die/1583830764"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/angel-ho-a-time-to-die-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/32oc8ZKOZlvt8iS791uOOC"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/291169440"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402512000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a875859651_10.jpg",
+   "pl": "album=543598929",
+   "up": 1797402512000,
+   "cover": "/a-time-to-die/cover.jpg",
+   "cw": 400
+  },
+  "suchitoto": {
+   "title": "SUCHITOTO",
+   "artists": "juanny",
+   "cat": "NF044",
+   "date": "2021-11-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/suchitoto",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://dj-juanny.bandcamp.com/album/suchitoto"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/juanny-depp/releases/cfg2afmf/suchitoto-c8a36d"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/suchitoto/3552653"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/suchitoto-juanny-depp/k7lppzlfw4k8b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/suchitoto-ep/1591456575"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/juanny-depp-suchitoto-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4tGnpT0kkBOp4MTwRu7eYg"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/297072973"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402513000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a755689793_10.jpg",
+   "pl": "album=3675949508",
+   "up": 1797402513000,
+   "cover": "/suchitoto/cover.jpg",
+   "cw": 400
+  },
+  "fauna": {
+   "title": "Fauna",
+   "artists": "Dj Fucci",
+   "cat": "NF045",
+   "date": "2022-02-18",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/fauna",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://djfucci.bandcamp.com/album/fauna"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dj-fucci/releases/i8z9gj86/fauna-ebbaf2"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/fauna/3645941"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/fauna-dj-fucci/gxoyanm8ijxia"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/fauna-ep/1609320221"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/dj-fucci-fauna"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/64WRqErFB9ZgbFFyxg6R72"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/421671871"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402514000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a418075588_10.jpg",
+   "pl": "album=3184521736",
+   "up": 1797402514000,
+   "cover": "/fauna/cover.jpg",
+   "cw": 400
+  },
+  "desire-path": {
+   "title": "Desire Path",
+   "artists": "Lila Tirando a Violeta",
+   "cat": "NF046",
+   "date": "2022-04-08",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/desire-path",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/desire-path"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lila-tirando-a-violeta/releases/f6qubjr4/desire-path-831220"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/desire-path/3689826"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/desire-path-lila-tirando-a-violeta/zs2tvjfh9qy0b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/desire-path/1686992195"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/lila-tirando-a-violeta-desire-path-2"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4QMLBkfHh8ZrBLm3HGDx9V"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/293881324"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402515000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a332758332_10.jpg",
+   "pl": "album=214157471",
+   "up": 1797402515000,
+   "cover": "/desire-path/cover.jpg",
+   "cw": 400
+  },
+  "stamina": {
+   "title": "Stamina",
+   "artists": "Bapari",
+   "cat": "NF047",
+   "date": "2022-06-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/stamina",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://bapari.bandcamp.com/album/stamina"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/bapari/releases/fh1xdfe2/stamina-30b937"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/stamina/4140108"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/stamina-bapari/ubf78coe834va"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/stamina-ep/1689289431"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/bapari-stamina-2"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5IOwfmeSFsxvnZzfy82tmi"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296427818"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402516000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1700218464_10.jpg",
+   "pl": "album=3765366310",
+   "up": 1797402516000,
+   "cover": "/stamina/cover.jpg",
+   "cw": 400
+  },
+  "pirata-5": {
+   "title": "PIRATA 5",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2022-06-20",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata-5",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/pirata-5"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/pirata-5"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402517000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1082560011_10.jpg",
+   "pl": "album=765937058",
+   "up": 1797402517000,
+   "cover": "/pirata-5/cover.jpg",
+   "cw": 400
+  },
+  "vestigio": {
+   "title": "Vestigio",
+   "artists": "El Irreal Veintiuno",
+   "cat": "",
+   "date": "2022-07-29",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/vestigio",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://elirrealveintiuno.bandcamp.com/album/vestigio"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/el-irreal-veintiuno/releases/vwo5y5vd/vestigio-fa19cf"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/vestigio/4135436"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/vestigio-el-irreal-veintiuno/vjj21uisp4rtb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/vestigio-ep/1688620280"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/el-irreal-veintiuno-vestigio"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6S6NJRwEqwtq82QfzwRqCl"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/295659278"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402518000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3785565136_10.jpg",
+   "pl": "album=2413958610",
+   "up": 1797402518000,
+   "cover": "/vestigio/cover.jpg",
+   "cw": 400
+  },
+  "merdeka": {
+   "title": "MERDEKA",
+   "artists": "Animistic Beliefs",
+   "cat": "NF049",
+   "date": "2022-08-26",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/merdeka",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://animisticbeliefs.bandcamp.com/album/merdeka"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/animistic-beliefs/releases/glrte7gs/merdeka"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/merdeka/4015119"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/merdeka-animistic-beliefs/l9qs6zyehhpwa"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/merdeka/1639174702"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/animistic-beliefs-merdeka"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/539GIKv9CYoLFqLPxmFKQ7"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/242493857"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402519000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1667249372_10.jpg",
+   "pl": "album=1267755680",
+   "up": 1797402519000,
+   "cover": "/merdeka/cover.jpg",
+   "cw": 400
+  },
+  "marcha": {
+   "title": "Marcha",
+   "artists": "OMAAR",
+   "cat": "NF050",
+   "date": "2022-10-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/marcha",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://omaarmusic.bandcamp.com/album/marcha"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/omaar/releases/fbtj2hfb/marcha"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/marcha/4015108"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/marcha-omaar/kgkny9ecun9sa"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/marcha-ep/1648609635"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/omaar-marcha"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4LSd9Tf2Wt26YSdqtqZF7p"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/252540832"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402520000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1023731208_10.jpg",
+   "pl": "album=3075530359",
+   "up": 1797402520000,
+   "cover": "/marcha/cover.jpg",
+   "cw": 400
+  },
+  "pesadillas-y-caramelos": {
+   "title": "Pesadillas y caramelos",
+   "artists": "Moro la Flor",
+   "cat": "NF051",
+   "date": "2022-11-04",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/pesadillas-y-caramelos",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://morolaflor.bandcamp.com/album/pesadillas-y-caramelos"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/moro-la-flor/releases/ejtbcgp7/pesadillas-caramelos"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/pesadillas-caramelos-moro-la-flor/g5g4jr6t6g2lc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/pesadillas-caramelos-ep/1648605403"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/moro-la-flor-pesadillas-y"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5aGZ0UcDBDsqsNW8kPf0F9"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/252540825"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402521000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1186877608_10.jpg",
+   "pl": "album=1750220940",
+   "up": 1797402521000,
+   "cover": "/pesadillas-y-caramelos/cover.jpg",
+   "cw": 400
+  },
+  "guacamaya": {
+   "title": "Guacamaya",
+   "artists": "LAO & Dj Fucci",
+   "cat": "NF053",
+   "date": "2022-11-11",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/guacamaya",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/track/guacamaya"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/guacamaya/4015109"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/guacamaya-lao-dj-fucci/umnq84vksqymb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/guacamaya-single/1651022733"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/lao-dj-fucci-guacamaya"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1vr63fHUAhl6uwT86U5GrQ"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/255580129"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402522000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2997832064_10.jpg",
+   "pl": "track=3899014912",
+   "up": 1797402522000,
+   "cover": "/guacamaya/cover.jpg",
+   "cw": 400
+  },
+  "si": {
+   "title": "Si",
+   "artists": "Nico",
+   "cat": "NF052",
+   "date": "2022-11-18",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/si",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://nicodf.bandcamp.com/album/si"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/nico/releases/5vqlbyqy/si"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/si/4140107"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/si-nico/irkshz74s5y1a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/si-ep/1650292819"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/nico-si-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4yv7jmjsZL9CAShOvAvH5D"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402523000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1923266261_10.jpg",
+   "pl": "album=1586187083",
+   "up": 1797402523000,
+   "cover": "/si/cover.jpg",
+   "cw": 400
+  },
+  "el-fin-de-un-mundo-en-comun": {
+   "title": "El fin de un mundo en común",
+   "artists": "Crisis",
+   "cat": "NF054",
+   "date": "2023-01-20",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/el-fin-de-un-mundo-en-comun",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://cr1s1s666.bandcamp.com/album/el-fin-de-un-mundo-en-com-n"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/cr1s1s/releases/ad31fekd/el-fin-de-un-mundo-comun"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/el-fin-de-un-mundo-comun/3977056"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/el-fin-de-un-mundo-comun-cr1s1s/bkhre28bdn3bb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/el-fin-de-un-mundo-com%C3%BAn-ep/1661848132"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/cr1s1s-el-fin-de-un-mundo-comun-active"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7va7UxzYGj2cQ5kKLNFpq2"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/268973786"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402524000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2507774725_10.jpg",
+   "pl": "album=4113726407",
+   "up": 1797402524000,
+   "cover": "/el-fin-de-un-mundo-en-comun/cover.jpg",
+   "cw": 400
+  },
+  "ha-da-he-he": {
+   "title": "HA DA HE HE",
+   "artists": "Dj Babatr",
+   "cat": "NF055",
+   "date": "2023-02-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/ha-da-he-he",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://djbabatr.bandcamp.com/track/ha-da-he-he"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dj-babatr/releases/lt7p3vsa/ha-da-he-he"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/ha-da-he-he/4005233"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/ha-da-he-he-dj-babatr/fh9ald914xcea"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/ha-da-he-he-single/1667950305"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/dj-babatr-ha-da-he-he"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0n9DJUFF1yoz4dnGWCbGeY"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/273422905"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402525000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1400092437_10.jpg",
+   "pl": "track=1253633941",
+   "up": 1797402525000,
+   "cover": "/ha-da-he-he/cover.jpg",
+   "cw": 400
+  },
+  "sendero": {
+   "title": "Sendero",
+   "artists": "LAO",
+   "cat": "NF056",
+   "date": "2023-03-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/sendero",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/album/sendero-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lao/releases/grg9zvzx/sendero"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/sendero/4023633"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/sendero-lao/gexv52w30fu7b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/sendero-ep/1671240398"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/lao-sendero-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3MNiGpiVc0pZrzRWtS9tK6"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/276179171"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402526000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3791327232_10.jpg",
+   "pl": "album=272561132",
+   "up": 1797402526000,
+   "cover": "/sendero/cover.jpg",
+   "cw": 400
+  },
+  "formato-funky": {
+   "title": "Formato Funky",
+   "artists": "OMAAR & Cid Rim",
+   "cat": "NF057",
+   "date": "2023-03-17",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/formato-funky",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://omaarmusic.bandcamp.com/track/formato-funky"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/omaar-cid-rim/releases/mdaxxezt/formato-funky"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/formato-funky/4010070"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/formato-funky-omaar-cid-rim/iugs2cjeculqc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/formato-funky-single/1668862927"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/omaar-cid-rim-formato-funky"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3pt8O6EDg4ylQEWSC9XWyy"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/274153929"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402527000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1019601877_10.jpg",
+   "pl": "track=4233315456",
+   "up": 1797402527000,
+   "cover": "/formato-funky/cover.jpg",
+   "cw": 400
+  },
+  "milpa": {
+   "title": "Milpa",
+   "artists": "Dj Fucci",
+   "cat": "NF058",
+   "date": "2023-03-31",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/milpa",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://djfucci.bandcamp.com/album/milpa"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dj-fucci/releases/pndap26m/milpa"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/milpa/4036826"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/milpa-dj-fucci/rgtpb00uk2t1a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/milpa-ep/1673859987"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/dj-fucci-milpa"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/54g954Nns7c58754GDsYVP"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/278386937"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402528000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a4067169860_10.jpg",
+   "pl": "album=4017551061",
+   "up": 1797402528000,
+   "cover": "/milpa/cover.jpg",
+   "cw": 400
+  },
+  "costa-brava": {
+   "title": "Costa Brava",
+   "artists": "Imaabs & Merca Bae",
+   "cat": "NF059",
+   "date": "2023-04-14",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/costa-brava",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://imaabs.bandcamp.com/album/costa-brava"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/imaabs-merca-bae/releases/lvxeruy8/costa-brava"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/costa-brava/4044472"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/costa-brava-imaabs-merca-bae/v810vz0giiapc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/costa-brava-single/1675137475"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/imaabs-merca-bae-costa-brava"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3T2pDKB8XXoWNzulGQNqC8"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/279546590"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402529000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2681124900_10.jpg",
+   "pl": "album=3803480714",
+   "up": 1797402529000,
+   "cover": "/costa-brava/cover.jpg",
+   "cw": 400
+  },
+  "sinais": {
+   "title": "Sinais",
+   "artists": "Bianca Oblivion & ONHELL",
+   "cat": "NF060",
+   "date": "2023-04-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/sinais",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://biancaoblivion.bandcamp.com/track/sinais"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/bianca-oblivion-onhell/releases/wj4rts88/sinais"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/sinais/4079935"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/sinais-single/1680253492"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/bianca-oblivion-onhell-sinais"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/64zv2FlmEJJJfTrewRQoaL"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/286514499"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402530000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a165064459_10.jpg",
+   "pl": "track=2706171913",
+   "up": 1797402530000,
+   "cover": "/sinais/cover.jpg",
+   "cw": 400
+  },
+  "tinker": {
+   "title": "Tinker",
+   "artists": "WRACK",
+   "cat": "NF061",
+   "date": "2023-05-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tinker",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wrack90.bandcamp.com/album/tinker"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wrack/releases/sat5yuye/tinker"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/tinker/4077378"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/tinker-wrack/f6cvjcpeepxwb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tinker/1679852498"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/wrack-tinker"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0je4JQyD9GrFT2M3jrmxDU"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/286116163"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402531000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3375812547_10.jpg",
+   "pl": "album=4198603550",
+   "up": 1797402531000,
+   "cover": "/tinker/cover.jpg",
+   "cw": 400
+  },
+  "desgarradura": {
+   "title": "Desgarradura",
+   "artists": "Abssys",
+   "cat": "NF063",
+   "date": "2023-06-30",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/desgarradura",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://abssys.bandcamp.com/album/desgarradura"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/abssys/releases/uuexj6je/desgarradura"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/desgarradura/4146054"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/desgarradura-abssys/ymf6yzru1g42b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/desgarradura-ep/1690076588"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/abssys-desgarradura"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/35QVdI4oLFVL30ZL2YsgnV"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/297286213"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402532000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3082038210_10.jpg",
+   "pl": "album=3941149320",
+   "up": 1797402532000,
+   "cover": "/desgarradura/cover.jpg",
+   "cw": 400
+  },
+  "pirata-666": {
+   "title": "PIRATA 666",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2023-07-25",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/pirata-666",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/pirata-666"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/pirata-666"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402533000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3772191105_10.jpg",
+   "pl": "album=4146595371",
+   "up": 1797402533000,
+   "cover": "/pirata-666/cover.jpg",
+   "cw": 400
+  },
+  "nanaras": {
+   "title": "Ñañaras",
+   "artists": "Loe",
+   "cat": "NF062",
+   "date": "2023-06-09",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/nanaras",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/track/a-aras"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/loe/releases/bo8trgtb/nanaras"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/nanaras/4138589"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/nanaras-loe/z9aynq369c1ea"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/%C3%B1a%C3%B1aras-single/1689114020"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/loe-nanaras"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5IQhy4lkZqMr2j4CItjwni"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/296240524"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402534000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3196448198_10.jpg",
+   "pl": "track=103070299",
+   "up": 1797402534000,
+   "cover": "/nanaras/cover.jpg",
+   "cw": 400
+  },
+  "freseo": {
+   "title": "FRESEO",
+   "artists": "Dj Fucci",
+   "cat": "NF064",
+   "date": "2023-10-06",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/freseo",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://djfucci.bandcamp.com/track/freseo"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dj-fucci-crrdr/releases/elb3l3tq/freseo"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/freseo/4255708"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/freseo-dj-fucci-crrdr/amoubtvmtt4mc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/freseo-single/1705783385"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/dj-fucci-feat-crrdr-freseo"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1pFhugJ7RepxNIFoxdT03C"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/314519209"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402535000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1283559245_10.jpg",
+   "pl": "track=1682397327",
+   "up": 1797402535000,
+   "cover": "/freseo/cover.jpg",
+   "cw": 400
+  },
+  "sobrio": {
+   "title": "Sobrio",
+   "artists": "Isaac Soto",
+   "cat": "NF065",
+   "date": "2023-11-03",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/sobrio",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://isaacsotomusic.bandcamp.com/album/sobrio"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/isaac-soto/releases/ruk6fua5/sobrio"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/sobrio/4283202"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/sobrio-isaac-soto/mkruz83mmhirb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/sobrio-ep/1709439256"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/sobrio"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3CA2JKmMujXyMepB4pyG9l"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/318836358"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402536000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1385155963_10.jpg",
+   "pl": "album=3038284969",
+   "up": 1797402536000,
+   "cover": "/sobrio/cover.jpg",
+   "cw": 400
+  },
+  "santo-tambor": {
+   "title": "Santo Tambor",
+   "artists": "Nico",
+   "cat": "NF066",
+   "date": "2023-11-17",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/santo-tambor",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://nicodf.bandcamp.com/track/santo-tambor"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/nico/releases/vvzdjmiz/santo-tambor"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/santo-tambor/4304285"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/santo-tambor-nico/pn1zj9ijscerc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/santo-tambor-single/1711979492"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/nico-santo-tambot"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/321855330"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402537000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3842042894_10.jpg",
+   "pl": "track=2856433247",
+   "up": 1797402537000,
+   "cover": "/santo-tambor/cover.jpg",
+   "cw": 400
+  },
+  "naafi-zip": {
+   "title": "NAAFI.zip",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2023-11-24",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/naafi-zip",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/naafi-zip"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/various-artists/releases/voyrkhh8/naafi-zip"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/naafizip/4343581"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/naafizip-various-artists/k1gmceu3bmqma"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/naafi-zip/1716800125"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/01HQpq9xrAp4YKcMvzepoq"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/329057593"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402538000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1567266846_10.jpg",
+   "pl": "album=1912054947",
+   "up": 1797402538000,
+   "cover": "/naafi-zip/cover.jpg",
+   "cw": 400
+  },
+  "badda-sinais-vip": {
+   "title": "Badda (Sinais VIP)",
+   "artists": "Bianca Oblivion",
+   "cat": "NF067",
+   "date": "2023-12-01",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/badda-sinais-vip",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://biancaoblivion.bandcamp.com/track/badda-sinais-vip"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/bianca-oblivion-onhell-logan_olm/releases/kc8j3gqm/badda-sinais-vip"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/badda-sinais-vip/4350372"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/badda-bianca-oblivion-onhell-logan-olm/t24iichdz7yia"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/badda-sinais-vip-single/1714652244"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/bianca-oblivion-onhell-logan-badda-sinais-vip"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4cFwI8Adp03Ecaw9CEhUtz"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/326036111"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402539000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a510291524_10.jpg",
+   "pl": "track=1671459219",
+   "up": 1797402539000,
+   "cover": "/badda-sinais-vip/cover.jpg",
+   "cw": 400
+  },
+  "chapultepec": {
+   "title": "Chapultepec",
+   "artists": "LAO",
+   "cat": "NF069",
+   "date": "2024-02-02",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/chapultepec",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/album/chapultepec"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lao/releases/ilwes5eh/chapultepec"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/chapultepec/4399106"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/chapultepec-lao/vs36kodkp13ob"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/chapultepec/1724833761"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/lao-chapultepec"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2Hd5a30vf5nIOsPgkI4iU2"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/338920916"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402540000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2669080414_10.jpg",
+   "pl": "album=238116672",
+   "up": 1797402540000,
+   "cover": "/chapultepec/cover.jpg",
+   "cw": 400
+  },
+  "sinais-the-glitch-mob-remix": {
+   "title": "Sinais (The Glitch Mob Remix)",
+   "artists": "Bianca Oblivion & ONHELL",
+   "cat": "NF070A",
+   "date": "2024-02-16",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/sinais-the-glitch-mob-remix",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://biancaoblivion.bandcamp.com/track/sinais-the-glitch-mob-remix"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/sinais-the-glitch-mob-remix/4415743"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/sinais-bianca-oblivion-onhell-the-glitch-mob/sksd71oxh1spc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/mx/album/sinais-the-glitch-mob-remix/1726699437?i=1726699456"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/bianca-oblivion-onhell-sinais-the-glitch-mob-remix"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4cj57b8j0px39gyfFyU3so"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/341062778"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402541000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a339797632_10.jpg",
+   "pl": "track=2358162771",
+   "up": 1797402541000,
+   "cover": "/sinais-the-glitch-mob-remix/cover.jpg",
+   "cw": 400
+  },
+  "sinais-remixes": {
+   "title": "Sinais Remixes",
+   "artists": "Bianca Oblivion & ONHELL",
+   "cat": "NF070",
+   "date": "2024-02-23",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/sinais-remixes",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://biancaoblivion.bandcamp.com/album/sinais-remixes"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/bianca-oblivion-onhell/releases/mgb1w9u7/sinais-remixes"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/sinais-remixes/4415733"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/sinais-remixes-ep/1726699437"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/sinais-remixes"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3GMPk1SGnrckI4qXej6GCs"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/341062766"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402542000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2572950689_10.jpg",
+   "pl": "album=1664095505",
+   "up": 1797402542000,
+   "cover": "/sinais-remixes/cover.jpg",
+   "cw": 400
+  },
+  "buzzbuzz": {
+   "title": "BUZZBUZZ",
+   "artists": "WRACK",
+   "cat": "NF071",
+   "date": "2024-03-01",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/buzzbuzz",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wrack90.bandcamp.com/track/buzzbuzz"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wrack/releases/vroqeeij/buzzbuzz"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/buzzbuzz/4458131"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/buzzbuzz-wrack/v2d1wtou38mba"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/buzzbuzz-single/1731777765"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/wrack-buzzbuzz"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1KvpfYjn7TMU1gnCiVMfo4"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/346239811"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402543000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2085596974_10.jpg",
+   "pl": "track=3443601287",
+   "up": 1797402543000,
+   "cover": "/buzzbuzz/cover.jpg",
+   "cw": 400
+  },
+  "surge": {
+   "title": "Surge",
+   "artists": "MALO2K",
+   "cat": "NF072",
+   "date": "2024-03-22",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/surge",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://malo2k.bandcamp.com/album/surge"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/malo2k/releases/slxnnczp/surge"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/surge/4477040"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/surge-malo2k/yy67onpjls38b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/surge-ep/1734112681"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3B6HKN8yllrfWvIku17aMz"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/348802651"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402544000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2400668343_10.jpg",
+   "pl": "album=4022725915",
+   "up": 1797402544000,
+   "cover": "/surge/cover.jpg",
+   "cw": 400
+  },
+  "tehuacan": {
+   "title": "Tehuacán",
+   "artists": "El Chico Callado",
+   "cat": "NF073",
+   "date": "2024-04-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tehuacan",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://elchicocallado.bandcamp.com/track/tehuac-n"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/el-chico-callado/releases/vepekkyg/tehuacan"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/tehuacan/4487207"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/tehuacan-el-chico-callado/qh7762gy6q6ga"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tehuac%C3%A1n-single/1735241926"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/el-chico-callado-tehuacan"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0WBJjQMxU0dEOkzUm8An0G"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/350205981"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402545000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2975051391_10.jpg",
+   "pl": "track=555026974",
+   "up": 1797402545000,
+   "cover": "/tehuacan/cover.jpg",
+   "cw": 400
+  },
+  "elixyr": {
+   "title": "Elixyr",
+   "artists": "Tatyana Jane",
+   "cat": "NF074",
+   "date": "2024-05-31",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/elixyr",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://tatyanajane.bandcamp.com/album/elixyr"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/tatyana-jane/releases/ysgswzfy/elixyr"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/elixyr/4552284"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/elixyr-tatyana-jane/sofu59evvtdyc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/elixyr-ep/1743689811"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/tatyana-jane-elixyr-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0KfiBJXwShaBDahdH0iHH0"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/360095159"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402546000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a262182829_10.jpg",
+   "pl": "album=2918934269",
+   "up": 1797402546000,
+   "cover": "/elixyr/cover.jpg",
+   "cw": 400
+  },
+  "ceiba": {
+   "title": "Ceiba",
+   "artists": "juanny",
+   "cat": "NF075",
+   "date": "2024-06-14",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/ceiba",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://dj-juanny.bandcamp.com/track/ceiba"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dj-juanny/releases/zamxeafy/ceiba"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/ceiba/4569367"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/ceiba-dj-juanny/jq0a22971seec"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/ceiba-single/1745892469"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/dj-juanny-ceiba"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1DSVfp8v9c2RawJBCZBjVT"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/362710727"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402547000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1755315012_10.jpg",
+   "pl": "track=768419872",
+   "up": 1797402547000,
+   "cover": "/ceiba/cover.jpg",
+   "cw": 400
+  },
+  "badddmannn": {
+   "title": "BADDDMANNN",
+   "artists": "WOST & Pedro Da Linha",
+   "cat": "NF077",
+   "date": "2024-08-30",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/badddmannn",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wostmusic.bandcamp.com/track/badddmannn"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wost-pedro-da-linha/releases/qfe8h5lt/badddmannn"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/badddmannn/4688740"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/badddmannn-wost-pedro-da-linha/prikyndwi2oeb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/badddmannn-single/1762343827"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/wost-x-pedro-da-linha-badddmannn"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/78pSXrs5ROU0WUctZkX73B"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/380677494"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402549000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2244691159_10.jpg",
+   "pl": "track=2885658306",
+   "up": 1797402549000,
+   "cover": "/badddmannn/cover.jpg",
+   "cw": 400
+  },
+  "fragments": {
+   "title": "Fragments",
+   "artists": "Blck Mamba",
+   "cat": "NF078",
+   "date": "2024-10-04",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/fragments",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://blckmamba.bandcamp.com/album/fragments"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/blck-mamba/releases/qp8bbqur/fragments"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/fragments/4725182"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/fragments-blck-mamba/mkc5o0hsm1f3a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/fragments-ep/1767177799"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/back-mamba-fragments"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2qj7qjzvBiSTCNSvNb6wFP"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/385995075"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402550000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2273849103_10.jpg",
+   "pl": "album=3765818773",
+   "up": 1797402550000,
+   "cover": "/fragments/cover.jpg",
+   "cw": 400
+  },
+  "el-infierno": {
+   "title": "El Infierno",
+   "artists": "Dj Fucci & Jensen Interceptor",
+   "cat": "NF079",
+   "date": "2024-11-15",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/el-infierno",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://djfucci.bandcamp.com/album/el-infierno"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dj-fucci-jensen-interceptor/releases/jvqxax3k/el-infierno"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/el-infierno/4785278"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/el-infierno-dj-fucci-jensen-interceptor/m6m2k9137ujla"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/el-infierno-ep/1774749349"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0ly31uslL2BKTZx5677Hpw"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/394181539"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402551000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3823956436_10.jpg",
+   "pl": "album=3053385896",
+   "up": 1797402551000,
+   "cover": "/el-infierno/cover.jpg",
+   "cw": 400
+  },
+  "balkan-prince-chronicles-vol-2": {
+   "title": "BALKAN PRINCE CHRONICLES VOL. 2",
+   "artists": "Goro",
+   "cat": "NF080",
+   "date": "2025-04-04",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/balkan-prince-chronicles-vol-2",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://goro108.bandcamp.com/album/balkan-prince-chronicles-vol-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/goro/releases/hkkxsvpa/balkan-prince-chronicles-vol-2"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/balkan-prince-chronicles-vol-2/4986153"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/balkan-prince-chronicles-vol-2-goro/uh8rrtghxmftc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/balkan-prince-chronicles-vol-2-ep/1801099398"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/balkan-prince-chronicles-vol-2"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3GUqIXyfsxEQBmsMEQmvb3"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/422882151"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402552000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a571836929_10.jpg",
+   "pl": "album=2732355548",
+   "up": 1797402552000,
+   "cover": "/balkan-prince-chronicles-vol-2/cover.jpg",
+   "cw": 400
+  },
+  "furia-bajio": {
+   "title": "Furia Bajío",
+   "artists": "Ruido con H",
+   "cat": "NF081",
+   "date": "2025-04-18",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/furia-bajio",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://ruidoconh.bandcamp.com/track/furia-baj-o-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/ruido-con-h/releases/dlwhsor6/furia-bajio"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/furia-bajio/4986187"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/furia-bajio-ruido-con-h/zfje9mtdo65hb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/furia-baj%C3%ADo-single/1801099352"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/furia-bajio"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3rpVRhDMPBBDjfInn2EMPF"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/422882156"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402553000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2361343436_10.jpg",
+   "pl": "track=3955483165",
+   "up": 1797402553000,
+   "cover": "/furia-bajio/cover.jpg",
+   "cw": 400
+  },
+  "zozobra": {
+   "title": "Zozobra",
+   "artists": "Loe",
+   "cat": "NF082",
+   "date": "2025-05-02",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/zozobra",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://loebeats.bandcamp.com/album/zozobra"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/loe/releases/exwvbqlr/zozobra"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/zozobra/5002212"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/zozobra-loe/h4gexjj3gzqjc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/zozobra-ep/1803957596"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/zozobra"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6DxDpFuM8z8GALyKYQyccl"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/425810022"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402554000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a308063032_10.jpg",
+   "pl": "album=257488628",
+   "up": 1797402554000,
+   "cover": "/zozobra/cover.jpg",
+   "cw": 400
+  },
+  "criminala-nekiuchek": {
+   "title": "CRIMINALA NEKIUCHEK",
+   "artists": "Goro",
+   "cat": "NF080A",
+   "date": "2025-05-14",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/criminala-nekiuchek",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://goro108.bandcamp.com/track/criminala-nekiuchek"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/goro/releases/9szi3fnd/criminala-nekiuchek"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/criminala-nekiuchek/5078900"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/criminala-nekiuchek-goro/ytlkz78as720a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/criminala-nekiuchek-single/1813678407"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/criminala-nekiuchek"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0WIK8gSsbvQFu32yTzGBz2"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/435233883"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402555000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1036413348_10.jpg",
+   "pl": "track=1705258936",
+   "up": 1797402555000,
+   "cover": "/criminala-nekiuchek/cover.jpg",
+   "cw": 400
+  },
+  "gashadokuro": {
+   "title": "Gashadokuro",
+   "artists": "Candy Coup",
+   "cat": "",
+   "date": "2025-05-30",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/gashadokuro",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://candycoup.bandcamp.com/track/gashadokuro"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/candy-coup/releases/8x1bfxhz/gashadokuro"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/gashadokuro/5045670"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/gashadokuro-candy-coup/cnhdrr4ugtimc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/gashadokuro-single/1809623662"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/gashadokuro"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7zC1UB5I0w23y2AZUKpZ7v"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/431122944"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402557000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1835162692_10.jpg",
+   "pl": "track=632119041",
+   "up": 1797402557000,
+   "cover": "/gashadokuro/cover.jpg",
+   "cw": 400
+  },
+  "chama": {
+   "title": "CHAMA",
+   "artists": "TRA FO",
+   "cat": "",
+   "date": "2025-06-06",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/chama",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://tra-fo.bandcamp.com/album/chama"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/tra-fo/releases/neisecin/chama"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/chama/5001805"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/chama-tra-fo/soa30ycpiaecb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/chama-ep/1803953459"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/chama"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4JP6NOilgaDZFKXzFRUF90"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/425805164"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402558000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a979886108_10.jpg",
+   "pl": "album=2035606445",
+   "up": 1797402558000,
+   "cover": "/chama/cover.jpg",
+   "cw": 400
+  },
+  "senssorial": {
+   "title": "Senssorial",
+   "artists": "Freebot",
+   "cat": "NF086",
+   "date": "2025-06-17",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/senssorial",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://freebot.bandcamp.com/album/senssorial"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/freebot/releases/cp8jovca/senssorial"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/senssorial/5071247"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/senssorial-freebot/j3y3nu5hwbthc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/senssorial-ep/1812317207"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/senssorial"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/1U21BaPNm1RJs03RqOFEZG"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/433894052"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402559000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1408265204_10.jpg",
+   "pl": "album=361198664",
+   "up": 1797402559000,
+   "cover": "/senssorial/cover.jpg",
+   "cw": 400
+  },
+  "memory-index-3035": {
+   "title": "Memory Index 3035",
+   "artists": "Microhm",
+   "cat": "NF087",
+   "date": "2025-07-01",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/memory-index-3035",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://microhm.bandcamp.com/track/memory-index-3035"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/microhm/releases/3l2rjxhl/memory-index-3035"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/memory-index-3035/5069379"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/memory-index-3035-microhm/unsorvl4zscub"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/memory-index-3035-single/1812263816"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/memory-index-3035"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6q0XBtBfb37CFEMvGbJnwt"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/433840062"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402560000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3314927169_10.jpg",
+   "pl": "track=13106864",
+   "up": 1797402560000,
+   "cover": "/memory-index-3035/cover.jpg",
+   "cw": 400
+  },
+  "sin-afuera": {
+   "title": "Sin Afuera",
+   "artists": "Imaabs & Other Islands",
+   "cat": "NF088",
+   "date": "2025-07-15",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/sin-afuera",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://imaabs.bandcamp.com/album/sin-afuera"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/imaabs-other-islands/releases/w7uqqwgr/sin-afuera"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/sin-afuera/5141079"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/sin-afuera-imaabs-other-islands/s7hiu3zadzg7b"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/sin-afuera-ep/1821533750"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/imaabs-other-islands-sin"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6rmjrcr01AOHmQJ5WfEqL7"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/443017435"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402561000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1136557630_10.jpg",
+   "pl": "album=1628337700",
+   "up": 1797402561000,
+   "cover": "/sin-afuera/cover.jpg",
+   "cw": 400
+  },
+  "luxuria": {
+   "title": "LUXURIA",
+   "artists": "FLOR2K & XXVENECO",
+   "cat": "NF089",
+   "date": "2025-07-29",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/luxuria",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://flor2k.bandcamp.com/track/luxuria"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/flor2k-xxveneco/releases/r848pevr/luxuria"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/luxuria/5162935"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/luxuria-flor2k-xxveneco/i6k7qmmehjf1a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/luxuria-single/1824575966"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/luxuria"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5pS6aNOPgIB6o2JIUJzlgI"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/446007278"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402562000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1930475048_10.jpg",
+   "pl": "track=1876457862",
+   "up": 1797402562000,
+   "cover": "/luxuria/cover.jpg",
+   "cw": 400
+  },
+  "laser-donker": {
+   "title": "Laser Donker",
+   "artists": "DNZA",
+   "cat": "NF090",
+   "date": "2025-08-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/laser-donker",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://dnza.bandcamp.com/track/laser-donker"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/dnza/releases/zoaq7dkj/laser-donker"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/laser-donker/5177257"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/laser-donker-dnza/elgz17in7avqb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/laser-donker-single/1826303786"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/basy-tropikalne/premiere-dnza-laser-donker-naafi"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/61H6XCHW3hlHUXSVXFpbB0"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/447713540"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402563000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2646566180_10.jpg",
+   "pl": "track=1582762796",
+   "up": 1797402563000,
+   "cover": "/laser-donker/cover.jpg",
+   "cw": 400
+  },
+  "supe": {
+   "title": "SUPE",
+   "artists": "WRACK",
+   "cat": "NF091",
+   "date": "2025-08-12",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/supe",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wrack90.bandcamp.com/album/supe"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wrack/releases/aj1g7kyw/supe"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/supe/5188002"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/supe-wrack/nznualvvwmlva"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/supe-ep/1827838702"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/supe"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5gepBEllQey4dokVMcPVHC"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/449183501"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402564000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a4157069248_10.jpg",
+   "pl": "album=97836125",
+   "up": 1797402564000,
+   "cover": "/supe/cover.jpg",
+   "cw": 400
+  },
+  "negdedunn-mizik-pou-la-klib": {
+   "title": "Negdedunn - Mizik pou la Klib",
+   "artists": "Negdedunn",
+   "cat": "NF092",
+   "date": "2025-08-26",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/negdedunn-mizik-pou-la-klib",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://negdedunn.bandcamp.com/track/negdedunn-mizik-pou-la-klib"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/negdedunn/releases/rsswlw9x/mizik-pou-la-klib"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/mizik-pou-la-klib/5252653"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/mizik-pou-la-klib-negdedunn/lqiqbuf2ut3qb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/mizik-pou-la-klib-single/1829887038"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/mixmag-1/premiere-negdedunn-mizik-pou-la-klib"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0oTzJJEeYIRoHlmVrnrRBO"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/451124424"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402565000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a580705911_10.jpg",
+   "pl": "track=2469938621",
+   "up": 1797402565000,
+   "cover": "/negdedunn-mizik-pou-la-klib/cover.jpg",
+   "cw": 400
+  },
+  "kaosmetrik": {
+   "title": "Kaosmetrik",
+   "artists": "fransia 98",
+   "cat": "NF093",
+   "date": "2025-09-09",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/kaosmetrik",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://fransia98.bandcamp.com/album/kaosmetrik"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/fransia-98/releases/men16xuh/kaosmetrik"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/kaosmetrik/5252648"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/kaosmetrik-fransia-98/zi2m0yvbaqeja"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/kaosmetrik-ep/1831413471"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/kaosmetrik"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4Ysd5qJdm1DLD7Y18WtBYe"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/452453884"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402566000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a4123900427_10.jpg",
+   "pl": "album=3508807623",
+   "up": 1797402566000,
+   "cover": "/kaosmetrik/cover.jpg",
+   "cw": 400
+  },
+  "hotwire": {
+   "title": "Hotwire",
+   "artists": "J. Córdova",
+   "cat": "NF094",
+   "date": "2025-09-23",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/hotwire",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://jcordova.bandcamp.com/album/hotwire"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/j-cordova/releases/gbwmghei/hotwire"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/hotwire/5339588"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/hotwire-j-cordova/uupueyuanyy1a"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/hotwire-ep/1837067945"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/hotwire"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/7DJKYwByjUgAPQ6IaVxDai"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/457735462"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402567000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2396868607_10.jpg",
+   "pl": "album=2047411966",
+   "up": 1797402567000,
+   "cover": "/hotwire/cover.jpg",
+   "cw": 400
+  },
+  "na-pista": {
+   "title": "Na Pista",
+   "artists": "King Kami",
+   "cat": "NF095",
+   "date": "2025-09-30",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/na-pista",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://kingkami01.bandcamp.com/track/na-pista"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/king-kami/releases/jeuqnbnw/na-pista"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/na-pista/5351010"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/na-pista-king-kami/bzpzep71jr3kb"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/na-pista-single/1837527983"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/na-pista"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2hFbuNaOoPA5d8M2DaNB2L"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/458264077"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402568000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1832266187_10.jpg",
+   "pl": "track=3099231321",
+   "up": 1797402568000,
+   "cover": "/na-pista/cover.jpg",
+   "cw": 400
+  },
+  "ce-eh": {
+   "title": "Ce Eh",
+   "artists": "jtamul",
+   "cat": "NF096",
+   "date": "2025-10-07",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/ce-eh",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://jtamulmusic.bandcamp.com/album/ce-eh"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/jtamul/releases/ckkc7gph/ce-eh"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/ce-eh/5390865"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/ce-eh-jtamul/vdwirf9uxkruc"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/ce-eh-ep/1839706561"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/ce-eh-amel-x-naafi"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2XoTZE5XowemRnIjKJkx0l"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/460467551"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402569000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2535940924_10.jpg",
+   "pl": "album=440616635",
+   "up": 1797402569000,
+   "cover": "/ce-eh/cover.jpg",
+   "cw": 400
+  },
+  "en-el-fondo-hay-asiento": {
+   "title": "En El Fondo Hay asiento",
+   "artists": "Entrañas & Zunfo",
+   "cat": "NF097",
+   "date": "2025-10-14",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/en-el-fondo-hay-asiento",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://entranas.bandcamp.com/track/en-el-fondo-hay-asiento"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/entranas-zunfo/releases/btwzhfh2/en-el-fondo-hay-asiento"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/en-el-fondo-hay-asiento/5433124"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/en-el-fondo-hay-asiento-entranas-zunfo/vl48m16eixwna"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/en-el-fondo-hay-asiento-single/1842593705"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/enelfondohayasiento"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/093BRSlpi1eEVRaBVYEIIe"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/463394672"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402570000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2462330149_10.jpg",
+   "pl": "track=3599208776",
+   "up": 1797402570000,
+   "cover": "/en-el-fondo-hay-asiento/cover.jpg",
+   "cw": 400
+  },
+  "abismo": {
+   "title": "Abismo",
+   "artists": "Clap Freckles",
+   "cat": "NF098",
+   "date": "2025-10-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/abismo",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://clapfreckles.bandcamp.com/track/abismo"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/clap-freckles/releases/2ceajqdz/abismo"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/abismo/5450042"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/abismo-clap-freckles/ddc5o805uqsoa"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/abismo-single/1843911792"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/clap-freckles-abismo"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6pa2YuWnsmcnP3hPUNVtZz"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/464716146"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402571000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2106359499_10.jpg",
+   "pl": "track=2567123104",
+   "up": 1797402571000,
+   "cover": "/abismo/cover.jpg",
+   "cw": 400
+  },
+  "rituales": {
+   "title": "Rituales",
+   "artists": "Tufi",
+   "cat": "NF099",
+   "date": "2025-11-11",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/rituales",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://tufi.bandcamp.com/album/rituales"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/tufi-ar/releases/caum65ow/rituales"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/rituales/5537073"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/rituales-tufi-ar/pchqid3rdn9wa"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/rituales-ep/1848452902"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/rituales"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0TaUHrMPit7puOMcEEKUA5"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/469200276"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402572000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2489722214_10.jpg",
+   "pl": "album=3639506144",
+   "up": 1797402572000,
+   "cover": "/rituales/cover.jpg",
+   "cw": 400
+  },
+  "naafi-zip-2025": {
+   "title": "NAAFI.zip 2025",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2025-12-01",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/naafi-zip-2025",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/naafi-zip-2025"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/naafi-zip-2025"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402573000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a4251056394_10.jpg",
+   "pl": "album=3683115867",
+   "up": 1797402573000,
+   "cover": "/naafi-zip-2025/cover.jpg",
+   "cw": 400
+  },
+  "tribal-2025": {
+   "title": "TRIBAL 2025",
+   "artists": "V/A",
+   "cat": "NF100",
+   "date": "2025-12-02",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tribal-2025",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/tribal-2025"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/various-artists/releases/c7xnabml/tribal-2025"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/tribal-2025/5619612"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/tribal-2025-various-artists/o6drwexoondmv"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tribal-2025/1853333336"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/tribal-2025"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2LnKjfOdRHfXdHYcqrxcM5"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402574000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a567937703_10.jpg",
+   "pl": "album=1663740070",
+   "up": 1797402574000,
+   "cover": "/tribal-2025/cover.jpg",
+   "cw": 400
+  },
+  "vai-dj-forty": {
+   "title": "VAI DJ + FORTY",
+   "artists": "Clementaum",
+   "cat": "NF101",
+   "date": "2026-01-13",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/vai-dj-forty",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://clementaum.bandcamp.com/album/vai-dj-forty"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/clementaum/releases/2x41bspd/vai-dj-forty"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/vai-dj-forty/5735243"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/vai-dj-forty-clementaum/rgvyby70zo37m"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/vai-dj-forty-single/1862576232"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/vai-dj-forty"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5RBXIuR4BMfcFE9FS7CAgt"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/483093663"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402575000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a175129687_10.jpg",
+   "pl": "album=1762371214",
+   "up": 1797402575000,
+   "cover": "/vai-dj-forty/cover.jpg",
+   "cw": 400
+  },
+  "camomila": {
+   "title": "Camomila",
+   "artists": "Lupone",
+   "cat": "NF102",
+   "date": "2026-02-10",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/camomila",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://lupone.bandcamp.com/track/camomila"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lupone/releases/rbnh61xh/camomila"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/camomila/5850412"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/camomila-lupone/iutogddn3ocxh"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/camomila-single/1871754059"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/camomila"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4tKYp3z660oXyjjZvEEy7b"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/492584262"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402576000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3626865085_10.jpg",
+   "pl": "track=1245115220",
+   "up": 1797402576000,
+   "cover": "/camomila/cover.jpg",
+   "cw": 400
+  },
+  "lotus-chasm-tanaka": {
+   "title": "Lotus Chasm & Tanaka",
+   "artists": "Sonia Calico & WRACK",
+   "cat": "NF103",
+   "date": "2026-02-24",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/lotus-chasm-tanaka",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://wrack90.bandcamp.com/album/lotus-chasm-tanaka"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/wrack-sonia-calico/releases/wcpbmlug/lotus-chasm-tanaka"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/lotus-chasm-tanaka/5883794"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/lotus-chasm-tanaka-wrack-sonia-calico/a4b7lt87mx0g1"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/lotus-chasm-tanaka-single/1874488224"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/lotus-chasm-tanaka"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5L0O9ohXWNsgOewwot1QH4"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/495768360"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402577000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a913349864_10.jpg",
+   "pl": "album=2119637502",
+   "up": 1797402577000,
+   "cover": "/lotus-chasm-tanaka/cover.jpg",
+   "cw": 400
+  },
+  "mechabatuca": {
+   "title": "Mechabatuca",
+   "artists": "Eisebelle",
+   "cat": "NF104",
+   "date": "2026-03-05",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/mechabatuca",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://eisebelle.bandcamp.com/album/mechabatuca"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/eisebelle/releases/vehywclm/mechabatuca"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/mechabatuca/5896759"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/mechabatuca-eisebelle/vnoyax8vatu1o"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/mechabatuca-ep/1875783397"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/eisebelle"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2PCAsR3S1mHWDujFRif831"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/497340909"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402578000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2360246376_10.jpg",
+   "pl": "album=3807247330",
+   "up": 1797402578000,
+   "cover": "/mechabatuca/cover.jpg",
+   "cw": 400
+  },
+  "soraya": {
+   "title": "Soraya",
+   "artists": "Elika & Keynoise",
+   "cat": "NF105",
+   "date": "2026-03-17",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/soraya",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://elikair.bandcamp.com/album/soraya"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/elika-keynoise/releases/k6gdankm/soraya"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/soraya/5941738"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/soraya-elika-keynoise/ql7jkll3g9v69"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/soraya-single/1878306351"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/soraya"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5QVwtHjt5BM6YEIO0iUnXx"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/500320558"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402579000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2595439426_10.jpg",
+   "pl": "album=1933406420",
+   "up": 1797402579000,
+   "cover": "/soraya/cover.jpg",
+   "cw": 400
+  },
+  "tabano": {
+   "title": "Tábano",
+   "artists": "LAO",
+   "cat": "NF106",
+   "date": "2026-03-31",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tabano",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://laolaolao.bandcamp.com/track/t-bano"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/lao/releases/evf7ltkg/tabano"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/tabano/6022252"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/tabano-lao/amz82timj16mf"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/t%C3%A1bano-single/1881411396"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/lao-ta-bano"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3RaWTfuf6sarnfbe36jENb"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/503382955"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402580000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1978942672_10.jpg",
+   "pl": "track=2908523440",
+   "up": 1797402580000,
+   "cover": "/tabano/cover.jpg",
+   "cw": 400
+  },
+  "tvnkvntvn": {
+   "title": "TVNKVNTVN",
+   "artists": "Amantra, Genosidra",
+   "cat": "NF107",
+   "date": "2026-04-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tvnkvntvn",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://amantra1.bandcamp.com/album/tvnkvntvn"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/amantra-genosidra/releases/h6h7rqy7/tvnkvntvn"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/tvnkvntvn/6544143"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/tvnkvntvn-amantra-genosidra/zo68rj8c5rqf1"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/tvnkvntvn-ep/1887125314"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/tvnkvntvn"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/0GH61kIFR6vpFHHz2l1e9y"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/509262424"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402581000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2870629621_10.jpg",
+   "pl": "album=2085770334",
+   "up": 1797402581000,
+   "cover": "/tvnkvntvn/cover.jpg",
+   "cw": 400
+  },
+  "kunuku": {
+   "title": "Kunuku",
+   "artists": "Candy Coup",
+   "cat": "NF108",
+   "date": "2026-06-04",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/kunuku",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://candycoup.bandcamp.com/album/kunuku"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/candy-coup/releases/hzc8ghmg/kunuku"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/kunuku/6925347"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/kunuku-candy-coup/qzko2qjn4lt05"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/kunuku-ep/6768378225"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/kunuku-1"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/4z3X4yGwkKKxmWrEHGmW1Q"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/523583771"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402582000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2076524518_10.jpg",
+   "pl": "album=1945514913",
+   "up": 1797402582000,
+   "cover": "/kunuku/cover.jpg",
+   "cw": 400
+  },
+  "potpourri": {
+   "title": "Potpourri",
+   "artists": "Debit",
+   "cat": "NF109",
+   "date": "2026-06-12",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/potpourri",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://yourdebit.bandcamp.com/album/potpourri"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/debit/releases/ai29ukmg/potpourri"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/potpourri/6831691543"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/potpourri"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/27lvZ2BqY9SiM1fLqaYuKB"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/576552824"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402583000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a603433217_10.jpg",
+   "pl": "album=1058695320",
+   "up": 1797402583000,
+   "cover": "/potpourri/cover.jpg",
+   "cw": 400
+  },
+  "epic-ella-quiere-party": {
+   "title": "Epic & Ella Quiere Party",
+   "artists": "DJMouse & Alan Rosales",
+   "cat": "NF110",
+   "date": "2026-06-30",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/epic-ella-quiere-party",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://alanrosales.bandcamp.com/album/epic-ella-quiere-party"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/djmouse-alan-rosales/releases/eskpavcg/epic-ella-quiere-party"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/epic-ella-quiere-party/6959664"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/epic-ella-quiere-party-djmouse-alan-rosales/f6rdoynji4iql"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/epic-ella-quiere-party-single/6771138675"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/epic-ella-quiere-party"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/06gYqFRRz72F65POBqWFLh"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/526360704"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402584000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1908097532_10.jpg",
+   "pl": "album=1359769009",
+   "up": 1797402584000,
+   "cover": "/epic-ella-quiere-party/cover.jpg",
+   "cw": 400
+  },
+  "visions": {
+   "title": "Visions",
+   "artists": "BJF",
+   "cat": "NF111",
+   "date": "2026-07-07",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/visions",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://djbjf.bandcamp.com/album/visions"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/bjf/releases/2ysbtq68/visions"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/visions/7036323"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/visions-bjf/k573qbprnvcnn"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/visions-ep/6777827554"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/visions"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3ZklIYzO7rqW2UZOh0qWOI"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/531538781"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402585000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a0355549035_10.jpg",
+   "pl": "album=2249319731",
+   "up": 1797402585000,
+   "cover": "/visions/cover.jpg",
+   "cw": 400
+  },
+  "sclera": {
+   "title": "Sclera",
+   "artists": "Manuka Honey & T.NO",
+   "cat": "NF112",
+   "date": "2026-07-14",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/sclera",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://manuka-honey.bandcamp.com/track/sclera"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/manuka-honey-t-no/releases/bj6532gi/sclera"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/sclera/7068099"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/sclera-manuka-honey-tno/hb9zfsa6kapcz"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/sclera-single/6780243734"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/manuka-honey-t-no-sclera"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6LvxUcxVzDWGhkR1uScs2T"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/533433026"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402586000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2906068042_10.jpg",
+   "pl": "track=2783842948",
+   "up": 1797402586000,
+   "cover": "/sclera/cover.jpg",
+   "cw": 400
+  },
+  "se-lo-wa-meter": {
+   "title": "SE LO WA METER",
+   "artists": "Three Corners",
+   "cat": "",
+   "date": "2026-07-28",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/se-lo-wa-meter",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://three33corners.bandcamp.com/track/se-lo-wa-meter"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/three-corners/releases/3f4mqbim/se-lo-wa-meter"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/se-lo-wa-meter/7198862"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/se-lo-wa-meter-three-corners/xsdr29jqts81s"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/se-lo-wa-meter-single/6790904301"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/se-lo-wa-meter"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2ugq5U2wtTfHBAfqhGCP0T"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/543100257"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402587000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2343259434_10.jpg",
+   "pl": "track=3611534103",
+   "up": 1797402587000,
+   "cover": "/se-lo-wa-meter/cover.jpg",
+   "cw": 400
+  },
+  "ravengue": {
+   "title": "Ravengue",
+   "artists": "Keynoise",
+   "cat": "",
+   "date": "2026-08-18",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/ravengue",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://keynoise.bandcamp.com/album/ravengue"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/keynoise/releases/mv4byrhn/ravengue"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/ravengue/7233607"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/ravengue-keynoise/clurra9ktmhja"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/ravengue-single/6793012453"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/keynoise"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/3gS92wZuXmwe3h4rfjRfOC"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/545007863"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402588000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a3870547402_10.jpg",
+   "pl": "album=4062794810",
+   "up": 1797402588000,
+   "cover": "/ravengue/cover.jpg",
+   "cw": 400
+  },
+  "veneno": {
+   "title": "Veneno",
+   "artists": "Haro",
+   "cat": "NF116",
+   "date": "2026-09-08",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/veneno",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://iamharo.bandcamp.com/album/veneno"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/haro/releases/nknzmwre/veneno"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/veneno/7386092"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/veneno-haro/gmvv8fnugkhsv"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/veneno-ep/6804912847"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/haro-veneno"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6LQXRRHvX6kFq1lVQtlTZ0"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/555321212"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402590000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1728846880_10.jpg",
+   "pl": "album=1667728139",
+   "up": 1797402590000,
+   "cover": "/veneno/cover.jpg",
+   "cw": 400
+  },
+  "nxe-2": {
+   "title": "NXE 2",
+   "artists": "Endgame & Dj Narciso",
+   "cat": "NF117",
+   "date": "2026-09-24",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/nxe-2",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://endgamexo.bandcamp.com/album/nxe-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/endgame-dj-narciso-rsproducoes/releases/91nyjbjt/nxe-2"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/nxe-2/7380657"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/nxe-2-endgame-dj-narciso-rsproducoes/jaxv1zseawifn"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/nxe-2-ep/6804503526"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/nxe-2"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/5eGLirFvkBo2YDwIQtxh4v"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/554922722"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402591000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a0202944832_10.jpg",
+   "pl": "album=2519135985",
+   "up": 1797402591000,
+   "cover": "/nxe-2/cover.jpg",
+   "cw": 400
+  },
+  "se-pico": {
+   "title": "Se Picó",
+   "artists": "Cucarazha",
+   "cat": "NF118",
+   "date": "2026-09-29",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/se-pico",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://cucarazha.bandcamp.com/track/se-pic"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/cucarazha/releases/jw23p8jx/se-pico"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/se-pico/7430210"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/se-pico-cucarazha/ko0j5owlmxz4t"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/se-pic%C3%B3-single/6809283960"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/se-pico"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/2RUPUwoURmt75vGGwzFsTq"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/558989985"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402592000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2531327555_10.jpg",
+   "pl": "track=949891196",
+   "up": 1797402592000,
+   "cover": "/se-pico/cover.jpg",
+   "cw": 400
+  },
+  "insurgencia": {
+   "title": "Insurgencia",
+   "artists": "Nene Moné",
+   "cat": "",
+   "date": "2026-10-08",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/insurgencia",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://nenemone.bandcamp.com/album/insurgencia"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/nene-mone/releases/e1ephecs/insurgencia"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/insurgencia/7446034"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/insurgencia-nene-mone/jq2sub60awdbo"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/insurgencia-ep/6810484443"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/sets/insurgencia"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/241HKG4HELCuXd87K0xBw0"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/559926854"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402593000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a2733268944_10.jpg",
+   "pl": "album=4167839429",
+   "up": 1797402593000,
+   "cover": "/insurgencia/cover.jpg",
+   "cw": 400
+  },
+  "cascabel": {
+   "title": "Cascabel",
+   "artists": "Marc Homer",
+   "cat": "",
+   "date": "2026-10-27",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/cascabel",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://marchomer.bandcamp.com/track/cascabel-2"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": "https://boomkat.com/artists/marc-homer/releases/qgqat6mb/cascabel"
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": "https://www.beatport.com/release/cascabel/7503829"
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": "https://www.qobuz.com/us-en/album/cascabel-marc-homer/r7i2j70j89xv7"
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": "https://music.apple.com/us/album/cascabel-single/6815052369"
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": "https://soundcloud.com/naafi/cascabel"
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": "https://open.spotify.com/album/6VjnrZW8PNNbbHs1gw6RsQ"
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": "https://tidal.com/album/563609368"
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402594000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a1781715769_10.jpg",
+   "pl": "track=3999263911",
+   "up": 1797402594000,
+   "cover": "/cascabel/cover.jpg",
+   "cw": 400
+  },
+  "tribal-2014": {
+   "title": "Tribal 2014",
+   "artists": "V/A",
+   "cat": "",
+   "date": "2026-12-11",
+   "city": "CDMX",
+   "lang": "en",
+   "page": "https://naafi.mx/tribal-2014",
+   "upc": "",
+   "rows": [
+    {
+     "n": "Bandcamp",
+     "g": "b",
+     "out": "https://naafi.bandcamp.com/album/tribal-2014"
+    },
+    {
+     "n": "Boomkat",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Beatport",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Traxsource",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Qobuz",
+     "g": "b",
+     "out": ""
+    },
+    {
+     "n": "Apple Music",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "SoundCloud",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Spotify",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "Tidal",
+     "g": "s",
+     "out": ""
+    },
+    {
+     "n": "YouTube",
+     "g": "s",
+     "out": ""
+    }
+   ],
+   "at": 1797402598000,
+   "pages": [],
+   "hd": "https://f4.bcbits.com/img/a0981840831_10.jpg",
+   "pl": "album=1851833478",
+   "up": 1797402598000,
+   "cover": "/tribal-2014/cover.jpg",
+   "cw": 400
   }
  },
  "extra": [

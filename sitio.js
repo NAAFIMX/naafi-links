@@ -338,7 +338,7 @@ function tocaDisco(ruta) {
     titulo: `${d.titulo}, ${d.artista}`,
     reproductor: d.soundcloud
       ? deSoundCloud(`https://soundcloud.com/${d.soundcloud}`)
-      : `https://bandcamp.com/EmbeddedPlayer/${d.bandcamp}/size=medium/bgcol=333333/linkcol=ffffff/tracklist=true/`,
+      : `https://bandcamp.com/EmbeddedPlayer/${d.bandcamp}/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=none/`,
     pagina: urlBandcamp(ruta),
     comparte: linkDe(d),
     enlaces: { bandcamp: urlBandcamp(ruta), soundcloud: d.soundcloud && `https://soundcloud.com/${d.soundcloud}`, ...d.enlaces },
@@ -385,6 +385,10 @@ addEventListener('message', e => {
   yaPedido = marco;
   ordena('play');
 });
+// El reproductor de Bandcamp no pasa de 700 px: en pantallas más anchas se agranda hasta llenar la barra
+new ResizeObserver(() => $('audio').style.setProperty('--escala', $('audio').clientWidth / 700)).observe($('audio'));
+// La página y el aviso dejan libre el alto del reproductor
+new ResizeObserver(() => document.body.style.setProperty('--alto', `${$('reproductor').offsetHeight}px`)).observe($('reproductor'));
 $('cancion-antes').onclick = () => ordena('prev');
 $('cancion-sigue').onclick = () => ordena('next');
 $('cerrar-reproductor').onclick = () => {

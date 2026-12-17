@@ -8,7 +8,7 @@
   - `index.html`, `estilos.css`, `sitio.js`, `fuentes/`: estructura, diseño, funciones y tipografía.
   - Al cambiar `estilos.css`, `datos.js` o `sitio.js`, subir el número `?v=` en `index.html` para que los navegadores carguen lo nuevo.
 - `links/`: lista de multi links.
-- Una carpeta por lanzamiento (`atrabancado/`): su multi link, en naafi.mx/atrabancado.
+- Una carpeta por lanzamiento (`atrabancado/`): su multi link, en naafi.mx/atrabancado. Todos los discos de `datos.js` tienen la suya.
 
 Al agregar un multi link, crear su carpeta y sumarlo a `links/index.html`. No reemplazar el `index.html` de la raíz.
 
