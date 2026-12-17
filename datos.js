@@ -141,10 +141,12 @@ const DATOS = {
     {"disco": "naafi/album/club-singles-26", "foto": "portadas/d-club-singles-26.jpg"},
     {"disco": "dnza/album/atrabancado", "foto": "portadas/d-atrabancado.jpg"},
     {"disco": "imaabs/album/loss-index", "foto": "portadas/d-loss-index.jpg"},
+    {"producto": "1530510161", "foto": "tienda/d-juego-de-pelota.jpg"},
     {"producto": "2554604038", "foto": "tienda/d-tribal-2014.jpg"},
     {"producto": "3229449686", "foto": "tienda/d-loss-index.jpg"}
   ],
   "productos": [
+    {"id": "1530510161", "titulo": "La Era del Juego de Pelota", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/la-era-del-juego-de-pelota", "foto": "tienda/31.jpg"},
     {"id": "2554604038", "titulo": "Tribal 2014", "artista": "", "tipo": "c3", "precio": "$20 USD", "ruta": "naafi/album/tribal-2014", "foto": "tienda/01.jpg"},
     {"id": "3229449686", "titulo": "Loss Index", "artista": "Imaabs & Other Islands", "tipo": "cd", "precio": "$12 USD", "ruta": "imaabs/album/loss-index", "foto": "tienda/02.jpg"},
     {"id": "1733252943", "titulo": "DJ KEYCHAIN", "artista": "", "tipo": "ll", "precio": null, "ruta": "naafi/merch/dj-keychain", "foto": "tienda/03.jpg"},
