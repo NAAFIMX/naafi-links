@@ -15,7 +15,7 @@ from PIL import Image
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://naafi.mx/'
-PERMITIDOS = re.compile(r'(bandcamp\.com|boomkat\.com|beatport\.com|traxsource\.com|qobuz\.com|apple\.com|apple\.co|spotify\.com|spotify\.link|tidal\.com|soundcloud\.com|youtube\.com|youtu\.be)$')
+PERMITIDOS = re.compile(r'(naafi\.mx|bandcamp\.com|boomkat\.com|beatport\.com|traxsource\.com|qobuz\.com|apple\.com|apple\.co|spotify\.com|spotify\.link|tidal\.com|soundcloud\.com|youtube\.com|youtu\.be)$')
 
 
 def datos(ruta):
