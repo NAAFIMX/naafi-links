@@ -233,6 +233,11 @@ nav a { padding-block: 12px; }
 }
 #nombres span { color: var(--medio); }
 
+/* ---------- Acerca de ---------- */
+.entrada { max-width: 20em; margin-top: clamp(24px, 3vw, 40px); font-size: clamp(27px, 4.6vw, 60px); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+.historia { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px 48px; margin-top: clamp(26px, 3.4vw, 48px); font-size: clamp(17px, 1.5vw, 20px); }
+.historia p { max-width: 34em; }
+
 /* ---------- Contacto ---------- */
 footer { border-top: 2px solid var(--tinta); }
 footer.seccion { padding-bottom: 28px; }
@@ -271,6 +276,7 @@ footer small { font-size: 14px; }
   html { scroll-padding-top: 104px; }
   header { flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
   nav { order: 1; font-size: clamp(13px, 3.9vw, 16px); width: 100%; justify-content: space-between; gap: 6px; margin: 0; white-space: nowrap; }
+  nav a[href="#acerca"] { display: none; } /* no cabe en el menú del celular */
   #idioma { margin-left: auto; }
   #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
   #puntos { margin: 0; }
