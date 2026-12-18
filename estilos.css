@@ -125,6 +125,7 @@ nav a { padding-block: 12px; }
   font: inherit;
 }
 #busca::placeholder { color: var(--medio); opacity: 1; }
+.titulo-artista { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; }
 #cuenta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; min-height: 48px; margin-bottom: 8px; color: var(--medio); }
 #cuenta button { min-height: 44px; color: var(--tinta); }
 
@@ -262,9 +263,11 @@ nav a { padding-block: 12px; }
 footer { border-top: 2px solid var(--tinta); }
 footer.seccion { padding-bottom: 28px; }
 .datos { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; }
-#redes { display: flex; gap: 8px; margin-inline: -9px; }
-#redes a { display: grid; place-items: center; width: 48px; height: 48px; }
-#redes svg { width: 30px; height: 30px; fill: currentColor; }
+/* .redes: íconos de NAAFI en Contacto y los de cada artista en su vista */
+.redes { display: flex; gap: 8px; margin-inline: -9px; }
+.redes[hidden] { display: none; }
+.redes a { display: grid; place-items: center; width: 48px; height: 48px; }
+.redes svg { width: 30px; height: 30px; fill: currentColor; }
 .sellos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-block: clamp(32px, 5vw, 68px) clamp(40px, 6vw, 84px); }
 .sellos > a { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
 .sellos svg { width: min(290px, 84%); aspect-ratio: 1; fill: currentColor; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
@@ -286,7 +289,7 @@ footer small { font-size: 14px; }
   #circulos-portada path:not(:nth-child(10n + 1)):hover { transform: rotate(180deg); } /* los dos cortados en los bordes no giran */
   .flecha:hover { background: var(--fondo); color: var(--tinta); }
   #nombres button:hover { border-color: var(--tinta); }
-  #redes a:hover { opacity: .55; }
+  .redes a:hover { opacity: .55; }
 }
 
 /* ---------- Celular ---------- */
