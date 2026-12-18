@@ -75,8 +75,9 @@ const describe = p => [
 ].filter(Boolean).join(', ');
 
 /* ---------- Idioma ---------- */
-let ingles = false;
-try { ingles = localStorage.getItem('naafi-idioma') === 'en'; } catch {}
+// El que se escogió con el botón; si no, el del teléfono o la computadora (igual que en lanzamiento.js)
+let ingles = !/^es/i.test(navigator.language || 'es');
+try { const guardado = localStorage.getItem('naafi-idioma'); if (guardado) ingles = guardado === 'en'; } catch {}
 const t = (es, en) => (ingles ? en : es);
 
 function traduce() {
