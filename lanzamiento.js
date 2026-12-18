@@ -84,3 +84,6 @@
     setTimeout(() => { aviso.textContent = ''; }, 2500);
   };
 })();
+
+// Contador de visitas
+{ const s = document.createElement('script'); s.src = '/contador.js'; s.async = true; if (location.hostname === 'naafi.mx') document.head.append(s); }

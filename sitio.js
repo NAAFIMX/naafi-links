@@ -214,6 +214,7 @@ function muestra({ nuevoFiltro = '', artista = '' } = {}) {
 // naafi.mx/?artista=Lao abre directo en ese artista; es a donde mandan los nombres en las páginas de lanzamientos
 function ponDireccion() {
   try { history.replaceState(null, '', artistaElegido ? `?artista=${encodeURIComponent(artistaElegido)}` : location.pathname); } catch {}
+  window.cuentaVisita?.();
 }
 
 $('catalogo').addEventListener('click', e => {
@@ -555,3 +556,6 @@ addEventListener('resize', () => {
     if (ahora !== acomodo[id]) { acomodo[id] = ahora; pinta(); }
   }
 });
+
+// Contador de visitas
+{ const s = document.createElement('script'); s.src = '/contador.js'; s.async = true; if (location.hostname === 'naafi.mx') document.head.append(s); }

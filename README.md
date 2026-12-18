@@ -32,3 +32,5 @@ Apps de portadas (instalables en el teléfono, funcionan sin internet):
   Para actualizar una app se reemplaza su `index.html`. No borrar estas carpetas.
 
 `sitemap.xml` y `robots.txt`: para Google. Los multi links nuevos también los encuentra por `links/`, así que no es obligatorio sumarlos.
+
+`contador.js`: visitas con GoatCounter, en naafi.goatcounter.com. Lo cargan `sitio.js`, `lanzamiento.js` y `links/index.html`. No quitarlo.
