@@ -8,13 +8,14 @@
   const t = (a, b) => (en ? b : a);
   const textos = [...pg.querySelectorAll('[data-en]')].map(e => [e, e.textContent, e.dataset.en]);
   const nombra = (e, s) => { e.setAttribute('aria-label', s); e.title = s; };
-  const boton = pg.querySelector('.idioma'), comparte = pg.querySelector('.comparte'), aviso = pg.querySelector('.aviso');
+  const boton = pg.querySelector('.idioma'), comparte = pg.querySelector('.comparte'), aviso = pg.querySelector('.aviso'), flechas = pg.querySelector('.flechas');
   function traduce() {
     document.documentElement.lang = t('es', 'en');
     textos.forEach(([e, a, b]) => { e.textContent = t(a, b); });
     boton.textContent = t('EN', 'ES');
     nombra(boton, t('View in English', 'Ver en español'));
     nombra(comparte, t('Compartir', 'Share'));
+    if (flechas) { nombra(flechas.children[0], t('Anteriores', 'Previous')); nombra(flechas.children[1], t('Siguientes', 'Next')); }
   }
   boton.hidden = false;
   boton.onclick = () => { en = !en; try { localStorage.setItem('naafi-idioma', t('es', 'en')); } catch {} traduce(); };
@@ -38,6 +39,40 @@
     play.parentNode.after(m);
     play.remove();
   };
+
+  // Más lanzamientos: al acercarse a la tira se suma todo el catálogo, primero lo demás del mismo artista
+  const tira = pg.querySelector('.tira');
+  if (tira) {
+    const mueve = paso => {
+      const fin = tira.scrollWidth - tira.clientWidth - 4, ancho = tira.children[0].offsetWidth + 20;
+      const salto = Math.max(1, Math.floor((tira.clientWidth + 20) / ancho)) * ancho;
+      if (paso > 0 && tira.scrollLeft >= fin) tira.scrollTo({ left: 0, behavior: 'instant' });
+      else if (paso < 0 && tira.scrollLeft <= 4) tira.scrollTo({ left: fin + 4, behavior: 'instant' });
+      else tira.scrollBy({ left: paso * salto });
+    };
+    flechas.children[0].onclick = () => mueve(-1);
+    flechas.children[1].onclick = () => mueve(1);
+    flechas.hidden = false;
+    const ve = new IntersectionObserver(async ([x]) => {
+      if (!x.isIntersecting) return;
+      ve.disconnect();
+      try {
+        const s = await (await fetch('/datos.js')).text();
+        const todos = JSON.parse(s.slice(s.indexOf('const DATOS = ') + 14).trim().replace(/;$/, '')).discos.filter(d => d.multi);
+        const ya = new Set([...tira.children].map(a => a.getAttribute('href'))).add(location.pathname.replace(/\/?$/, '/'));
+        const mios = pg.querySelector('.mas').dataset.artista.split('|').filter(Boolean);
+        const suyo = d => d.artista.split(/ & |, /).some(a => mios.includes(a));
+        const faltan = todos.filter(d => !ya.has(`/${d.multi}/`));
+        tira.append(...[...faltan.filter(suyo), ...faltan.filter(d => !suyo(d))].map(d => {
+          const a = document.createElement('a'), i = new Image(400, 400), n = document.createElement('small');
+          a.href = `/${d.multi}/`; i.loading = 'lazy'; i.alt = ''; i.src = `/${d.foto}`; n.textContent = d.artista;
+          a.append(i, d.titulo, n);
+          return a;
+        }));
+      } catch {} // sin conexión se quedan los cuatro de siempre
+    }, { rootMargin: '600px' });
+    ve.observe(tira);
+  }
 
   const link = document.querySelector('link[rel=canonical]').href;
   comparte.onclick = async () => {
