@@ -165,6 +165,11 @@ function pintaCatalogo() {
     : t('Nada con esa búsqueda', 'No results');
   $('cuenta').innerHTML = `<span>${cuenta}</span>${filtrado ? `<button data-filtro="todo">${t('Ver todo', 'Show all')}</button>` : ''}`;
 
+  // Con un artista escogido, la sección lleva su nombre y suma su merch y sus tapes
+  $('titulo-catalogo').textContent = artistaElegido || t('Catálogo', 'Catalog');
+  const suyos = artistaElegido ? productos.filter(p => p.artista.split(/ & |, /).includes(artistaElegido)) : [];
+  $('merch-artista').hidden = !suyos.length;
+  $('productos-artista').innerHTML = suyos.map(fichaProducto).join('');
   marcaSonando();
   pintaTapesArtista();
   $('mas-discos').hidden = filtrado;
@@ -179,7 +184,12 @@ function muestra({ nuevoFiltro = '', artista = '' } = {}) {
   filtro = nuevoFiltro;
   artistaElegido = artista;
   $('busca').value = '';
+  ponDireccion();
   pintaCatalogo();
+}
+// naafi.mx/?artista=Lao abre directo en ese artista; es a donde mandan los nombres en las páginas de lanzamientos
+function ponDireccion() {
+  try { history.replaceState(null, '', artistaElegido ? `?artista=${encodeURIComponent(artistaElegido)}` : location.pathname); } catch {}
 }
 
 $('catalogo').addEventListener('click', e => {
@@ -187,7 +197,7 @@ $('catalogo').addEventListener('click', e => {
   if (elegido) muestra({ nuevoFiltro: elegido });
 });
 $('busca').oninput = () => {
-  artistaElegido = '';
+  if (artistaElegido) { artistaElegido = ''; ponDireccion(); }
   if (filtro === 'todo') filtro = '';
   pintaCatalogo();
 };
@@ -208,6 +218,11 @@ const topeFilas = id => {
 
 /* ---------- Tienda ---------- */
 let tiendaCompleta = false;
+function fichaProducto(p) {
+  return ficha({
+    url: urlBandcamp(p.ruta), foto: p.foto, titulo: [p.artista, p.titulo].filter(Boolean).join(', '), detalle: describe(p), compra: true,
+  }, p.precio ? '' : 'agotado');
+}
 
 function pintaTienda() {
   const disponibles = productos.filter(p => p.precio);
@@ -216,9 +231,7 @@ function pintaTienda() {
   // Si los disponibles no alcanzan para llenar las filas, se completan con agotados
   const todos = [...disponibles, ...agotados];
   const visibles = tiendaCompleta ? todos : todos.slice(0, tope);
-  $('productos').innerHTML = visibles.map(p => ficha({
-    url: urlBandcamp(p.ruta), foto: p.foto, titulo: [p.artista, p.titulo].filter(Boolean).join(', '), detalle: describe(p), compra: true,
-  }, p.precio ? '' : 'agotado')).join('');
+  $('productos').innerHTML = visibles.map(fichaProducto).join('');
   $('mas-productos').textContent = tiendaCompleta
     ? t('Ver menos', 'Show less')
     : t(`Ver los ${productos.length} productos`, `Show all ${productos.length} products`);
@@ -497,7 +510,15 @@ document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a =>
   muestra();
 }));
 
+const pedido = sinAcentos(new URLSearchParams(location.search).get('artista') || '');
+if (pedido) artistaElegido = discos.flatMap(d => d.artistas).find(a => sinAcentos(a) === pedido) || '';
 traduce();
+if (artistaElegido) {
+  // El carrusel y las fotos terminan de acomodarse después: se baja al cargar y se corrige al final
+  const baja = () => $('catalogo').scrollIntoView({ behavior: 'instant' });
+  baja();
+  if (document.readyState !== 'complete') addEventListener('load', baja, { once: true });
+}
 
 /* ---------- Al cambiar el tamaño de la ventana, las filas se vuelven a completar ---------- */
 const acomodo = { lista: columnas('lista'), productos: columnas('productos'), programas: columnas('programas') };
