@@ -247,7 +247,7 @@ nav a { padding-block: 12px; }
 /* El sello sale del borde de abajo y gira conforme se baja la página */
 #acerca { padding-bottom: 0; }
 .sol { width: min(340px, 62%); margin: clamp(28px, 4vw, 52px) auto 0; aspect-ratio: 2 / .98; min-height: 0; overflow: clip; overflow-clip-margin: 0; }
-.sol svg { display: block; width: 100%; overflow: visible; fill: currentColor; }
+.sol svg { display: block; width: 95%; margin: 2% auto 0; overflow: visible; fill: currentColor; }
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .sol svg { animation: gira linear both; animation-timeline: view(); }
