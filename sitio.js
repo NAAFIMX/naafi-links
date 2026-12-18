@@ -25,6 +25,7 @@ const ICONO_COMPARTIR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1
 // Piezas de cada ficha. d = { url, foto, titulo, detalle, suena, compra }
 //   suena: data-disco o data-tape. Portada y botón de play lo reproducen; con Cmd o Ctrl se abre su página
 //   pagina: la página del disco en naafi.mx. La abre el título; sin ella el título hace lo mismo que la portada
+//   artista: en los discos va en lugar de detalle, y cada nombre lleva a lo suyo
 //   compra: los productos abren Bandcamp en una ventana encima de la página
 const destino = d => `href="${escapa(d.url)}" target="_blank" rel="noopener"${d.compra ? ' data-compra' : ''}${d.suena ? ` ${d.suena}` : ''}`;
 const caratula = (d, lado, carga = ' loading="lazy"') => `<div class="caratula">
@@ -33,9 +34,14 @@ const caratula = (d, lado, carga = ' loading="lazy"') => `<div class="caratula">
 // Cada disco comparte su multi link (naafi.mx/carpeta); lo que no tiene comparte su página de Bandcamp o NTS
 const linkDe = d => d.multi ? `https://naafi.mx/${d.multi}/` : urlBandcamp(d.ruta);
 const compartir = d => `<button class="compartir" data-comparte="${escapa(d.comparte || d.url)}" data-titulo="${escapa(d.titulo)}" aria-label="${t('Compartir', 'Share')} ${escapa(d.titulo)}" title="${t('Compartir', 'Share')}">${ICONO_COMPARTIR}</button>`;
+// Cada artista por separado, con link a sus discos y mixes; "N.A.A.F.I" y "V/A" no llevan
+const firma = s => s.split(/( & |, )/).map((a, i) => (i % 2 || a === 'V/A' || a === 'N.A.A.F.I'
+  ? escapa(a) : `<a href="?artista=${encodeURIComponent(a)}" data-artista="${escapa(a)}">${escapa(a)}</a>`)).join('');
 const ficha = (d, clase = '') => `<article class="ficha ${clase}">
   ${caratula(d, 400)}
-  <div class="texto"><a class="nombre" ${d.pagina ? `href="${d.pagina}"` : destino(d)}><b>${escapa(d.titulo)}</b><span>${escapa(d.detalle)}</span></a>${compartir(d)}</div></article>`;
+  <div class="texto">${d.artista
+    ? `<div class="nombre"><a ${d.pagina ? `href="${d.pagina}"` : destino(d)}><b>${escapa(d.titulo)}</b></a><span>${firma(d.artista)}</span></div>`
+    : `<a class="nombre" ${destino(d)}><b>${escapa(d.titulo)}</b><span>${escapa(d.detalle)}</span></a>`}${compartir(d)}</div></article>`;
 const paginaNTS = ruta => `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(ruta)}`;
 
 const columnas = id => getComputedStyle($(id)).gridTemplateColumns.split(' ').length;
@@ -111,7 +117,7 @@ const laminasDatos = DATOS.carrusel.map(c => {
 function pintaDetalles() {
   pista.querySelectorAll('.lamina p').forEach((p, i) => {
     const d = laminasDatos[i];
-    p.textContent = d.producto ? [d.artista, describe(d)].filter(Boolean).join('. ') : d.artista;
+    p.innerHTML = [d.artista && firma(d.artista), d.producto && escapa(describe(d))].filter(Boolean).join('. ');
   });
 }
 const laminaDe = d => ({ url: urlBandcamp(d.ruta), comparte: linkDe(d), foto: d.foto, titulo: d.titulo, compra: d.producto, suena: !d.producto && d.bandcamp && `data-disco="${d.ruta}"` });
@@ -155,7 +161,7 @@ function pintaCatalogo() {
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
   $('lista').innerHTML = visibles.map(d => ficha({
-    url: urlBandcamp(d.ruta), pagina: d.multi && `https://naafi.mx/${d.multi}/`, comparte: linkDe(d), foto: d.foto, titulo: d.titulo, detalle: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
+    url: urlBandcamp(d.ruta), pagina: d.multi && `https://naafi.mx/${d.multi}/`, comparte: linkDe(d), foto: d.foto, titulo: d.titulo, artista: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
   })).join('');
 
   const n = encontrados.length;
@@ -466,13 +472,14 @@ $('mas-artistas').onclick = () => {
   pintaArtistas();
   if (!artistasCompletos) $('artistas').scrollIntoView();
 };
-// Los nombres de esta lista y los de "Acerca de" (#muro) llevan a sus discos
-['nombres', 'muro'].forEach(id => $(id).addEventListener('click', e => {
-  const boton = e.target.closest('button');
-  if (!boton) return;
-  muestra({ artista: boton.dataset.artista });
+// Los nombres de artistas llevan a sus discos y mixes desde cualquier parte: esta lista, el catálogo, el slide y "Acerca de"
+document.addEventListener('click', e => {
+  const x = e.target.closest('[data-artista]');
+  if (!x || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  muestra({ artista: x.dataset.artista });
   $('catalogo').scrollIntoView();
-}));
+});
 
 /* ---------- Compartir ---------- */
 // En celular abre el menú de compartir del teléfono; en computadora copia el link

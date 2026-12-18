@@ -141,6 +141,9 @@ nav a { padding-block: 12px; }
 .ficha .foto { outline: 1px solid #8886; outline-offset: -1px; }
 .ficha b { display: block; overflow-wrap: break-word; }
 .ficha span { display: block; opacity: .66; }
+.nombre > a { display: block; }
+.nombre span a { display: inline-block; padding-block: 4px; }
+.lamina p a { display: inline-block; padding-block: 6px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .agotado .foto { opacity: .45; }
 
 .cuadricula.lista { grid-template-columns: minmax(0, 1fr); gap: 0; }
@@ -275,7 +278,7 @@ footer small { font-size: 14px; }
   .reproduce:hover .boton-play { transform: scale(1.15); }
   .lamina h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
   .compartir:hover, #plataformas a:hover { opacity: .55; }
-  nav a:hover, .nombre:hover b { text-decoration: underline; text-underline-offset: 3px; }
+  nav a:hover, a.nombre:hover b, .nombre > a:hover b, .nombre span a:hover { text-decoration: underline; text-underline-offset: 3px; }
   #muro button:hover { text-decoration: underline; text-underline-offset: 3px; }
   #muro li:hover svg,
   .sellos a:hover svg,
