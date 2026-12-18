@@ -23,7 +23,8 @@ const PLATAFORMAS = [
 const ICONO_COMPARTIR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7.5 7 12 2.5 16.5 7M8 10H5v11h14V10h-3"/></svg>';
 
 // Piezas de cada ficha. d = { url, foto, titulo, detalle, suena, compra }
-//   suena: data-disco o data-tape. Portada, título y botón de play lo reproducen; con Cmd o Ctrl se abre su página
+//   suena: data-disco o data-tape. Portada y botón de play lo reproducen; con Cmd o Ctrl se abre su página
+//   pagina: la página del disco en naafi.mx. La abre el título; sin ella el título hace lo mismo que la portada
 //   compra: los productos abren Bandcamp en una ventana encima de la página
 const destino = d => `href="${escapa(d.url)}" target="_blank" rel="noopener"${d.compra ? ' data-compra' : ''}${d.suena ? ` ${d.suena}` : ''}`;
 const caratula = (d, lado, carga = ' loading="lazy"') => `<div class="caratula">
@@ -34,7 +35,7 @@ const linkDe = d => d.multi ? `https://naafi.mx/${d.multi}/` : urlBandcamp(d.rut
 const compartir = d => `<button class="compartir" data-comparte="${escapa(d.comparte || d.url)}" data-titulo="${escapa(d.titulo)}" aria-label="${t('Compartir', 'Share')} ${escapa(d.titulo)}" title="${t('Compartir', 'Share')}">${ICONO_COMPARTIR}</button>`;
 const ficha = (d, clase = '') => `<article class="ficha ${clase}">
   ${caratula(d, 400)}
-  <div class="texto"><a class="nombre" ${destino(d)}><b>${escapa(d.titulo)}</b><span>${escapa(d.detalle)}</span></a>${compartir(d)}</div></article>`;
+  <div class="texto"><a class="nombre" ${d.pagina ? `href="${d.pagina}"` : destino(d)}><b>${escapa(d.titulo)}</b><span>${escapa(d.detalle)}</span></a>${compartir(d)}</div></article>`;
 const paginaNTS = ruta => `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(ruta)}`;
 
 const columnas = id => getComputedStyle($(id)).gridTemplateColumns.split(' ').length;
@@ -116,7 +117,7 @@ function pintaDetalles() {
 const laminaDe = d => ({ url: urlBandcamp(d.ruta), comparte: linkDe(d), foto: d.foto, titulo: d.titulo, compra: d.producto, suena: !d.producto && d.bandcamp && `data-disco="${d.ruta}"` });
 pista.innerHTML = laminasDatos.map((d, i) => `<article class="lamina">
   ${caratula(laminaDe(d), 800, i ? undefined : '')}
-  <div><h2><a ${destino(laminaDe(d))}>${escapa(d.titulo)}</a></h2><p></p>${compartir(laminaDe(d))}</div></article>`).join('');
+  <div><h2><a ${d.multi ? `href="https://naafi.mx/${d.multi}/"` : destino(laminaDe(d))}>${escapa(d.titulo)}</a></h2><p></p>${compartir(laminaDe(d))}</div></article>`).join('');
 $('puntos').innerHTML = laminasDatos.map((d, i) =>
   `<button aria-label="${i + 1} / ${laminasDatos.length}: ${escapa(d.titulo)}"></button>`).join('');
 ['puntos', 'antes', 'sigue'].forEach(id => { $(id).hidden = laminasDatos.length < 2; });
@@ -154,7 +155,7 @@ function pintaCatalogo() {
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
   $('lista').innerHTML = visibles.map(d => ficha({
-    url: urlBandcamp(d.ruta), comparte: linkDe(d), foto: d.foto, titulo: d.titulo, detalle: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
+    url: urlBandcamp(d.ruta), pagina: d.multi && `https://naafi.mx/${d.multi}/`, comparte: linkDe(d), foto: d.foto, titulo: d.titulo, detalle: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
   })).join('');
 
   const n = encontrados.length;

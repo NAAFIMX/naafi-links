@@ -5,7 +5,7 @@
 //   "enlaces": sus páginas en boomkat, spotify y apple (y soundcloud, si el reproductor es el de Bandcamp). Salen como íconos al escogerlo; la que falte no sale.
 //   "multi": la carpeta de su multi link (naafi.mx/carpeta). Es lo que manda el botón de compartir; sin ella manda a Bandcamp.
 // - carrusel: láminas en orden; cada una apunta a un disco (por su ruta) o a un producto (por su id).
-// - productos: "precio" en null es agotado. "id" es el número del producto en Bandcamp.
+// - productos: "precio" en null es agotado. "copias" es el tamaño de la edición. Los que tienen la "ruta" de un disco salen también en la página de ese disco. "id" es el número del producto en Bandcamp.
 // - tapes: respaldo con los programas más recientes de CDMX Tapes. La lista completa y los nuevos llegan solos de NTS.
 const DATOS = {
   "discos": [
@@ -147,8 +147,8 @@ const DATOS = {
   ],
   "productos": [
     {"id": "1530510161", "titulo": "La Era del Juego de Pelota", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/la-era-del-juego-de-pelota", "foto": "tienda/31.jpg"},
-    {"id": "2554604038", "titulo": "Tribal 2014", "artista": "", "tipo": "c3", "precio": "$20 USD", "ruta": "naafi/album/tribal-2014", "foto": "tienda/01.jpg"},
-    {"id": "3229449686", "titulo": "Loss Index", "artista": "Imaabs & Other Islands", "tipo": "cd", "precio": "$12 USD", "ruta": "imaabs/album/loss-index", "foto": "tienda/02.jpg"},
+    {"id": "2554604038", "titulo": "Tribal 2014", "artista": "", "tipo": "c3", "precio": "$20 USD", "ruta": "naafi/album/tribal-2014", "foto": "tienda/01.jpg", "copias": 30},
+    {"id": "3229449686", "titulo": "Loss Index", "artista": "Imaabs & Other Islands", "tipo": "cd", "precio": "$12 USD", "ruta": "imaabs/album/loss-index", "foto": "tienda/02.jpg", "copias": 100},
     {"id": "1733252943", "titulo": "DJ KEYCHAIN", "artista": "", "tipo": "ll", "precio": null, "ruta": "naafi/merch/dj-keychain", "foto": "tienda/03.jpg"},
     {"id": "176578931", "titulo": "NAAFI RAFFLE", "artista": "", "tipo": "ri", "precio": null, "ruta": "naafi/merch/naafi-raffle-2", "foto": "tienda/04.jpg"},
     {"id": "3184196498", "titulo": "TRIBAL 2025", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/tribal-2025", "foto": "tienda/05.jpg"},
@@ -169,7 +169,7 @@ const DATOS = {
     {"id": "1588401160", "titulo": "Desire Path", "artista": "Lila Tirando a Violeta", "tipo": "ca", "precio": null, "ruta": "naafi/album/desire-path", "foto": "tienda/20.jpg"},
     {"id": "1011057739", "titulo": "Descifrar", "artista": "Imaabs", "tipo": "lp", "precio": "$25 USD", "ruta": "imaabs/album/descifrar-2", "foto": "tienda/21.jpg"},
     {"id": "3899082295", "titulo": "Industrial Princess", "artista": "Manuka Honey", "tipo": "pl", "precio": null, "ruta": "manuka-honey/merch/industrial-princess-limited-tshirt", "foto": "tienda/22.jpg"},
-    {"id": "2229625488", "titulo": "Drum Temple", "artista": "OMAAR", "tipo": "lp", "precio": "$25 USD", "ruta": "omaarmusic/album/drum-temple", "foto": "tienda/23.jpg"},
+    {"id": "2229625488", "titulo": "Drum Temple", "artista": "OMAAR", "tipo": "lp", "precio": "$25 USD", "ruta": "omaarmusic/album/drum-temple", "foto": "tienda/23.jpg", "copias": 250},
     {"id": "502393897", "titulo": "CD", "artista": "", "tipo": "pl", "precio": "$30 USD", "ruta": "naafi/merch/cd", "foto": "tienda/24.jpg"},
     {"id": "3576150114", "titulo": "MAGIC", "artista": "", "tipo": "pl", "precio": "$30 USD", "ruta": "naafi/merch/magic", "foto": "tienda/25.jpg"},
     {"id": "1263054521", "titulo": "NA*A*FI", "artista": "", "tipo": "pl", "precio": null, "ruta": "naafi/merch/na-a-fi", "foto": "tienda/26.jpg"},
