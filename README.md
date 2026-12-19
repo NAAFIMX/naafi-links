@@ -35,4 +35,4 @@ Apps de portadas (instalables en el teléfono, funcionan sin internet):
 
 `contador.js`: visitas con GoatCounter, en naafi.goatcounter.com. Lo cargan `sitio.js`, `lanzamiento.js` y `links/index.html`. No quitarlo.
 
-Reproductor de las páginas de lanzamiento: SoundCloud si el multi link tiene su link de SoundCloud; las compilaciones (artista V/A o N.A.A.F.I) van siempre con Bandcamp.
+Reproductor de las páginas de lanzamiento: siempre Bandcamp, para que compren. Los botones de escuchar de la página principal usan SoundCloud (`soundcloud` en `datos.js`) y, si el disco no lo tiene, Bandcamp.

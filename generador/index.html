@@ -118,12 +118,9 @@ const bcN=r=>{const k=BC[bcPath(r)];return k?k[3]:/^album/.test(r.pl||'')?9:1};
 const bcD=r=>{const p=bcPath(r);return((window.DATOS_WEB||{}).discos||[]).find(d=>d.ruta===p)};
 const scUrl=r=>{const x=(r.rows||[]).find(y=>y.n==='SoundCloud'),u=x&&url(x.out);return u&&/^https:\/\/soundcloud\.com\/[\w-]+\/(sets\/)?[\w-]+/.test(u)?u.split('?')[0]:''};
 const PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg>';
-/* SoundCloud con todas las canciones, siempre a la vista. Las compilaciones (V/A o NAAFI), y lo que no esté en SoundCloud, van con Bandcamp */
-const esComp=r=>/^(v\.?\s?\/?\s?a\.?|various( artists)?|varios( artistas)?|n\.?a\.?a\.?f\.?i\.?)$/i.test((r.artists||'').trim());
-const scAlto=n=>n>1?Math.min(222+29*n,468):166;
+/* Bandcamp con todo el lanzamiento, siempre a la vista, para que lo compren. SoundCloud es para los botones de escuchar de la página principal. Si no tiene reproductor en Bandcamp, sale el play de SoundCloud */
 const bcAlto=n=>n>1?Math.min(143+33*n,506):120;
 function player(r){const s=scUrl(r),p=bcId(r),f=(FICHAS||{})[p],n=f?f.l.length:bcN(r);
-  if(s&&!esComp(r))return `<iframe class="bc sc" style="height:${/\/sets\//.test(s)?scAlto(n):166}px" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(s)}&amp;auto_play=false&amp;color=%23000000&amp;hide_related=true&amp;show_comments=false&amp;show_reposts=false&amp;show_teaser=false&amp;show_artwork=false&amp;show_playcount=false&amp;buying=false&amp;visual=false" allow="autoplay" title="SoundCloud: ${esc(r.title)}"></iframe>`;
   if(p)return `<iframe class="bc" style="height:${bcAlto(n)}px" src="https://bandcamp.com/EmbeddedPlayer/${p}/size=large/bgcol=333333/linkcol=ffffff/artwork=none/${n>1?'':'tracklist=false/'}" title="Bandcamp: ${esc(r.title)}"></iframe>`;
   return s?`<div class="acciones"><button type="button" class="play" data-sc="${esc(s)}">${PLAY}<span data-en="Play">Reproducir</span></button></div>`:''}
 const COMPARTE='<button type="button" class="comparte" aria-label="Compartir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7.5 7 12 2.5 16.5 7M8 10H5v11h14V10h-3"/></svg></button>';
@@ -322,7 +319,7 @@ async function copy(t){try{await navigator.clipboard.writeText(t);return true}ca
 $('cl').onclick=async()=>{const u=short(id,cur);if(going(id))return say('Todavía se está publicando. En cuanto abra, aquí puedes copiar el link.');if(!u)return say(NOP);say(await copy(u)?'Link copiado.':'No se pudo copiar. Selecciónalo arriba.')};
 document.fonts.load('700 100px Simplex').then(()=>cur&&draw()).catch(()=>{});
 id=crypto.randomUUID();all.set(id,blank());open(id);
-const VER='1797722815';
+const VER='1797723592';
 /* clave y carga del catálogo */
 let after=null;
 function askKey(f){after=f||null;$('ke').textContent='';$('ki').value='';$('kx').hidden=!key;$('kd').showModal();$('ki').focus()}
