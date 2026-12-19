@@ -50,10 +50,13 @@ window.arrancaDisco = vista => {
         const mios = pg.querySelector('.mas').dataset.artista.split('|').filter(Boolean);
         const suyo = d => d.artista.split(/ & |, /).some(a => mios.includes(a));
         const faltan = todos.filter(d => !ya.has(`/${d.multi}/`));
+        // Cada artista lleva a lo suyo en el catálogo; las compilaciones no
+        const firma = x => x.split(/( & |, )/).map((n, i) => (i % 2 || n === 'V/A' || n === 'N.A.A.F.I'
+          ? Repro.escapa(n) : `<a href="https://naafi.mx/?artista=${encodeURIComponent(n)}">${Repro.escapa(n)}</a>`)).join('');
         tira.append(...[...faltan.filter(suyo), ...faltan.filter(d => !suyo(d))].map(d => {
           const c = document.createElement('div'), e = Repro.escapa;
           c.className = 'carta';
-          c.innerHTML = `<div class="tapa"><a href="/${e(d.multi)}/" data-disco="${e(d.ruta)}" tabindex="-1" aria-hidden="true"><img src="/${e(d.foto)}" width="400" height="400" alt="" loading="lazy"></a><button type="button" class="reproduce" data-disco="${e(d.ruta)}" data-titulo="${e(d.titulo)}" aria-label="${t('Reproducir', 'Play')} ${e(d.titulo)}">${Repro.ICONO_PLAY}</button></div><a href="/${e(d.multi)}/">${e(d.titulo)}<small>${e(d.artista)}</small></a>`;
+          c.innerHTML = `<div class="tapa"><a href="/${e(d.multi)}/" data-disco="${e(d.ruta)}" tabindex="-1" aria-hidden="true"><img src="/${e(d.foto)}" width="400" height="400" alt="" loading="lazy"></a><button type="button" class="reproduce" data-disco="${e(d.ruta)}" data-titulo="${e(d.titulo)}" aria-label="${t('Reproducir', 'Play')} ${e(d.titulo)}">${Repro.ICONO_PLAY}</button></div><a href="/${e(d.multi)}/">${e(d.titulo)}</a><small>${firma(d.artista)}</small>`;
           return c;
         }));
         Repro.marcaSonando();

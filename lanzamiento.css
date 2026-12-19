@@ -76,6 +76,8 @@
 .pg .tapa { position: relative; margin-bottom: 10px; }
 .pg .mas img { outline: 1px solid #8886; outline-offset: -1px; }
 .pg .mas small { display: block; font-size: inherit; color: var(--medio); }
+.pg .carta > a { display: block; padding-bottom: 2px; }
+.pg .mas small a { display: inline-block; padding-block: 4px 8px; }
 .pg .resto .c > * + * { margin-top: 40px; }
 
 @container (min-width: 640px) {
