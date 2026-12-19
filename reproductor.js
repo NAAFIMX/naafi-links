@@ -292,9 +292,6 @@ window.Repro = (() => {
       if (doc) {
         cab = cabeza(doc);
         doc.querySelectorAll('noscript').forEach(e => e.remove());
-        // Las fotos se empiezan a pedir antes de cambiar la dirección: llevan la suya completa
-        doc.querySelectorAll('img[src]').forEach(i => i.setAttribute('src', new URL(i.getAttribute('src'), u).href));
-        nueva = envuelve(aInicio ? 'inicio' : 'disco', [...doc.body.children].filter(e => e.tagName !== 'SCRIPT').map(e => document.adoptNode(e)));
       }
       if (!aInicio && !window.arrancaDisco) {
         // Primera página de lanzamiento desde la principal: faltan su diseño y sus funciones
@@ -313,6 +310,8 @@ window.Repro = (() => {
       if (atras) aqui = history.state?.paso ?? 0;
       else { aqui = ++paso; history.pushState({ paso: aqui }, '', destino); }
       ruta = u.pathname;
+      // Ya con la dirección nueva, para que las fotos de la página se pidan de su carpeta
+      if (doc) nueva = envuelve(aInicio ? 'inicio' : 'disco', [...doc.body.children].filter(e => e.tagName !== 'SCRIPT').map(e => document.adoptNode(e)));
 
       guardaPropio();
       if (vista === inicio) vista.hidden = true; else vista.remove();
