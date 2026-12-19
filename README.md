@@ -34,3 +34,5 @@ Apps de portadas (instalables en el teléfono, funcionan sin internet):
 `sitemap.xml` y `robots.txt`: para Google. Los multi links nuevos también los encuentra por `links/`, así que no es obligatorio sumarlos.
 
 `contador.js`: visitas con GoatCounter, en naafi.goatcounter.com. Lo cargan `sitio.js`, `lanzamiento.js` y `links/index.html`. No quitarlo.
+
+Reproductor de las páginas de lanzamiento: SoundCloud si el multi link tiene su link de SoundCloud; las compilaciones (artista V/A o N.A.A.F.I) van siempre con Bandcamp.
