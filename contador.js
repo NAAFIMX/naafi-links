@@ -1,5 +1,5 @@
 // Contador de visitas (GoatCounter). Se ve en https://naafi.goatcounter.com
-// Lo cargan sitio.js, lanzamiento.js y links/. Solo cuenta en naafi.mx.
+// Lo cargan reproductor.js y links/. Solo cuenta en naafi.mx.
 (() => {
   if (location.hostname !== 'naafi.mx' || window.cuentaVisita) return;
   // Las vistas de artista se cuentan aparte: /?artista=Lao

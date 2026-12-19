@@ -1,0 +1,64 @@
+/* Reproductor de abajo y cambio de página sin cortar la música. Va en la página principal y en las de lanzamiento. */
+:root { color-scheme: light dark; }
+body { margin: 0; background: light-dark(#fff, #000); }
+.vista[hidden] { display: none; }
+
+#reproductor { position: fixed; inset: auto 0 0; z-index: 6; box-sizing: border-box; background: #000; color: #fff; padding-bottom: env(safe-area-inset-bottom, 0px); font: 700 16px/1.45 Simplex, Helvetica, Arial, sans-serif; }
+#reproductor[hidden] { display: none; }
+#reproductor * { box-sizing: border-box; min-width: 0; }
+#reproductor a { color: inherit; text-decoration: none; }
+#reproductor :focus-visible { outline: 3px solid currentColor; outline-offset: -3px; }
+.sonando { display: flex; align-items: center; gap: 16px; padding-left: max(16px, 3vw); }
+.sonando b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#plataformas { display: flex; align-items: center; flex: none; }
+#plataformas a, #plataformas .compartir { display: grid; place-items: center; width: 46px; min-height: 48px; margin: 0; }
+#plataformas .nts { width: auto; padding-right: 10px; text-decoration: underline; text-underline-offset: 3px; }
+#plataformas svg { width: 25px; height: 25px; fill: currentColor; }
+#plataformas text { font: 700 11px Simplex, Helvetica, Arial, sans-serif; fill: #000; }
+#plataformas .compartir svg { fill: none; stroke: currentColor; stroke-width: 2; }
+#reproductor button { width: 52px; min-height: 48px; padding: 0; border: 0; border-radius: 0; background: transparent; color: inherit; font: inherit; font-size: 28px; line-height: 1; cursor: pointer; }
+#reproductor button[hidden] { display: none; }
+#reproductor #cancion-antes, #reproductor #cancion-sigue { flex: none; width: 44px; display: grid; place-items: center; }
+#reproductor #cancion-antes[hidden], #reproductor #cancion-sigue[hidden] { display: none; }
+#reproductor #cancion-antes { margin-right: -16px; }
+#reproductor #plataformas .compartir { width: 46px; }
+.sonando > button svg { width: 22px; height: 22px; fill: currentColor; }
+#audio { height: 120px; background: #fff; }
+#audio.oscuro { overflow: hidden; background: #333; }
+#audio iframe { display: block; width: 100%; height: 120px; border: 0; }
+body.con-musica { padding-bottom: var(--alto, 170px); }
+
+/* El reproductor de Bandcamp de una página de lanzamiento vive aquí, encima de su hueco en la página.
+   Si está en uso al pasar a otra página, baja a la barra (.abajo) sin dejar de sonar */
+.marco { position: absolute; z-index: 1; border: 0; background: #333; }
+.marco.abajo { position: fixed; z-index: 7; left: 0; right: 0; top: auto; bottom: env(safe-area-inset-bottom, 0px); width: 100%; height: 120px; }
+
+/* Bandcamp a todo lo ancho: se agranda y se ven solo los controles, porque el título ya está en la barra */
+@media (min-width: 701px) {
+  #audio.oscuro { height: calc(60px * var(--escala, 1)); }
+  #audio.oscuro iframe { width: 700px; transform: scale(var(--escala, 1)) translateY(-54px); transform-origin: 0 0; }
+  .marco.abajo { right: auto; width: 700px; clip-path: inset(54px 0 6px); transform: scale(var(--escala, 1)) translateY(6px); transform-origin: 0 100%; }
+}
+
+#aviso { position: fixed; left: 50%; bottom: 24px; z-index: 8; translate: -50% 0; box-sizing: border-box; max-width: 90vw; padding: 12px 22px; border: 2px solid #fff; border-radius: 99px; background: #000; color: #fff; font: 700 16px/1.45 Simplex, Helvetica, Arial, sans-serif; opacity: 0; pointer-events: none; transition: opacity .2s; overflow-wrap: anywhere; }
+#aviso.visible { opacity: 1; }
+.con-musica #aviso { bottom: calc(var(--alto, 170px) + 20px); }
+
+/* Botón de play sobre las portadas. La zona que se toca es más grande que el símbolo, para que sea fácil de picar en celular */
+.reproduce { position: absolute; left: 0; bottom: 0; min-height: 0; padding: 18px 18px 10px 10px; border: 0; border-radius: 0; background: transparent; color: inherit; cursor: pointer; }
+.boton-play { display: block; width: 44px; height: 44px; overflow: visible; transition: transform .15s; }
+.boton-play circle { fill: #000; stroke: #fff; stroke-width: 2; }
+.boton-play path { fill: #fff; }
+.boton-play .suena, .activa .boton-play .play { display: none; }
+.activa .boton-play .suena { display: inline; }
+
+@media (hover: hover) {
+  .reproduce:hover .boton-play { transform: scale(1.15); }
+  #plataformas a:hover, #plataformas .compartir:hover { opacity: .55; }
+}
+@media (max-width: 560px) {
+  .sonando { flex-wrap: wrap; gap: 0 8px; }
+  #plataformas { order: 1; flex: 0 0 100%; margin-left: -11px; }
+  #reproductor #cancion-antes { margin-right: -8px; }
+}
+@media (prefers-reduced-motion: reduce) { .boton-play, #aviso { transition: none; } }

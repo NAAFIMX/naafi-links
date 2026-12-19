@@ -33,6 +33,8 @@ Apps de portadas (instalables en el teléfono, funcionan sin internet):
 
 `sitemap.xml` y `robots.txt`: para Google. Los multi links nuevos también los encuentra por `links/`, así que no es obligatorio sumarlos.
 
-`contador.js`: visitas con GoatCounter, en naafi.goatcounter.com. Lo cargan `sitio.js`, `lanzamiento.js` y `links/index.html`. No quitarlo.
+`contador.js`: visitas con GoatCounter, en naafi.goatcounter.com. Lo cargan `reproductor.js` y `links/index.html`. No quitarlo.
 
 Reproductor de las páginas de lanzamiento: siempre Bandcamp, para que compren. Los botones de escuchar de la página principal usan SoundCloud (`soundcloud` en `datos.js`) y, si el disco no lo tiene, Bandcamp.
+
+`reproductor.js` y `reproductor.css`: la barra de abajo, compartir y el paso entre la página principal y los lanzamientos sin recargar, para que la música no se corte. Van en `index.html` y en todas las páginas de lanzamiento. Al cambiarlos, subir `?v=` en `index.html` y `VR` en `generador/index.html` (el mismo número en los dos) y volver a armar las páginas.

@@ -1,7 +1,9 @@
-// Página de cada lanzamiento: idioma, play y compartir.
+// Página de cada lanzamiento: idioma, play, más lanzamientos y compartir.
+// reproductor.js la vuelve a llamar con cada lanzamiento que se abre sin recargar
 'use strict';
-(() => {
-  const pg = document.querySelector('.pg');
+window.arrancaDisco = vista => {
+  const pg = vista.querySelector('.pg');
+  const link = document.querySelector('link[rel=canonical]').href;
   // Idioma: el que se escogió en naafi.mx; si no, el del teléfono o la computadora
   let en = !/^es/i.test(navigator.language || 'es');
   try { const g = localStorage.getItem('naafi-idioma'); if (g) en = g === 'en'; } catch {}
@@ -15,30 +17,16 @@
     boton.textContent = t('EN', 'ES');
     nombra(boton, t('View in English', 'Ver en español'));
     nombra(comparte, t('Compartir', 'Share'));
+    pg.querySelectorAll('.carta .reproduce').forEach(b => { b.setAttribute('aria-label', `${t('Reproducir', 'Play')} ${b.dataset.titulo}`); });
     if (flechas) { nombra(flechas.children[0], t('Anteriores', 'Previous')); nombra(flechas.children[1], t('Siguientes', 'Next')); }
   }
   boton.hidden = false;
   boton.onclick = () => { en = !en; try { localStorage.setItem('naafi-idioma', t('es', 'en')); } catch {} traduce(); };
   traduce();
 
-  // SoundCloud se carga hasta que le dan play; en celular se le pide tocar cuando avisa que está listo
+  // Solo si el disco no tiene reproductor en Bandcamp: este play lo toca en la barra de abajo
   const play = pg.querySelector('.play');
-  if (play) play.onclick = () => {
-    const m = document.createElement('iframe');
-    m.className = 'bc sc'; m.allow = 'autoplay'; m.title = 'SoundCloud';
-    m.src = `https://w.soundcloud.com/player/?url=${encodeURIComponent(play.dataset.sc)}&auto_play=true&color=%23000000&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false`;
-    let pedido = false;
-    addEventListener('message', e => {
-      if (pedido || e.origin !== 'https://w.soundcloud.com' || e.source !== m.contentWindow || !matchMedia('(hover: none)').matches) return;
-      let d = e.data;
-      try { if (typeof d === 'string') d = JSON.parse(d); } catch { return; }
-      if (d?.method !== 'ready') return;
-      pedido = true;
-      m.contentWindow.postMessage('{"method":"play"}', 'https://w.soundcloud.com');
-    });
-    play.parentNode.after(m);
-    play.remove();
-  };
+  if (play) play.onclick = () => Repro.toca({ clave: play.dataset.sc, titulo: pg.querySelector('h1').textContent, reproductor: Repro.deSoundCloud(play.dataset.sc), pagina: play.dataset.sc, pagNaafi: location.pathname, comparte: link, enlaces: { soundcloud: play.dataset.sc } });
 
   // Más lanzamientos: al acercarse a la tira se suma todo el catálogo, primero lo demás del mismo artista
   const tira = pg.querySelector('.tira');
@@ -57,24 +45,23 @@
       if (!x.isIntersecting) return;
       ve.disconnect();
       try {
-        const s = await (await fetch('/datos.js')).text();
-        const todos = JSON.parse(s.slice(s.indexOf('const DATOS = ') + 14).trim().replace(/;$/, '')).discos.filter(d => d.multi);
-        const ya = new Set([...tira.children].map(a => a.getAttribute('href'))).add(location.pathname.replace(/\/?$/, '/'));
+        const todos = (await Repro.datos()).discos.filter(d => d.multi);
+        const ya = new Set([...tira.querySelectorAll('a')].map(a => a.getAttribute('href'))).add(new URL(link).pathname);
         const mios = pg.querySelector('.mas').dataset.artista.split('|').filter(Boolean);
         const suyo = d => d.artista.split(/ & |, /).some(a => mios.includes(a));
         const faltan = todos.filter(d => !ya.has(`/${d.multi}/`));
         tira.append(...[...faltan.filter(suyo), ...faltan.filter(d => !suyo(d))].map(d => {
-          const a = document.createElement('a'), i = new Image(400, 400), n = document.createElement('small');
-          a.href = `/${d.multi}/`; i.loading = 'lazy'; i.alt = ''; i.src = `/${d.foto}`; n.textContent = d.artista;
-          a.append(i, d.titulo, n);
-          return a;
+          const c = document.createElement('div'), e = Repro.escapa;
+          c.className = 'carta';
+          c.innerHTML = `<div class="tapa"><a href="/${e(d.multi)}/" data-disco="${e(d.ruta)}" tabindex="-1" aria-hidden="true"><img src="/${e(d.foto)}" width="400" height="400" alt="" loading="lazy"></a><button type="button" class="reproduce" data-disco="${e(d.ruta)}" data-titulo="${e(d.titulo)}" aria-label="${t('Reproducir', 'Play')} ${e(d.titulo)}">${Repro.ICONO_PLAY}</button></div><a href="/${e(d.multi)}/">${e(d.titulo)}<small>${e(d.artista)}</small></a>`;
+          return c;
         }));
+        Repro.marcaSonando();
       } catch {} // sin conexión se quedan los cuatro de siempre
     }, { rootMargin: '600px' });
     ve.observe(tira);
   }
 
-  const link = document.querySelector('link[rel=canonical]').href;
   comparte.onclick = async () => {
     if (navigator.share && matchMedia('(hover: none)').matches) {
       try { await navigator.share({ title: document.title, url: link }); } catch {}
@@ -83,7 +70,5 @@
     try { await navigator.clipboard.writeText(link); aviso.textContent = t('Link copiado', 'Link copied'); } catch { aviso.textContent = link; }
     setTimeout(() => { aviso.textContent = ''; }, 2500);
   };
-})();
-
-// Contador de visitas
-{ const s = document.createElement('script'); s.src = '/contador.js'; s.async = true; if (location.hostname === 'naafi.mx') document.head.append(s); }
+};
+if (document.querySelector('.pg')) { arrancaDisco(document); Repro.ponPropio(); }
