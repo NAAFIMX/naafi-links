@@ -141,10 +141,10 @@ const igual=(a,b)=>norm(a).trim()===norm(b).trim();
 const cosas=(r,d)=>((window.DATOS_WEB||{}).productos||[]).filter(p=>FIS[p.tipo]&&(p.ruta===bcPath(r)||(p.tipo==='pl'&&igual(p.titulo,r.title)&&(!p.artista||(d&&igual(p.artista,d.artista))))));
 const deBC=x=>'https://'+x.replace('/','.bandcamp.com/');
 const nomP=p=>{const[a,b]=FIS[p.tipo],n=p.copias;const x=/\b2 ×/.test(p.titulo)?[a+' doble','Double '+b.toLowerCase()]:[a,b];return n?[`${x[0]}, edición de ${n}`,`${x[1]}, edition of ${n}`]:x};
-const rapida=p=>`<a class="compra" href="${esc(deBC(p.ruta))}" target="_blank" rel="noopener" data-compra><img src="/${esc(p.foto)}" alt=""><span>${tr(...nomP(p))}<small>${esc(p.precio)}</small></span><u data-en="Buy">Comprar</u></a>`;
+const rapida=p=>`<a class="compra" href="${esc(p.venta||deBC(p.ruta))}" target="_blank" rel="noopener" data-compra><img src="/${esc(p.foto)}" alt=""><span>${tr(...nomP(p))}<small>${esc(p.precio)}${p.lugar?tr(` en ${esc(p.lugar)}`,` at ${esc(p.lugar)}`):''}</small></span><u data-en="Buy">Comprar</u></a>`;
 /* Edición física: foto del tamaño de una portada de la tira, con formato, precio y compra al lado */
 const fisicos=P=>{if(!P.length)return'';const pl=P.filter(p=>p.tipo==='pl').length,h=!pl?tr('Edición física','Physical edition'):pl===P.length?tr('Playera','T-shirt'):tr('En la tienda','In the shop');
-  return `<section class="fisico"><h2>${h}</h2><div class="cosas">${P.map(p=>`<div class="cosa"><img src="/${esc(p.foto)}" width="400" height="400" alt="" loading="lazy"><div>${pl===P.length?'':`<p>${tr(...nomP(p))}</p>`}<p class="precio">${p.precio?esc(p.precio):tr('Agotado','Sold out')}</p>${p.precio?`<a class="boton" href="${esc(deBC(p.ruta))}" target="_blank" rel="noopener" data-compra data-en="Buy on Bandcamp">Comprar en Bandcamp</a>`:''}</div></div>`).join('')}</div></section>`};
+  return `<section class="fisico"><h2>${h}</h2><div class="cosas">${P.map(p=>`<div class="cosa"><img src="/${esc(p.foto)}" width="400" height="400" alt="" loading="lazy"><div>${pl===P.length?'':`<p>${tr(...nomP(p))}</p>`}<p class="precio">${p.precio?esc(p.precio):tr('Agotado','Sold out')}</p>${p.precio?`<a class="boton" href="${esc(p.venta||deBC(p.ruta))}" target="_blank" rel="noopener" data-compra data-en="Buy on ${esc(p.lugar||'Bandcamp')}">Comprar en ${esc(p.lugar||'Bandcamp')}</a>`:''}</div></div>`).join('')}</div></section>`};
 const ICONO_PLAY='<svg class="boton-play" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path class="play" d="M19 14v20l16-10z"/><path class="suena" d="M14 21h4v12h-4zM22 14h4v19h-4zM30 25h4v8h-4z"/></svg>';
 /* Tira de lanzamientos: primero del mismo artista, luego los de alrededor. Aquí van 4; lanzamiento.js suma el resto del catálogo */
 function mas(r,d){const T=((window.DATOS_WEB||{}).discos||[]).filter(x=>x.multi);if(!T.length)return'';const q=x=>x.artista==='V/A'||x.artista==='N.A.A.F.I'?['N.A.A.F.I']:x.artista.split(/ & |, /);
@@ -323,7 +323,7 @@ async function copy(t){try{await navigator.clipboard.writeText(t);return true}ca
 $('cl').onclick=async()=>{const u=short(id,cur);if(going(id))return say('Todavía se está publicando. En cuanto abra, aquí puedes copiar el link.');if(!u)return say(NOP);say(await copy(u)?'Link copiado.':'No se pudo copiar. Selecciónalo arriba.')};
 document.fonts.load('700 100px Simplex').then(()=>cur&&draw()).catch(()=>{});
 id=crypto.randomUUID();all.set(id,blank());open(id);
-const VER='1797730643';
+const VER='1797741999';
 /* clave y carga del catálogo */
 let after=null;
 function askKey(f){after=f||null;$('ke').textContent='';$('ki').value='';$('kx').hidden=!key;$('kd').showModal();$('ki').focus()}

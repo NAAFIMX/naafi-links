@@ -57,8 +57,9 @@ const TIPOS = {
 };
 const describe = p => [
   p.tipo && t(...(TIPOS[p.tipo] || [p.tipo, p.tipo])),
-  p.precio || t('agotado', 'sold out'),
+  p.precio ? p.precio + (p.lugar ? ` ${t('en', 'at')} ${p.lugar}` : '') : t('agotado', 'sold out'),
 ].filter(Boolean).join(', ');
+const dondeSeCompra = p => p.venta || urlBandcamp(p.ruta);
 
 /* ---------- Idioma ---------- */
 // El que se escogió con el botón; si no, el del teléfono o la computadora (igual que en lanzamiento.js)
@@ -234,7 +235,7 @@ const topeFilas = id => {
 let tiendaCompleta = false;
 function fichaProducto(p) {
   return ficha({
-    url: urlBandcamp(p.ruta), foto: p.foto, titulo: [p.artista, p.titulo].filter(Boolean).join(', '), detalle: describe(p), compra: true,
+    url: dondeSeCompra(p), foto: p.foto, titulo: [p.artista, p.titulo].filter(Boolean).join(', '), detalle: describe(p), compra: true,
   }, p.precio ? '' : 'agotado');
 }
 
@@ -438,7 +439,7 @@ function pintaResultados() {
   const resto = grupo('lanz', t('Lanzamientos', 'Releases'), lanz.map(d =>
     fila(d.multi ? `href="https://naafi.mx/${d.multi}/"` : `href="${escapa(urlBandcamp(d.ruta))}" target="_blank" rel="noopener"`, d.foto, d.titulo, d.artista, { suena: d.bandcamp && `data-disco="${d.ruta}"` })))
     + grupo('lanz', t('Tienda', 'Shop'), prods.map(p =>
-      fila(destino({ url: urlBandcamp(p.ruta), compra: true }), p.foto, [p.artista, p.titulo].filter(Boolean).join(', '), describe(p))))
+      fila(destino({ url: dondeSeCompra(p), compra: true }), p.foto, [p.artista, p.titulo].filter(Boolean).join(', '), describe(p))))
     + grupo('lanz', 'CDMX Tapes', shows.map(p =>
       fila(destino({ url: paginaNTS(p.ruta), suena: `data-tape="${escapa(p.ruta)}"` }), p.foto, p.titulo, fechaLarga(p.fecha), { suena: `data-tape="${escapa(p.ruta)}"`, clase: ladoFoto(p) })));
   $('resultados').classList.toggle('junto', !arts.length || !resto);

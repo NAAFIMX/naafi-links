@@ -14,7 +14,7 @@
   - `lanzamiento.css` y `lanzamiento.js`: diseño y funciones de todas esas páginas. Al cambiarlos, subir `V` en `generador/index.html` y volver a armarlas.
   - `generador/fichas.json`: por cada disco de Bandcamp, fecha (`f`), texto en español (`x`) y en inglés (`xe`), créditos (`c`) y canciones con segundos (`l`). Al sacar algo nuevo se suma su entrada aquí.
   - **Los textos van siempre en los dos idiomas.** Bandcamp suele traer uno solo: al sumar o actualizar un lanzamiento, el texto original se pone tal cual en su idioma (`x` si es español, `xe` si es inglés) y Claude traduce el otro en ese mismo paso, sin pedir permiso. `paginas.py` avisa si a alguno le falta.
-  - Los físicos salen solos de `productos` en `datos.js`, cuando su `ruta` es la del disco. `copias` es el tamaño de la edición.
+  - Los físicos salen solos de `productos` en `datos.js`, cuando su `ruta` es la del disco. `copias` es el tamaño de la edición. Si se vende fuera de Bandcamp (como el vinilo de Potpourri en Boomkat), lleva `venta` con el link y `lugar` con la tienda.
   - `python3 herramientas/paginas.py todas` (o una carpeta) vuelve a armar las páginas con esa información. El generador usa las mismas funciones al guardar.
 
 Al agregar un multi link, crear su carpeta y sumarlo a `links/index.html`. No reemplazar el `index.html` de la raíz.

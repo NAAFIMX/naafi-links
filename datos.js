@@ -5,7 +5,7 @@
 //   "enlaces": sus páginas en boomkat, spotify y apple (y soundcloud, si el reproductor es el de Bandcamp). Salen como íconos al escogerlo; la que falte no sale.
 //   "multi": la carpeta de su multi link (naafi.mx/carpeta). Es lo que manda el botón de compartir; sin ella manda a Bandcamp.
 // - carrusel: láminas en orden; cada una apunta a un disco (por su ruta) o a un producto (por su id).
-// - productos: "precio" en null es agotado. "copias" es el tamaño de la edición. Los que tienen la "ruta" de un disco salen también en la página de ese disco. "id" es el número del producto en Bandcamp.
+// - productos: "precio" en null es agotado. "copias" es el tamaño de la edición. Los que tienen la "ruta" de un disco salen también en la página de ese disco. "id" es el número del producto en Bandcamp. Si se vende en otro lado, "venta" es el link y "lugar" el nombre de la tienda.
 // - tapes: respaldo con los programas más recientes de CDMX Tapes. La lista completa y los nuevos llegan solos de NTS.
 // - redes: lo de cada artista, con el nombre como sale en los discos. Va solo el usuario (o el link completo) de instagram, bandcamp y soundcloud; salen como íconos en su vista.
 const DATOS = {
@@ -150,6 +150,7 @@ const DATOS = {
     {"id": "1530510161", "titulo": "La Era del Juego de Pelota", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/la-era-del-juego-de-pelota", "foto": "tienda/31.jpg"},
     {"id": "2554604038", "titulo": "Tribal 2014", "artista": "", "tipo": "c3", "precio": "$20 USD", "ruta": "naafi/album/tribal-2014", "foto": "tienda/01.jpg", "copias": 30},
     {"id": "3229449686", "titulo": "Loss Index", "artista": "Imaabs & Other Islands", "tipo": "cd", "precio": "$12 USD", "ruta": "imaabs/album/loss-index", "foto": "tienda/02.jpg", "copias": 100},
+    {"id": "boomkat-potpourri", "titulo": "Potpourri", "artista": "Debit", "tipo": "lp", "precio": "£25.49", "ruta": "yourdebit/album/potpourri", "venta": "https://boomkat.com/artists/debit/releases/ai29ukmg/potpourri", "lugar": "Boomkat", "foto": "tienda/32.jpg"},
     {"id": "1733252943", "titulo": "DJ KEYCHAIN", "artista": "", "tipo": "ll", "precio": null, "ruta": "naafi/merch/dj-keychain", "foto": "tienda/03.jpg"},
     {"id": "176578931", "titulo": "NAAFI RAFFLE", "artista": "", "tipo": "ri", "precio": null, "ruta": "naafi/merch/naafi-raffle-2", "foto": "tienda/04.jpg"},
     {"id": "3184196498", "titulo": "TRIBAL 2025", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/tribal-2025", "foto": "tienda/05.jpg"},
