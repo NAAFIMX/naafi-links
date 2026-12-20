@@ -157,7 +157,7 @@ const campo=(a,b)=>`<div${b.replace(/<[^>]+>/g,'').length>60?' class="ancho"':''
 const fechaDe=r=>{const f=(FICHAS||{})[bcId(r)];return r.date||(f&&f.f)||''};
 function page(r,cov,mid){const d=bcD(r),f=(FICHAS||{})[bcId(r)]||{x:'',c:[],l:[]},P=cosas(r,d),D=fechaDe(r),n=f.l.length,seg=f.l.reduce((a,x)=>a+x[1],0),art=d&&!['V/A','N.A.A.F.I'].includes(d.artista)?d.artista:r.artists;
   const fi=[D?campo(tr('Fecha','Released'),fecha(D)):'',seg?campo(tr('Duración','Length'),n>1?tr(`${n} canciones, ${largo(seg)}`,`${n} tracks, ${largo(seg)}`):reloj(seg)):'',r.cat?campo(tr('Catálogo','Catalog'),esc(r.cat)):'',...f.c.map(([a,b])=>a?campo(esc(a),esc(b)):`<div class="ancho"><dd>${esc(b)}</dd></div>`)].join('');
-  const ficha=`<dl class="ficha${f.x?'':' sola'}">${fi}</dl>`,tx=f.x?`<div class="texto">${f.x.split(/\n\s*\n/).map(p=>`<p>${enlaza(p.trim()).replace(/\n/g,'<br>')}</p>`).join('')}</div>`:'';
+  const ficha=`<dl class="ficha${f.x?'':' sola'}">${fi}</dl>`,tx=f.x?`<div class="texto">${f.xe?tr(f.x,f.xe,'p'):f.x.split(/\n\s*\n/).map(p=>`<p>${enlaza(p.trim()).replace(/\n/g,'<br>')}</p>`).join('')}</div>`:'';
   /* el reproductor de Bandcamp ya trae la lista; esta sale solo si no lo hay */
   const lista=n>1&&!bcId(r)?`<section class="canciones"><h2>${tr('Canciones','Tracks')}</h2><ol${n<6?' class="pocas"':''}>${f.l.map(([t,s],i)=>`<li><span>${i+1}</span><span>${esc(t)}</span><span>${reloj(s)}</span></li>`).join('')}</ol></section>`:'';
   return `<main class="pg"><div class="hero"><div class="c">${TOP}<h1 style="--m:${tam(r.title,13,20,5)};--d:${tam(r.title,9.5,20,3)}">${esc(r.title||'Título')}</h1><div class="dos portada">${cov?`<img src="${cov}" alt="${esc(r.title)}" width="1200" height="1200">`:'<div class="no"></div>'}<div class="datos"><div class="quien"><p class="artista">${firma(art,d)}</p>${COMPARTE}</div><p class="aviso" role="status"></p>${player(r)}${P.filter(p=>p.precio).map(rapida).join('')}${mid}</div></div></div></div><div class="resto"><div class="c">${tx?`<div class="dos">${tx}${ficha}</div>`:ficha}${lista}${fisicos(P)}${mas(r,d)}</div></div></main>`}
@@ -323,7 +323,7 @@ async function copy(t){try{await navigator.clipboard.writeText(t);return true}ca
 $('cl').onclick=async()=>{const u=short(id,cur);if(going(id))return say('Todavía se está publicando. En cuanto abra, aquí puedes copiar el link.');if(!u)return say(NOP);say(await copy(u)?'Link copiado.':'No se pudo copiar. Selecciónalo arriba.')};
 document.fonts.load('700 100px Simplex').then(()=>cur&&draw()).catch(()=>{});
 id=crypto.randomUUID();all.set(id,blank());open(id);
-const VER='1797728091';
+const VER='1797728908';
 /* clave y carga del catálogo */
 let after=null;
 function askKey(f){after=f||null;$('ke').textContent='';$('ki').value='';$('kx').hidden=!key;$('kd').showModal();$('ki').focus()}

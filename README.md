@@ -12,7 +12,7 @@
 - Una carpeta por lanzamiento (`atrabancado/`): su multi link, en naafi.mx/atrabancado. Todos los discos de `datos.js` tienen la suya.
   - Es la página del lanzamiento: portada, play, tiendas, físico, texto, canciones, créditos y más discos. No se edita a mano.
   - `lanzamiento.css` y `lanzamiento.js`: diseño y funciones de todas esas páginas. Al cambiarlos, subir `V` en `generador/index.html` y volver a armarlas.
-  - `generador/fichas.json`: por cada disco de Bandcamp, fecha (`f`), texto (`x`), créditos (`c`) y canciones con segundos (`l`). Al sacar algo nuevo se suma su entrada aquí.
+  - `generador/fichas.json`: por cada disco de Bandcamp, fecha (`f`), texto (`x`; si lleva `xe`, `x` es español y `xe` inglés, escritos por nosotros: al traer un texto oficial de Bandcamp se cambia `x` y se quita `xe`), créditos (`c`) y canciones con segundos (`l`). Al sacar algo nuevo se suma su entrada aquí.
   - Los físicos salen solos de `productos` en `datos.js`, cuando su `ruta` es la del disco. `copias` es el tamaño de la edición.
   - `python3 herramientas/paginas.py todas` (o una carpeta) vuelve a armar las páginas con esa información. El generador usa las mismas funciones al guardar.
 

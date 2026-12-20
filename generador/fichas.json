@@ -682,7 +682,7 @@
 },
 "album=659193713": {
 "f": "2026-09-04",
-"x": "",
+"x": "Séptima entrega de bootlegs, con Other Islands, Entrañas, Zutzut, Imaabs, Lao, WRACK, Bclip y más.",
 "c": [],
 "l": [
 [
@@ -773,7 +773,8 @@
 "Tinashe x Logos — 2on x Seawolf (Omaar Bootleg)",
 184
 ]
-]
+],
+"xe": "Seventh installment of bootlegs, with Other Islands, Entrañas, Zutzut, Imaabs, Lao, WRACK, Bclip and more."
 },
 "album=4062794810": {
 "f": "2026-08-18",
@@ -853,7 +854,7 @@
 },
 "album=2249319731": {
 "f": "2026-07-07",
-"x": "",
+"x": "Quinto EP del productor francés BJF, dos años después de Sirens en Couvre x Chefs. Cuatro temas de percusión, voces cortadas y bajos pensados para la pista. En “Equinoxe” cantan Clara! y él mismo, algo nuevo en su sonido.",
 "c": [
 [
 "Production & Mix",
@@ -893,7 +894,8 @@
 "Infrared",
 166
 ]
-]
+],
+"xe": "The fifth EP from French producer BJF, two years after Sirens on Couvre x Chefs. Four tracks of percussion, chopped vocals and heavy low end made for the floor. “Equinoxe” features Clara! and BJF himself on vocals, a first step into melody."
 },
 "album=1359769009": {
 "f": "2026-06-30",
@@ -925,7 +927,7 @@
 },
 "album=1058695320": {
 "f": "2026-06-12",
-"x": "",
+"x": "Debit, productora de Monterrey que vive en Nueva York, regresa a NAAFI con trece temas para la pista. La guaracha sigue siendo la base, como en SYSTEM, y desde ahí conecta el techno y el house de Estados Unidos con lo que se ha hecho en México y Colombia.",
 "c": [
 [
 "Produced by",
@@ -1017,7 +1019,8 @@
 "ke te valga",
 216
 ]
-]
+],
+"xe": "Debit, the Monterrey-born producer based in New York, returns to NAAFI with thirteen tracks for the dancefloor. As on SYSTEM, guaracha is the backbone, and from there she links US techno and house with parallel histories in Mexico and Colombia."
 },
 "album=1945514913": {
 "f": "2026-06-04",
@@ -1195,18 +1198,19 @@
 },
 "track=1245115220": {
 "f": "2026-02-10",
-"x": "",
+"x": "Miami bass y baile funk llevados a un club actual, con el bajo al frente. Lupone es DJ y productor de la Ciudad de México, estudió flauta transversa y batería de niño y lleva más de nueve años en las raves de la ciudad.",
 "c": [],
 "l": [
 [
 "Camomila",
 202
 ]
-]
+],
+"xe": "Miami bass and baile funk brought into a present-day club, bass first. Lupone is a Mexico City DJ and producer who studied flute and drums as a child and has spent over nine years in the city’s rave circuit."
 },
 "album=1762371214": {
 "f": "2026-01-13",
-"x": "",
+"x": "Un tema corto y percusivo hecho para que el DJ suba la pista. Clementaum parte del kuduro angoleño y lo lleva a los clubes de Brasil. El remix de Luiz Santys, de São Paulo, lo acerca al tribal house.",
 "c": [
 [
 "Production & Mix",
@@ -1230,7 +1234,8 @@
 "VAI DJ + FORTY (Luiz Santys Remix)",
 252
 ]
-]
+],
+"xe": "A short, percussive track built for DJs to lift the room. Clementaum starts from Angolan kuduro and takes it to Brazil’s clubs. The remix by São Paulo producer Luiz Santys moves it toward tribal house."
 },
 "album=1663740070": {
 "f": "2025-12-02",
@@ -1334,7 +1339,7 @@
 },
 "album=3683115867": {
 "f": "2025-12-01",
-"x": "",
+"x": "Los sencillos que NAAFI publicó en 2025, reunidos en diez temas.",
 "c": [],
 "l": [
 [
@@ -1377,7 +1382,8 @@
 "Abismo",
 212
 ]
-]
+],
+"xe": "NAAFI’s 2025 singles, gathered in ten tracks."
 },
 "album=3639506144": {
 "f": "2025-11-11",
@@ -1577,7 +1583,7 @@
 },
 "album=3508807623": {
 "f": "2025-09-09",
-"x": "",
+"x": "Cuatro temas donde la percusión polirrítmica se mezcla con collage y sonidos reciclados. fransia 98 es productor y DJ de Valparaíso, Chile, y desde 2022 cruza ritmos afrolatinos con música de club experimental.",
 "c": [
 [
 "Producción",
@@ -1613,7 +1619,8 @@
 "Tierra Blanda",
 161
 ]
-]
+],
+"xe": "Four tracks where polyrhythmic percussion meets collage and recycled sound. fransia 98 is a producer and DJ from Valparaíso, Chile, who has been crossing Afro-Latin rhythms with experimental club music since 2022."
 },
 "track=2469938621": {
 "f": "2025-08-26",
@@ -1808,7 +1815,7 @@
 },
 "album=2035606445": {
 "f": "2025-06-06",
-"x": "",
+"x": "Cuatro temas desde Río de Janeiro, producidos y mezclados por Alex Sheeny y João Braga.",
 "c": [
 [
 "Produced and mixed by",
@@ -1844,7 +1851,8 @@
 "DIVISÕES",
 280
 ]
-]
+],
+"xe": "Four tracks from Rio de Janeiro, produced and mixed by Alex Sheeny and João Braga."
 },
 "track=632119041": {
 "f": "2025-05-30",
@@ -2090,7 +2098,7 @@
 },
 "album=1673887112": {
 "f": "2024-06-28",
-"x": "",
+"x": "OMAAR lleva el hardcore y las raves inglesas de principios de los noventa a la Ciudad de México: breaks, hoovers y bombos duros en cuatro temas que van subiendo de intensidad, de “Lealtad” a “ERROR 555”.",
 "c": [
 [
 "Master",
@@ -2118,18 +2126,20 @@
 "ERROR 555",
 352
 ]
-]
+],
+"xe": "OMAAR brings early nineties UK hardcore and rave to Mexico City: breaks, hoovers and hard kicks across four tracks that keep building, from “Lealtad” to “ERROR 555”."
 },
 "track=768419872": {
 "f": "2024-06-14",
-"x": "",
+"x": "Tres minutos de dembow cruzado con grime, dubstep y UK funky, con tonos de teléfono viejo entre los tambores. Es el regreso a NAAFI de juanny, productor de raíces hondureñas, después de SUCHITOTO.",
 "c": [],
 "l": [
 [
 "Ceiba",
 202
 ]
-]
+],
+"xe": "Three minutes of dembow crossed with grime, dubstep and UK funky, with old phone tones running through the drums. It marks the return to NAAFI of juanny, a producer with Honduran roots, after SUCHITOTO."
 },
 "album=2918934269": {
 "f": "2024-05-31",
@@ -2232,7 +2242,7 @@
 },
 "album=1664095505": {
 "f": "2024-02-23",
-"x": "",
+"x": "“Sinais” en manos de The Glitch Mob, Sage Introspekt, Thys, BJF y Estoc. Cinco versiones que la llevan al Jersey club, al UK garage, al jungle y a más ritmos latinos. Incluye la original de 2023.",
 "c": [],
 "l": [
 [
@@ -2259,7 +2269,8 @@
 "Sinais (Estoc Remix)",
 235
 ]
-]
+],
+"xe": "“Sinais” reworked by The Glitch Mob, Sage Introspekt, Thys, BJF and Estoc. Five versions that take it into Jersey club, UK garage, jungle and further Latin rhythms, alongside the 2023 original."
 },
 "track=2358162771": {
 "f": "2024-02-16",
@@ -2386,7 +2397,7 @@
 },
 "album=1912054947": {
 "f": "2023-11-24",
-"x": "",
+"x": "Trece temas que resumen lo que NAAFI publicó en 2023, con Dj Babatr, Lao y TSVI, OMAAR y Cid Rim, Imaabs y Merca Bae, Bianca Oblivion y ONHELL, WRACK, Isaac Soto, Dj Fucci, Abssys, Loe y Nico.",
 "c": [],
 "l": [
 [
@@ -2441,7 +2452,8 @@
 "Santo Tambor",
 244
 ]
-]
+],
+"xe": "Thirteen tracks that sum up NAAFI’s 2023, with Dj Babatr, Lao and TSVI, OMAAR and Cid Rim, Imaabs and Merca Bae, Bianca Oblivion and ONHELL, WRACK, Isaac Soto, Dj Fucci, Abssys, Loe and Nico."
 },
 "track=2856433247": {
 "f": "2023-11-17",
@@ -2461,7 +2473,7 @@
 },
 "album=3038284969": {
 "f": "2023-11-03",
-"x": "",
+"x": "El debut de Isaac Soto en NAAFI baja la velocidad y deja espacio. Con formación clásica, trabaja tresillos, marimba y cumbia con pocos elementos, de lo ligero de “Flujo” a lo denso de “Reconocer”.",
 "c": [
 [
 "Arte",
@@ -2489,7 +2501,8 @@
 "Reconocer",
 336
 ]
-]
+],
+"xe": "Isaac Soto’s NAAFI debut slows down and leaves room. Classically trained, he works tresillo patterns, marimba and cumbia with few elements, from the lightness of “Flujo” to the density of “Reconocer”."
 },
 "track=1682397327": {
 "f": "2023-10-06",
@@ -2728,7 +2741,7 @@
 },
 "album=3941149320": {
 "f": "2023-06-30",
-"x": "",
+"x": "Cuatro temas de Abssys. WULFFLUW XCIV participa en el que le da nombre al EP.",
 "c": [],
 "l": [
 [
@@ -2747,7 +2760,8 @@
 "Sol Radiante",
 207
 ]
-]
+],
+"xe": "Four tracks by Abssys. WULFFLUW XCIV features on the title track."
 },
 "album=4198603550": {
 "f": "2023-05-05",
@@ -2869,7 +2883,7 @@
 },
 "album=272561132": {
 "f": "2023-03-10",
-"x": "",
+"x": "Cuatro temas donde Lao cruza dembow y tribal con trance de los noventa. “Pandora” y “Sendero” son colaboraciones con TSVI; “Alarma”, con Dj Fucci.",
 "c": [
 [
 "Master",
@@ -2897,11 +2911,12 @@
 "Sendero",
 197
 ]
-]
+],
+"xe": "Four tracks where Lao crosses dembow and tribal with nineties trance. “Pandora” and “Sendero” are collaborations with TSVI; “Alarma” is made with Dj Fucci."
 },
 "track=1253633941": {
 "f": "2023-02-10",
-"x": "",
+"x": "Dj Babatr, de Caracas, es una figura central del raptor house, el sonido de club venezolano. Aquí junta sus tambores y sintetizadores con voces de baile funk y una caída de hardstyle.",
 "c": [
 [
 "Master",
@@ -2913,7 +2928,8 @@
 "HA DA HE HE",
 247
 ]
-]
+],
+"xe": "Dj Babatr, from Caracas, is a key figure in raptor house, Venezuela’s own club sound. Here he pairs its drums and synths with baile funk vocals and a hardstyle drop."
 },
 "album=4113726407": {
 "f": "2023-01-20",
@@ -2949,7 +2965,7 @@
 },
 "album=1586187083": {
 "f": "2022-11-18",
-"x": "",
+"x": "Debut en NAAFI de Nicolás Guerrero, Nico, productor de la Ciudad de México que ya había publicado en Timedance, Mother’s Finest y Midnight Shift. Cuatro temas entre dembow, drum and bass y electro.",
 "c": [
 [
 "Mastering",
@@ -2977,7 +2993,8 @@
 "Juno",
 264
 ]
-]
+],
+"xe": "The NAAFI debut of Nicolás Guerrero, aka Nico, a Mexico City producer with earlier releases on Timedance, Mother’s Finest and Midnight Shift. Four tracks between dembow, drum and bass and electro."
 },
 "track=3899014912": {
 "f": "2022-11-11",
@@ -2992,7 +3009,7 @@
 },
 "album=1750220940": {
 "f": "2022-11-04",
-"x": "",
+"x": "Algo distinto en el catálogo: cuatro canciones de guitarras, entre el indie de los ochenta, el surf y el reggaetón. Baladas que de pronto aceleran y una voz siempre al frente.",
 "c": [
 [
 "Arte",
@@ -3020,11 +3037,12 @@
 "Sweet Boy",
 178
 ]
-]
+],
+"xe": "Something different in the catalog: four guitar songs, somewhere between eighties indie, surf and reggaeton. Ballads that suddenly speed up, with the voice always in front."
 },
 "album=3075530359": {
 "f": "2022-10-28",
-"x": "",
+"x": "Cuatro herramientas para la pista con influencia del gqom, el hard drum y el amapiano, pasadas por los ritmos latinos de OMAAR. Fue el lanzamiento número 50 de NAAFI.",
 "c": [
 [
 "Master",
@@ -3052,7 +3070,8 @@
 "Embrague",
 269
 ]
-]
+],
+"xe": "Four dancefloor tools informed by gqom, hard drum and amapiano, filtered through OMAAR’s Latin rhythms. It was NAAFI’s 50th catalog number."
 },
 "album=1267755680": {
 "f": "2022-08-26",
@@ -3120,7 +3139,7 @@
 },
 "album=2413958610": {
 "f": "2022-07-29",
-"x": "",
+"x": "Tribal guarachero, cumbia, dembow y footwork con referencias prehispánicas, en cinco temas. Segundo EP de El Irreal Veintiuno, después de publicar en Subreal.",
 "c": [
 [
 "Master",
@@ -3148,7 +3167,8 @@
 "Vestigio",
 369
 ]
-]
+],
+"xe": "Tribal guarachero, cumbia, dembow and footwork with pre-Hispanic references, across five tracks. El Irreal Veintiuno’s second EP, following his work for Subreal."
 },
 "album=765937058": {
 "f": "2022-06-20",
@@ -3304,7 +3324,7 @@
 },
 "album=3765366310": {
 "f": "2022-06-10",
-"x": "",
+"x": "El debut de Bapari: breaks rápidos, bombos hardcore y sintetizadores de trance en cuatro temas para la madrugada, con algo de las bodegas de fines de los noventa.",
 "c": [
 [
 "Masters",
@@ -3328,11 +3348,12 @@
 "Vanish",
 164
 ]
-]
+],
+"xe": "Bapari’s debut: fast breaks, hardcore kicks and trance synths in four tracks for the late hours, with a trace of late nineties warehouse parties."
 },
 "album=214157471": {
 "f": "2022-04-08",
-"x": "",
+"x": "Álbum de la productora uruguaya Lila Tirando a Violeta, entre el ambient y el club, con percusión latina, voces e instrumentos reales y sintetizados. Participan Nicola Cruz, Verraco, Merca Bae y PRJCTN, y hay un remix de Dengue Dengue Dengue.",
 "c": [
 [
 "Master",
@@ -3384,7 +3405,8 @@
 "Brief Glimpses of Happiness",
 143
 ]
-]
+],
+"xe": "An album by Uruguayan producer Lila Tirando a Violeta, between ambient and club, with Latin percussion, voices and both real and synthesized instruments. It features Nicola Cruz, Verraco, Merca Bae and PRJCTN, plus a Dengue Dengue Dengue remix."
 },
 "album=3184521736": {
 "f": "2022-02-18",
@@ -3424,7 +3446,7 @@
 },
 "album=3675949508": {
 "f": "2021-11-05",
-"x": "",
+"x": "Primer EP de juanny en NAAFI, publicado como Juanny Depp. Cuatro temas de dembow, dancehall y techno, casi todos lentos y de bajo pesado; “CAPITAL” es el que acelera.",
 "c": [
 [
 "Mastered",
@@ -3452,7 +3474,8 @@
 "TONCONTÍN",
 217
 ]
-]
+],
+"xe": "juanny’s first EP for NAAFI, released as Juanny Depp. Four tracks of dembow, dancehall and techno, mostly slow and bass-heavy; “CAPITAL” is the one that speeds up."
 },
 "album=543598929": {
 "f": "2021-09-03",
@@ -3603,7 +3626,7 @@
 },
 "album=2845777714": {
 "f": "2021-04-16",
-"x": "",
+"x": "El primer álbum de OMAAR pone el tambor al centro: UK funky, gqom y dembow en siete temas propios, más remixes de Lao, Nick León y WRACK. También salió en vinilo.",
 "c": [
 [
 "Arte",
@@ -3655,7 +3678,8 @@
 "Ritmo (WRACK Remix)",
 179
 ]
-]
+],
+"xe": "OMAAR’s first album puts the drum at the center: UK funky, gqom and dembow across seven originals, plus remixes by Lao, Nick León and WRACK. Also released on vinyl."
 },
 "album=2101995501": {
 "f": "2020-11-13",
@@ -3743,7 +3767,7 @@
 },
 "album=1618714": {
 "f": "2020-10-16",
-"x": "",
+"x": "Siete temas producidos y mezclados por el dúo peruano.",
 "c": [
 [
 "",
@@ -3791,7 +3815,8 @@
 "Yaama",
 340
 ]
-]
+],
+"xe": "Seven tracks produced and mixed by the Peruvian duo."
 },
 "album=2506714603": {
 "f": "2020-07-03",
@@ -3947,7 +3972,7 @@
 },
 "album=389347467": {
 "f": "2019-11-18",
-"x": "",
+"x": "Álbum debut de TAYHANA, productora argentina que vive en la Ciudad de México. Nueve temas melancólicos que van del perreo lento a la velocidad, a veces en la misma canción. Con Wasted Fates y Aggromance.",
 "c": [],
 "l": [
 [
@@ -3986,7 +4011,8 @@
 "Te lamentas (FIN)",
 165
 ]
-]
+],
+"xe": "The debut album by TAYHANA, an Argentine producer living in Mexico City. Nine melancholic tracks that move from slow perreo to full speed, sometimes within the same song. With Wasted Fates and Aggromance."
 },
 "album=3509122438": {
 "f": "2019-08-26",
@@ -4061,7 +4087,7 @@
 },
 "track=3343335777": {
 "f": "2019-06-12",
-"x": "",
+"x": "Lao produce y Linn da Quebrada escribe y canta. Grabado en México.",
 "c": [
 [
 "",
@@ -4105,7 +4131,8 @@
 "fake dói",
 227
 ]
-]
+],
+"xe": "Produced by Lao, written and sung by Linn da Quebrada. Recorded in Mexico."
 },
 "album=836209627": {
 "f": "2019-04-19",
@@ -4265,7 +4292,7 @@
 },
 "album=1539733786": {
 "f": "2018-06-01",
-"x": "",
+"x": "Cuatro temas con el futbol como motivo, publicados el año del Mundial de 2018: redoblantes, bajos graves y líneas de rave. “Copa Mundial” es con Zutzut.",
 "c": [
 [
 "Arte",
@@ -4301,7 +4328,8 @@
 "FIFA 2000",
 154
 ]
-]
+],
+"xe": "Four football-themed tracks released in the 2018 World Cup year: snare rolls, deep bass and rave lines. “Copa Mundial” features Zutzut."
 },
 "album=2054686894": {
 "f": "2018-02-23",
@@ -4396,7 +4424,7 @@
 },
 "album=3213519536": {
 "f": "2017-11-17",
-"x": "",
+"x": "Cuatro temas propios y remixes de Galtier, Ikonika, Noire y Lao con Zutzut.",
 "c": [],
 "l": [
 [
@@ -4431,7 +4459,8 @@
 "String Track (Noire Remix)",
 297
 ]
-]
+],
+"xe": "Four originals plus remixes by Galtier, Ikonika, Noire and Lao with Zutzut."
 },
 "album=4229544102": {
 "f": "2017-07-28",
@@ -4455,7 +4484,7 @@
 },
 "album=138926397": {
 "f": "2017-07-24",
-"x": "",
+"x": "Cuarta entrega de bootlegs, con Lao, Debit, OMAAR, Wasted Fates, TAYHANA, Imaabs, Zutzut y más.",
 "c": [],
 "l": [
 [
@@ -4590,11 +4619,12 @@
 "No te Hagas (DEBIT Edit)",
 176
 ]
-]
+],
+"xe": "Fourth installment of bootlegs, with Lao, Debit, OMAAR, Wasted Fates, TAYHANA, Imaabs, Zutzut and more."
 },
 "album=3354721976": {
 "f": "2016-08-05",
-"x": "",
+"x": "Dos temas de Füete Billete entre el reggaetón y el trap, con mucho autotune. En “Una Changa” participa Yung Beef.",
 "c": [],
 "l": [
 [
@@ -4605,11 +4635,12 @@
 "Una Changa feat. Yung Beef",
 255
 ]
-]
+],
+"xe": "Two tracks by Füete Billete between reggaeton and trap, heavy on the autotune. Yung Beef guests on “Una Changa”."
 },
 "album=3496116412": {
 "f": "2014-10-20",
-"x": "",
+"x": "Seis temas producidos y mezclados por Smurphy, con máster de Matthewdavid.",
 "c": [
 [
 "Producción y mezcla",
@@ -4649,7 +4680,8 @@
 "Ilftmyhrtn.tj",
 259
 ]
-]
+],
+"xe": "Six tracks produced and mixed by Smurphy, mastered by Matthewdavid."
 },
 "album=3879686254": {
 "f": "2014-04-21",
@@ -4693,7 +4725,7 @@
 },
 "album=1513659808": {
 "f": "2015-04-27",
-"x": "",
+"x": "Cuatro temas de Imaabs y un remix de Lao a “Densidad Cero”.",
 "c": [
 [
 "Producción y mezcla",
@@ -4733,11 +4765,12 @@
 "Densidad Cero (Lao Remix)",
 201
 ]
-]
+],
+"xe": "Four tracks by Imaabs and a Lao remix of “Densidad Cero”."
 },
 "album=3217097799": {
 "f": "2016-11-16",
-"x": "",
+"x": "Grabado en el estudio de Red Bull Music Academy, con el chelo de Felicia Morales y la voz de Lía Nadja sobre un dembow roto. Incluye “Mordaza” y un remix de M.E.S.H.",
 "c": [
 [
 "Mezcla",
@@ -4769,7 +4802,8 @@
 "Extravío feat. Lía Nadja & Felicia Morales (MESH Remix)",
 279
 ]
-]
+],
+"xe": "Recorded at the Red Bull Music Academy studio, with Felicia Morales on cello and Lía Nadja’s voice over fractured dembow. Includes “Mordaza” and a remix by M.E.S.H."
 },
 "album=2759995802": {
 "f": "2015-12-11",
@@ -4788,7 +4822,7 @@
 },
 "album=2260178889": {
 "f": "2014-12-08",
-"x": "",
+"x": "Cuatro temas de OMAAR y un remix de Massacooramaan.",
 "c": [
 [
 "Producción y mezcla",
@@ -4828,11 +4862,12 @@
 "NO! (Massacooramaan Remix)",
 250
 ]
-]
+],
+"xe": "Four tracks by OMAAR and a remix by Massacooramaan."
 },
 "album=1243381927": {
 "f": "2017-06-30",
-"x": "",
+"x": "La chilena Kali Mutsa e Imaabs en cinco temas. Tomasa del Real canta en “Lady Dragon”.",
 "c": [
 [
 "Arte",
@@ -4868,11 +4903,12 @@
 "Outro",
 43
 ]
-]
+],
+"xe": "Chile’s Kali Mutsa and Imaabs across five tracks. Tomasa del Real sings on “Lady Dragon”."
 },
 "album=2586146381": {
 "f": "2017-06-06",
-"x": "",
+"x": "Seis temas de Debit, Oly, Traxmatik, TAYHANA, Wasted Fates y Zakmatic.",
 "c": [],
 "l": [
 [
@@ -4899,7 +4935,8 @@
 "Excision",
 241
 ]
-]
+],
+"xe": "Six tracks by Debit, Oly, Traxmatik, TAYHANA, Wasted Fates and Zakmatic."
 },
 "album=3832246852": {
 "f": "2017-04-28",
@@ -4979,7 +5016,7 @@
 },
 "album=3476589225": {
 "f": "2016-07-20",
-"x": "",
+"x": "Tercera entrega de bootlegs, con Lechuga Zafiro, Imaabs, Santa Muerte, Zakmatic, Zutzut y más.",
 "c": [],
 "l": [
 [
@@ -5094,11 +5131,12 @@
 "FREQUENCY (OMAAR RMX)",
 304
 ]
-]
+],
+"xe": "Third installment of bootlegs, with Lechuga Zafiro, Imaabs, Santa Muerte, Zakmatic, Zutzut and more."
 },
 "album=3937004590": {
 "f": "2015-07-28",
-"x": "",
+"x": "Segunda entrega de bootlegs, con Paul Marmota, Lao, Zutzut, Imaabs, Lechuga Zafiro y más.",
 "c": [],
 "l": [
 [
@@ -5189,11 +5227,12 @@
 "GUILE (Apretada Spaceseeds Bootleg)",
 232
 ]
-]
+],
+"xe": "Second installment of bootlegs, with Paul Marmota, Lao, Zutzut, Imaabs, Lechuga Zafiro and more."
 },
 "album=1535110458": {
 "f": "2014-07-01",
-"x": "",
+"x": "La primera entrega de los bootlegs de NAAFI: ediciones no oficiales de Zutzut, Lao, Imaabs, Paul Marmota, Smurphy, Zakmatic y más.",
 "c": [],
 "l": [
 [
@@ -5244,6 +5283,7 @@
 "Danza de la lluvia (Paul Marmota edit)",
 192
 ]
-]
+],
+"xe": "The first installment of NAAFI’s bootlegs: unofficial edits by Zutzut, Lao, Imaabs, Paul Marmota, Smurphy, Zakmatic and more."
 }
 }
