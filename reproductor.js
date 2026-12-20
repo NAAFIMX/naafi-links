@@ -180,14 +180,14 @@ window.Repro = (() => {
     mide.observe(hueco);
     acomoda();
   }
-  // Bandcamp no avisa cuándo suena: se toma como en uso desde que le pican adentro, y entonces se calla la barra
+  // Bandcamp no avisa cuándo suena: se toma como en uso desde que le hacen clic adentro, y entonces se calla la barra
   function revisaPropio() {
     if (!propio || propio.enUso || document.activeElement !== propio.marco) return;
     propio.enUso = true;
     if (sonando) cierra();
   }
   addEventListener('blur', () => setTimeout(revisaPropio));
-  setInterval(revisaPropio, 300); // al picar de un reproductor a otro la página no se entera
+  setInterval(revisaPropio, 300); // al hacer clic de un reproductor a otro la página no se entera
   // Para callarlo hay que volver a cargarlo
   function callaPropio() {
     if (!propio?.enUso) return;

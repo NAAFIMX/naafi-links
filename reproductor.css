@@ -48,7 +48,7 @@ body.con-musica { padding-bottom: var(--alto, 170px); }
 #aviso.visible { opacity: 1; }
 .con-musica #aviso { bottom: calc(var(--alto, 170px) + 20px); }
 
-/* Botón de play sobre las portadas. La zona que se toca es más grande que el símbolo, para que sea fácil de picar en celular */
+/* Botón de play sobre las portadas. La zona que se toca es más grande que el símbolo, para que sea fácil de tocar en celular */
 .reproduce { position: absolute; left: 0; bottom: 0; min-height: 0; padding: 18px 18px 10px 10px; border: 0; border-radius: 0; background: transparent; color: inherit; cursor: pointer; }
 .boton-play { display: block; width: 44px; height: 44px; overflow: visible; transition: transform .15s; }
 .boton-play circle { fill: #000; stroke: #fff; stroke-width: 2; }

@@ -15,7 +15,7 @@
     window.goatcounter.count?.({ path: ultima, title: document.title });
   };
 
-  // Actividad, en totales y sin saber de quién es: qué se escucha, a qué se le pica y cuánto se quedan.
+  // Actividad, en totales y sin saber de quién es: qué se escucha, a qué le hacen clic y cuánto se quedan.
   // En GoatCounter salen como eventos: play/…, clic/plataforma/…, compra/…, buscador/…, compartir/…, newsletter y tiempo/…
   const anota = (path, title) => { try { window.goatcounter.count?.({ path, title, event: true }); } catch {} };
   const limpio = s => (s || '').replace(/\s+/g, ' ').trim().slice(0, 90);
@@ -40,7 +40,7 @@
     if (merch) anota(`compra/${x.href.replace(/^https?:\/\/(www\.)?/, '').split('?')[0]}`, nombre || tituloPagina());
     else anota(`clic/${p[1]}/${barra || (location.pathname === '/' ? 'inicio' : location.pathname.replace(/\//g, ''))}`, `${p[1]}: ${barra || tituloPagina()}`);
   }, true);
-  // Picarle al reproductor de Bandcamp de un lanzamiento: está en un marco ajeno, se nota porque se lleva el foco
+  // Hacer clic en el reproductor de Bandcamp de un lanzamiento: está en un marco ajeno, se nota porque se lleva el foco
   addEventListener('blur', () => setTimeout(() => {
     const m = document.activeElement;
     if (m?.tagName === 'IFRAME' && /bandcamp\.com\/EmbeddedPlayer/.test(m.src) && location.pathname !== '/') anota(`play/${discoPagina() || location.pathname}`, tituloPagina());
