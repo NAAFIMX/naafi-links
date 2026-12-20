@@ -260,7 +260,7 @@ const DATOS = {
     "Negdedunn": {"instagram": "negdedunn", "bandcamp": "negdedunn", "soundcloud": "negdedunn"},
     "Nene Moné": {"instagram": "nenemone.music", "bandcamp": "nenemone", "soundcloud": "nene_mone"},
     "Nick León": {"instagram": "nicknoexit", "bandcamp": "nicknoexit", "soundcloud": "nickleon"},
-    "Nico": {"bandcamp": "nicodf", "soundcloud": "nico_dubs"},
+    "Nico": {"instagram": "nico__dubs", "bandcamp": "nicodf", "soundcloud": "nico_dubs"},
     "OMAAR": {"instagram": "omaarsound", "bandcamp": "omaarmusic", "soundcloud": "prodomaar"},
     "ONHELL": {"instagram": "onhellmusic", "bandcamp": "onhell", "soundcloud": "onhellmusic"},
     "Other Islands": {"instagram": "_otherislands", "bandcamp": "otherislands", "soundcloud": "otherislands"},
