@@ -67,8 +67,8 @@ window.Repro = (() => {
     const { titulo, pagina, comparte, enlaces } = abierto;
     $('plataformas').innerHTML = (enlaces
       ? PLATAFORMAS.filter(([clave]) => enlaces[clave]).map(([clave, nombre, icono]) =>
-        `<a href="${escapa(enlaces[clave])}" target="_blank" rel="noopener" aria-label="${nombre}" title="${nombre}"${clave === 'bandcamp' ? ' data-compra' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icono}</svg></a>`).join('')
-      : `<a class="nts" href="${escapa(pagina)}" target="_blank" rel="noopener">${t('Ver en NTS', 'View on NTS')}</a>`)
+        `<a href="${escapa(enlaces[clave])}" target="_blank" rel="noopener" aria-label="${nombre}" title="${nombre}" data-compra><svg viewBox="0 0 24 24" aria-hidden="true">${icono}</svg></a>`).join('')
+      : `<a class="nts" href="${escapa(pagina)}" target="_blank" rel="noopener" data-compra>${t('Ver en NTS', 'View on NTS')}</a>`)
       + compartir({ url: comparte, titulo });
   }
   new MutationObserver(pintaPlataformas).observe(document.documentElement, { attributeFilter: ['lang'] });
@@ -215,12 +215,17 @@ window.Repro = (() => {
   }
 
   /* ---------- Clics ---------- */
-  // La compra se abre en una ventana encima de la página. En celular, o si el navegador no la deja, abre una pestaña
+  // Comprar y las plataformas se abren en una ventana encima de la página (data-compra), para no salirse ni cortar la música.
+  // Es una sola: el siguiente link entra en la misma. En celular, o si el navegador no la deja, abre una pestaña o la app
+  let ventana = null;
   function abreCompra(url) {
     if (matchMedia('(hover: none), (max-width: 900px)').matches) return false;
+    if (ventana && !ventana.closed) {
+      try { ventana.location.href = url; ventana.focus(); return true; } catch {}
+    }
     const w = 1040;
     const h = Math.min(800, screen.availHeight - 60);
-    const ventana = open(url, 'naafi-compra', `popup,width=${w},height=${h},left=${Math.round(screenX + (outerWidth - w) / 2)},top=${Math.round(screenY + (outerHeight - h) / 2)}`);
+    ventana = open(url, '_blank', `popup,width=${w},height=${h},left=${Math.round(screenX + (outerWidth - w) / 2)},top=${Math.round(screenY + (outerHeight - h) / 2)}`);
     if (ventana) { ventana.opener = null; ventana.focus(); }
     return Boolean(ventana);
   }
