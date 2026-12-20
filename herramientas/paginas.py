@@ -32,3 +32,5 @@ with sync_playwright() as p:
         h = g.evaluate('([r,k,s,w])=>NAAFI.final(r,k,s,w)', [r, k, s, r.get('cw') or 400])
         open(f'{R}/{s}/index.html', 'w', encoding='utf-8').write(h); n += 1
     print(n, 'páginas'); b.close()
+for k, f in json.load(open(R + '/generador/fichas.json')).items():
+    if bool(f['x']) != bool(f.get('xe')): print('FALTA TRADUCIR', k, '(x = español, xe = inglés)')

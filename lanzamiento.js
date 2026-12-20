@@ -14,6 +14,7 @@ window.arrancaDisco = vista => {
   function traduce() {
     document.documentElement.lang = t('es', 'en');
     textos.forEach(([e, a, b]) => { e.textContent = t(a, b); });
+    pg.querySelectorAll('.texto > [lang]').forEach(e => { e.hidden = e.lang !== t('es', 'en'); });
     boton.textContent = t('EN', 'ES');
     nombra(boton, t('View in English', 'Ver en español'));
     nombra(comparte, t('Compartir', 'Share'));
