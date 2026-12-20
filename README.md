@@ -51,3 +51,5 @@ Aviso de privacidad: al final de `index.html`, en español e inglés. Si cambia 
 Spotify y Apple Music: en computadora el link intenta abrir la app y, si no hay, abre la web (en `reproductor.js`, `abreApp`). En celular el link normal ya abre la app.
 
 Actividad: `contador.js` también cuenta, en totales, plays, clics a plataformas, compras, buscador, compartir, newsletter y tiempo. En GoatCounter salen como eventos. Si se cuenta algo nuevo, se dice en el aviso de privacidad.
+
+Reporte mensual: `herramientas/reporte.js` saca los números del tablero de GoatCounter y `herramientas/reporte.py` hace el PDF. Los datos no van en este repositorio, que es público.
