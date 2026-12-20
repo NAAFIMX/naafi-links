@@ -38,3 +38,5 @@ Apps de portadas (instalables en el teléfono, funcionan sin internet):
 Reproductor de las páginas de lanzamiento: siempre Bandcamp, para que compren. Los botones de escuchar de la página principal usan SoundCloud (`soundcloud` en `datos.js`) y, si el disco no lo tiene, Bandcamp.
 
 `reproductor.js` y `reproductor.css`: la barra de abajo, compartir y el paso entre la página principal y los lanzamientos sin recargar, para que la música no se corte. Van en `index.html` y en todas las páginas de lanzamiento. Al cambiarlos, subir `?v=` en `index.html` y `VR` en `generador/index.html` (el mismo número en los dos) y volver a armar las páginas.
+
+`google39c58cde831c22fc.html`: comprueba ante Google Search Console que la página es de NAAFI. No borrarlo.
