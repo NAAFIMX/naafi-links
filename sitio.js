@@ -417,8 +417,14 @@ function recientes(lista, texto, campo, tope) {
   return lista.filter(x => van.has(x));
 }
 const grupo = (clase, titulo, filas) => (filas.length ? `<div class="${clase}"><h3>${titulo}</h3><div>${filas.join('')}</div></div>` : '');
-const fila = (attrs, foto, titulo, detalle, clase = '') =>
-  `<a ${attrs}><img class="${clase}" src="${escapa(foto)}" width="64" height="64" alt=""><span><b>${escapa(titulo)}</b><span>${escapa(detalle)}</span></span></a>`;
+// Con suena (data-disco o data-tape), la portada es el botón de play, sin cerrar la búsqueda; el nombre abre lo suyo
+const fila = (attrs, foto, titulo, detalle, { suena = '', clase = '' } = {}) => {
+  const img = `<img class="${clase}" src="${escapa(foto)}" width="72" height="72" alt="">`;
+  const dice = `<span><b>${escapa(titulo)}</b><span>${escapa(detalle)}</span></span>`;
+  return suena
+    ? `<div class="fila"><button class="toca" ${suena} aria-label="${t('Reproducir', 'Play')} ${escapa(titulo)}">${img}${ICONO_PLAY}</button><a ${attrs}>${dice}</a></div>`
+    : `<a class="fila" ${attrs}>${img}${dice}</a>`;
+};
 function pintaResultados() {
   const texto = simple($('busca-todo').value).trim();
   if (!texto) { $('resultados').innerHTML = ''; return; }
@@ -430,16 +436,17 @@ function pintaResultados() {
     .sort((x, y) => Boolean(y.precio) - Boolean(x.precio)).slice(0, RESULTADOS.productos);
   const shows = busca([...tapes].sort((x, y) => y.fecha.localeCompare(x.fecha)), p => p.titulo, () => '', RESULTADOS.tapes);
   const resto = grupo('lanz', t('Lanzamientos', 'Releases'), lanz.map(d =>
-    fila(d.multi ? `href="https://naafi.mx/${d.multi}/"` : `href="${escapa(urlBandcamp(d.ruta))}" target="_blank" rel="noopener"`, d.foto, d.titulo, d.artista)))
+    fila(d.multi ? `href="https://naafi.mx/${d.multi}/"` : `href="${escapa(urlBandcamp(d.ruta))}" target="_blank" rel="noopener"`, d.foto, d.titulo, d.artista, { suena: d.bandcamp && `data-disco="${d.ruta}"` })))
     + grupo('lanz', t('Tienda', 'Shop'), prods.map(p =>
       fila(destino({ url: urlBandcamp(p.ruta), compra: true }), p.foto, [p.artista, p.titulo].filter(Boolean).join(', '), describe(p))))
     + grupo('lanz', 'CDMX Tapes', shows.map(p =>
-      fila(destino({ url: paginaNTS(p.ruta), suena: `data-tape="${escapa(p.ruta)}"` }), p.foto, p.titulo, fechaLarga(p.fecha), ladoFoto(p))));
+      fila(destino({ url: paginaNTS(p.ruta), suena: `data-tape="${escapa(p.ruta)}"` }), p.foto, p.titulo, fechaLarga(p.fecha), { suena: `data-tape="${escapa(p.ruta)}"`, clase: ladoFoto(p) })));
   $('resultados').classList.toggle('junto', !arts.length || !resto);
   $('resultados').innerHTML = grupo('arts', t('Artistas', 'Artists'), arts.map(([a, n]) =>
     `<a href="?artista=${encodeURIComponent(a)}" data-artista="${escapa(a)}">${escapa(a)}<span>${n}</span></a>`))
     + (resto && `<div class="resto">${resto}</div>`)
     || `<p>${t('Nada con esa búsqueda', 'No results')}</p>`;
+  marcaSonando();
 }
 function abreBuscador(abierto) {
   $('buscador').hidden = !abierto;
@@ -457,13 +464,14 @@ $('buscador').querySelector('form').onsubmit = e => {
   $('resultados').querySelector('a')?.click();
 };
 $('resultados').addEventListener('click', e => {
-  if (e.target.closest('a') && !(e.metaKey || e.ctrlKey || e.shiftKey)) setTimeout(() => abreBuscador(false));
+  const a = e.target.closest('a');
+  if (a && !a.matches('[data-tape], [data-compra]') && !(e.metaKey || e.ctrlKey || e.shiftKey)) setTimeout(() => abreBuscador(false));
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('buscador').hidden) { abreBuscador(false); $('abre-buscador').focus(); }
 });
 document.addEventListener('pointerdown', e => {
-  if (!$('buscador').hidden && !e.target.closest('#buscador, #abre-buscador, #idioma')) abreBuscador(false);
+  if (!$('buscador').hidden && !e.target.closest('#buscador, #abre-buscador, #idioma, #reproductor')) abreBuscador(false);
 });
 
 /* ---------- Newsletter ---------- */

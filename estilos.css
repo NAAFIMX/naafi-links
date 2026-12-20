@@ -84,13 +84,17 @@ nav a { padding-block: 12px; }
 #resultados h3 { margin: 0 0 8px; font-size: 16px; color: var(--medio); }
 #resultados.junto { grid-template-columns: minmax(0, 1fr); }
 #resultados .resto { display: grid; gap: 28px; }
-#resultados a { display: flex; align-items: center; gap: 14px; min-height: 48px; border-top: 1px solid var(--linea); }
+#resultados .arts a, #resultados .fila { display: flex; align-items: center; gap: 14px; min-height: 48px; border-top: 1px solid var(--linea); }
 #resultados .arts a { justify-content: space-between; font-size: 20px; }
 #resultados .arts span, #resultados .lanz span span { color: var(--medio); }
-#resultados .lanz div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); column-gap: clamp(14px, 2vw, 32px); }
-#resultados .lanz a { padding-block: 10px; line-height: 1.25; }
-#resultados .lanz img { flex: none; width: 64px; height: 64px; object-fit: cover; }
+#resultados .lanz > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); column-gap: clamp(14px, 2vw, 32px); }
+#resultados .fila { padding-block: 10px; line-height: 1.25; }
+#resultados .fila img { flex: none; display: block; width: 72px; height: 72px; object-fit: cover; }
+#resultados div.fila a { flex: 1; display: flex; align-items: center; min-height: 72px; }
 #resultados .lanz b, #resultados .lanz span { display: block; overflow-wrap: anywhere; }
+#resultados .toca { position: relative; flex: none; width: 72px; min-height: 0; padding: 0; border: 0; border-radius: 0; }
+#resultados .toca .boton-play { position: absolute; left: 5px; bottom: 5px; width: 30px; height: 30px; }
+.con-musica #buscador { max-height: calc(100dvh - 100% - var(--alto, 170px)); }
 
 /* ---------- Círculos ---------- */
 #circulos-portada { padding-block: 8px clamp(10px, 1.4vw, 20px); }
@@ -288,7 +292,8 @@ footer small { font-size: 14px; }
   #nombres button:hover { border-color: var(--tinta); }
   .redes a:hover { opacity: .55; }
   #abre-buscador[aria-expanded="false"]:hover { opacity: .55; }
-  #resultados a:hover { border-color: var(--tinta); }
+  #resultados .arts a:hover, #resultados .fila:hover { border-color: var(--tinta); }
+  #resultados .toca:hover .boton-play { transform: scale(1.15); }
   #resultados a:hover b, #resultados .arts a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 
