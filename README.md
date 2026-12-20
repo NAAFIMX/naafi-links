@@ -45,3 +45,5 @@ Reproductor de las páginas de lanzamiento: siempre Bandcamp, para que compren. 
 Buscador: la lupa de la barra busca en artistas, lanzamientos y productos de `datos.js` y en los programas de NTS (en `sitio.js`, "Buscador de la barra"). Lo nuevo aparece solo al agregar el disco.
 
 Newsletter: la caja de la página manda el correo y el idioma a la lista "Newsletter NAAFI" de Brevo (en `sitio.js`, "Newsletter"). Si se borra o se vuelve a hacer el formulario en Brevo, hay que cambiar la dirección `BREVO`.
+
+Aviso de privacidad: al final de `index.html`, en español e inglés. Si cambia qué datos se piden o para qué (por ejemplo, la lista de DJs), hay que actualizarlo con su fecha. No lleva el domicilio completo, por decisión de Tomás.
