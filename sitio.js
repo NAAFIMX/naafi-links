@@ -182,7 +182,7 @@ function pintaRedes() {
   ].filter(([clave]) => suyas[clave]).map(([clave, nombre, forma, icono]) => {
     const url = /^https:/.test(suyas[clave]) ? suyas[clave] : forma.replace('$', suyas[clave]);
     const dice = `${nombre} ${t('de', 'of')} ${artistaElegido}`;
-    return `<a href="${escapa(url)}" target="_blank" rel="noopener" aria-label="${escapa(dice)}" title="${escapa(dice)}"><svg viewBox="0 0 24 24" aria-hidden="true">${icono}</svg></a>`;
+    return `<a href="${escapa(url)}" target="_blank" rel="noopener" aria-label="${escapa(dice)}" title="${escapa(dice)}" data-compra><svg viewBox="0 0 24 24" aria-hidden="true">${icono}</svg></a>`;
   }).join('');
 }
 
