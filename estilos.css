@@ -81,7 +81,8 @@ nav a { padding-block: 12px; }
 #resultados { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 28px clamp(24px, 5vw, 80px); }
 #resultados:not(:empty) { margin-top: 24px; }
 #resultados h3 { margin: 0 0 8px; font-size: 16px; color: var(--medio); }
-#resultados > p, #resultados > .solo { grid-column: 1 / -1; }
+#resultados.junto { grid-template-columns: minmax(0, 1fr); }
+#resultados .resto { display: grid; gap: 28px; }
 #resultados a { display: flex; align-items: center; gap: 14px; min-height: 48px; border-top: 1px solid var(--linea); }
 #resultados .arts a { justify-content: space-between; font-size: 20px; }
 #resultados .arts span, #resultados .lanz span span { color: var(--medio); }

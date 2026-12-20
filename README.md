@@ -42,6 +42,6 @@ Reproductor de las páginas de lanzamiento: siempre Bandcamp, para que compren. 
 
 `google39c58cde831c22fc.html`: comprueba ante Google Search Console que la página es de NAAFI. No borrarlo.
 
-Buscador: la lupa de la barra busca en artistas y lanzamientos de `datos.js` (en `sitio.js`, "Buscador de la barra"). Lo nuevo aparece solo al agregar el disco.
+Buscador: la lupa de la barra busca en artistas, lanzamientos y productos de `datos.js` y en los programas de NTS (en `sitio.js`, "Buscador de la barra"). Lo nuevo aparece solo al agregar el disco.
 
 Newsletter: la caja de la página manda el correo y el idioma a la lista "Newsletter NAAFI" de Brevo (en `sitio.js`, "Newsletter"). Si se borra o se vuelve a hacer el formulario en Brevo, hay que cambiar la dirección `BREVO`.

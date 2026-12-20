@@ -79,7 +79,7 @@ function traduce() {
   $('sigue').setAttribute('aria-label', t('Siguiente', 'Next'));
   $('idioma').textContent = t('EN', 'ES');
   $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
-  $('busca-todo').placeholder = t('Busca un artista o lanzamiento', 'Search an artist or release');
+  $('busca-todo').placeholder = t('Artistas, discos, merch', 'Artists, records, merch');
   $('busca-todo').setAttribute('aria-label', $('busca-todo').placeholder);
   $('abre-buscador').setAttribute('aria-label', t('Buscar', 'Search'));
   $('tu-correo').placeholder = t('Tu correo', 'Your email');
@@ -404,31 +404,46 @@ document.addEventListener('click', e => {
 });
 
 /* ---------- Buscador de la barra ---------- */
-// El artista lleva a sus discos en el catálogo; el lanzamiento, a su página. Enter abre el primer resultado
-const RESULTADOS = { artistas: 6, discos: 12 };
+// El artista lleva a sus discos en el catálogo; el lanzamiento, a su página; el merch, a Bandcamp; los programas suenan. Enter abre el primero
+const RESULTADOS = { artistas: 6, discos: 9, productos: 6, tapes: 6 };
 const simple = s => sinAcentos(s).replace(/[^\p{L}\p{N} ]/gu, ''); // "naafi" encuentra N.A.A.F.I
 function ordena(lista, texto, campo) {
   // Primero lo que empieza con lo escrito, luego donde empieza una palabra, luego lo demás
   const lugar = x => { const s = simple(campo(x)); return s.startsWith(texto) ? 0 : s.includes(` ${texto}`) ? 1 : s.includes(texto) ? 2 : 3; };
   return lista.map(x => [lugar(x), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
 }
+const grupo = (clase, titulo, filas) => (filas.length ? `<div class="${clase}"><h3>${titulo}</h3><div>${filas.join('')}</div></div>` : '');
+const fila = (attrs, foto, titulo, detalle) =>
+  `<a ${attrs}><img src="${escapa(foto)}" width="64" height="64" alt=""><span><b>${escapa(titulo)}</b><span>${escapa(detalle)}</span></span></a>`;
 function pintaResultados() {
   const texto = simple($('busca-todo').value).trim();
   if (!texto) { $('resultados').innerHTML = ''; return; }
-  const arts = ordena(artistas.filter(([a]) => simple(a).includes(texto)), texto, x => x[0]).slice(0, RESULTADOS.artistas);
-  const todos = ordena(discos.filter(d => simple(`${d.titulo} ${d.artista}`).includes(texto)), texto, d => d.titulo);
-  const suyos = todos.slice(0, RESULTADOS.discos);
-  const solo = arts.length && suyos.length ? '' : ' solo';
-  $('resultados').innerHTML = (arts.length ? `<div class="arts${solo}"><h3>${t('Artistas', 'Artists')}</h3>${arts.map(([a, n]) =>
-    `<a href="?artista=${encodeURIComponent(a)}" data-artista="${escapa(a)}">${escapa(a)}<span>${n}</span></a>`).join('')}</div>` : '')
-    + (suyos.length ? `<div class="lanz${solo}"><h3>${t('Lanzamientos', 'Releases')}</h3><div>${suyos.map(d =>
-      `<a href="${d.multi ? `https://naafi.mx/${d.multi}/` : escapa(urlBandcamp(d.ruta))}"${d.multi ? '' : ' target="_blank" rel="noopener"'}><img src="${escapa(d.foto)}" width="64" height="64" alt=""><span><b>${escapa(d.titulo)}</b><span>${escapa(d.artista)}</span></span></a>`).join('')}</div></div>` : '')
+  const busca = (lista, donde, campo, tope) => ordena(lista.filter(x => simple(donde(x)).includes(texto)), texto, campo).slice(0, tope);
+  const arts = busca(artistas, x => x[0], x => x[0], RESULTADOS.artistas);
+  const lanz = busca(discos, d => `${d.titulo} ${d.artista}`, d => d.titulo, RESULTADOS.discos);
+  // Merch y ediciones físicas: también por tipo (playera, vinilo, CD, casete…), en los dos idiomas. Lo agotado va al final
+  const prods = busca(productos, p => `${p.titulo} ${p.artista || ''} ${(TIPOS[p.tipo] || [p.tipo || '']).join(' ')}`, p => p.titulo, productos.length)
+    .sort((x, y) => Boolean(y.precio) - Boolean(x.precio)).slice(0, RESULTADOS.productos);
+  const shows = busca(tapes, p => p.titulo, p => p.titulo, RESULTADOS.tapes);
+  const resto = grupo('lanz', t('Lanzamientos', 'Releases'), lanz.map(d =>
+    fila(d.multi ? `href="https://naafi.mx/${d.multi}/"` : `href="${escapa(urlBandcamp(d.ruta))}" target="_blank" rel="noopener"`, d.foto, d.titulo, d.artista)))
+    + grupo('lanz', t('Tienda', 'Shop'), prods.map(p =>
+      fila(destino({ url: urlBandcamp(p.ruta), compra: true }), p.foto, [p.artista, p.titulo].filter(Boolean).join(', '), describe(p))))
+    + grupo('lanz', 'CDMX Tapes', shows.map(p =>
+      fila(destino({ url: paginaNTS(p.ruta), suena: `data-tape="${escapa(p.ruta)}"` }), p.foto, p.titulo, fechaLarga(p.fecha))));
+  $('resultados').classList.toggle('junto', !arts.length || !resto);
+  $('resultados').innerHTML = grupo('arts', t('Artistas', 'Artists'), arts.map(([a, n]) =>
+    `<a href="?artista=${encodeURIComponent(a)}" data-artista="${escapa(a)}">${escapa(a)}<span>${n}</span></a>`))
+    + (resto && `<div class="resto">${resto}</div>`)
     || `<p>${t('Nada con esa búsqueda', 'No results')}</p>`;
 }
 function abreBuscador(abierto) {
   $('buscador').hidden = !abierto;
   $('abre-buscador').setAttribute('aria-expanded', abierto);
-  if (abierto) $('busca-todo').focus();
+  if (abierto) {
+    $('busca-todo').focus();
+    cargaTapes().then(bien => bien && pintaResultados()); // todos los programas de NTS, no solo los recientes
+  }
   else { $('busca-todo').value = ''; pintaResultados(); }
 }
 $('abre-buscador').onclick = () => abreBuscador($('buscador').hidden);
