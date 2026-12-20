@@ -230,6 +230,54 @@ window.Repro = (() => {
     ventana?.focus();
     return Boolean(ventana);
   }
+  // Spotify y Apple Music en computadora: intenta abrir la app; si en un momento la ventana no perdió el foco, no hay app y abre la web.
+  // Mientras, sale un botón para irse a la web a mano (si cancelan el permiso del navegador, por ejemplo).
+  // En celular no hace falta: el link normal abre la app. La app de Apple Music solo se intenta en Mac
+  const ESPERA_APP = 1500;
+  const enApp = url => {
+    const s = url.match(/^https:\/\/open\.spotify\.com\/(?:intl-[\w-]+\/)?(album|track|artist|playlist)\/(\w+)/);
+    if (s) return `spotify:${s[1]}:${s[2]}`;
+    return /^https:\/\/music\.apple\.com\//.test(url) && /Mac/.test(navigator.platform) ? url.replace(/^https/, 'music') : '';
+  };
+  let quitaApp = null;
+  function abreApp(url) {
+    const app = !matchMedia('(hover: none), (max-width: 900px)').matches && enApp(url);
+    if (!app) return false;
+    quitaApp?.();
+    const boton = document.createElement('a');
+    boton.id = 'a-la-web';
+    boton.href = url;
+    boton.target = '_blank';
+    boton.rel = 'noopener';
+    boton.textContent = t('¿No se abrió la app? Abrir en la web', "App didn't open? Open on the web");
+    const marco = document.createElement('iframe'); // en un marco aparte, para que un fallo no saque de la página
+    marco.hidden = true;
+    let salio = false;
+    const sale = () => { salio = true; };
+    addEventListener('blur', sale);
+    document.body.append(boton, marco);
+    marco.src = app;
+    const prueba = setTimeout(() => {
+      removeEventListener('blur', sale);
+      if (!salio && document.hasFocus() && !document.hidden && abreCompra(url)) quitaApp?.();
+    }, ESPERA_APP);
+    const adios = setTimeout(() => quitaApp?.(), 10000);
+    boton.onclick = e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.stopPropagation();
+      if (abreCompra(url)) e.preventDefault();
+      setTimeout(() => quitaApp?.());
+    };
+    quitaApp = () => {
+      clearTimeout(prueba);
+      clearTimeout(adios);
+      removeEventListener('blur', sale);
+      boton.remove();
+      marco.remove();
+      quitaApp = null;
+    };
+    return true;
+  }
   let relojAviso;
   function avisa(texto) {
     $('aviso').textContent = texto;
@@ -250,6 +298,8 @@ window.Repro = (() => {
     const c = e.target.closest('[data-comparte]');
     if (c) { comparte(c.dataset.comparte, c.dataset.titulo); return; }
     if (e.metaKey || e.ctrlKey || e.shiftKey) return; // quien quiere otra pestaña, la tiene
+    const conApp = e.target.closest('a[href^="https://open.spotify.com/"], a[href^="https://music.apple.com/"]');
+    if (conApp && abreApp(conApp.href)) { e.preventDefault(); return; }
     const x = e.target.closest('[data-disco], [data-compra]');
     if (!x) return;
     if (x.dataset.disco) { e.preventDefault(); tocaDisco(x.dataset.disco); }

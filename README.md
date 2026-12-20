@@ -47,3 +47,5 @@ Buscador: la lupa de la barra busca en artistas, lanzamientos y productos de `da
 Newsletter: la caja de la página manda el correo y el idioma a la lista "Newsletter NAAFI" de Brevo (en `sitio.js`, "Newsletter"). Si se borra o se vuelve a hacer el formulario en Brevo, hay que cambiar la dirección `BREVO`.
 
 Aviso de privacidad: al final de `index.html`, en español e inglés. Si cambia qué datos se piden o para qué (por ejemplo, la lista de DJs), hay que actualizarlo con su fecha. No lleva el domicilio completo, por decisión de Tomás.
+
+Spotify y Apple Music: en computadora el link intenta abrir la app y, si no hay, abre la web (en `reproductor.js`, `abreApp`). En celular el link normal ya abre la app.

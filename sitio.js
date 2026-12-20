@@ -472,7 +472,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('buscador').hidden) { abreBuscador(false); $('abre-buscador').focus(); }
 });
 document.addEventListener('pointerdown', e => {
-  if (!$('buscador').hidden && !e.target.closest('#buscador, #abre-buscador, #idioma, #reproductor')) abreBuscador(false);
+  if (!$('buscador').hidden && !e.target.closest('#buscador, #abre-buscador, #idioma, #reproductor, #a-la-web')) abreBuscador(false);
 });
 
 /* ---------- Newsletter ---------- */
