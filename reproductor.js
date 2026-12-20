@@ -226,7 +226,8 @@ window.Repro = (() => {
     const w = 1040;
     const h = Math.min(800, screen.availHeight - 60);
     ventana = open(url, '_blank', `popup,width=${w},height=${h},left=${Math.round(screenX + (outerWidth - w) / 2)},top=${Math.round(screenY + (outerHeight - h) / 2)}`);
-    if (ventana) { ventana.opener = null; ventana.focus(); }
+    // No se le quita el opener: sin él el navegador ya no deja cambiarle el link y se juntarían ventanas
+    ventana?.focus();
     return Boolean(ventana);
   }
   let relojAviso;
