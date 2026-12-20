@@ -68,6 +68,28 @@ nav { display: flex; gap: clamp(12px, 2.4vw, 32px); margin-left: auto; white-spa
 nav a { padding-block: 12px; }
 #idioma { width: 44px; min-height: 44px; padding: 0; border: 0; background: var(--tinta); color: var(--fondo); }
 
+/* Buscador: la lupa abre un panel debajo de la barra, con artistas y lanzamientos */
+#abre-buscador { display: grid; place-items: center; width: 44px; min-height: 44px; padding: 0; border: 0; margin-right: -10px; }
+#abre-buscador svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
+#abre-buscador[aria-expanded="true"] { margin-right: 0; background: var(--tinta); color: var(--fondo); }
+#buscador { position: absolute; inset: 100% 0 auto; max-height: calc(100dvh - 100%); overflow-y: auto; overscroll-behavior: contain; padding: 12px max(16px, 3vw) 32px; background: var(--fondo); border-bottom: 2px solid var(--tinta); }
+#buscador[hidden] { display: none; }
+#buscador form { margin: 0; }
+#busca-todo { display: block; width: 100%; padding: 8px 0 12px; border: 0; border-bottom: 3px solid currentColor; border-radius: 0; outline: 0; background: transparent; color: inherit; font: inherit; font-size: clamp(26px, 4vw, 48px); line-height: 1.1; letter-spacing: -.02em; appearance: none; }
+#busca-todo::-webkit-search-cancel-button { display: none; }
+#busca-todo::placeholder { color: var(--medio); opacity: 1; }
+#resultados { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 28px clamp(24px, 5vw, 80px); }
+#resultados:not(:empty) { margin-top: 24px; }
+#resultados h3 { margin: 0 0 8px; font-size: 16px; color: var(--medio); }
+#resultados > p, #resultados > .solo { grid-column: 1 / -1; }
+#resultados a { display: flex; align-items: center; gap: 14px; min-height: 48px; border-top: 1px solid var(--linea); }
+#resultados .arts a { justify-content: space-between; font-size: 20px; }
+#resultados .arts span, #resultados .lanz span span { color: var(--medio); }
+#resultados .lanz div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); column-gap: clamp(14px, 2vw, 32px); }
+#resultados .lanz a { padding-block: 10px; line-height: 1.25; }
+#resultados .lanz img { flex: none; width: 64px; height: 64px; object-fit: cover; }
+#resultados .lanz b, #resultados .lanz span { display: block; overflow-wrap: anywhere; }
+
 /* ---------- Círculos ---------- */
 #circulos-portada { padding-block: 8px clamp(10px, 1.4vw, 20px); }
 #circulos-portada svg { display: block; width: 100%; height: auto; fill: var(--tinta); }
@@ -223,6 +245,16 @@ nav a { padding-block: 12px; }
 }
 @keyframes gira { from { transform: rotate(-60deg); } to { transform: rotate(60deg); } }
 
+/* ---------- Newsletter ---------- */
+#newsletter { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(32px, 5vw, 80px); align-items: center; }
+#newsletter[hidden] { display: none; }
+#newsletter p { margin-top: 12px; font-size: clamp(18px, 1.7vw, 22px); }
+#newsletter form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+#newsletter input { min-height: 56px; padding: 0 22px; border: 2px solid currentColor; border-radius: 99px; background: transparent; color: inherit; font: inherit; font-size: 18px; }
+#newsletter input::placeholder { color: var(--medio); opacity: 1; }
+#newsletter form button { min-height: 56px; padding: 0 26px; background: var(--tinta); color: var(--fondo); border-color: var(--tinta); }
+#newsletter small { grid-column: 1 / -1; font-size: 15px; color: var(--medio); }
+
 /* ---------- Contacto ---------- */
 footer { border-top: 2px solid var(--tinta); }
 footer.seccion { padding-bottom: 28px; }
@@ -253,6 +285,9 @@ footer small { font-size: 14px; }
   .flecha:hover { background: var(--fondo); color: var(--tinta); }
   #nombres button:hover { border-color: var(--tinta); }
   .redes a:hover { opacity: .55; }
+  #abre-buscador[aria-expanded="false"]:hover { opacity: .55; }
+  #resultados a:hover { border-color: var(--tinta); }
+  #resultados a:hover b, #resultados .arts a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 
 /* ---------- Celular ---------- */
@@ -261,14 +296,16 @@ footer small { font-size: 14px; }
   #circulos-portada .mitad { display: block; }
 }
 @media (max-width: 760px) {
-  .acerca { grid-template-columns: minmax(0, 1fr); }
+  .acerca, #newsletter { grid-template-columns: minmax(0, 1fr); }
+  #resultados { grid-template-columns: minmax(0, 1fr); }
   nav .largo { display: none; } /* en celular el menú dice solo "Tapes" para que quepa todo */
 }
 @media (max-width: 560px) {
   html { scroll-padding-top: 104px; }
   header { flex-wrap: wrap; gap: 0 10px; padding-top: 8px; }
   nav { order: 1; font-size: clamp(13px, 3.9vw, 16px); width: 100%; justify-content: space-between; gap: 6px; margin: 0; white-space: nowrap; }
-  #idioma { margin-left: auto; }
+  #abre-buscador { margin-left: auto; }
+  #newsletter form { grid-template-columns: minmax(0, 1fr); }
   #destacado { grid-template: "pista pista pista" auto "antes puntos sigue" auto / auto minmax(0, 1fr) auto; row-gap: 16px; }
   #puntos { margin: 0; }
   .lamina { grid-template-columns: minmax(0, 1fr); align-content: start; }

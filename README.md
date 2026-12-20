@@ -41,3 +41,5 @@ Reproductor de las páginas de lanzamiento: siempre Bandcamp, para que compren. 
 `reproductor.js` y `reproductor.css`: la barra de abajo, compartir y el paso entre la página principal y los lanzamientos sin recargar, para que la música no se corte. Van en `index.html` y en todas las páginas de lanzamiento. Al cambiarlos, subir `?v=` en `index.html` y `VR` en `generador/index.html` (el mismo número en los dos) y volver a armar las páginas.
 
 `google39c58cde831c22fc.html`: comprueba ante Google Search Console que la página es de NAAFI. No borrarlo.
+
+Buscador: la lupa de la barra busca en artistas y lanzamientos de `datos.js` (en `sitio.js`, "Buscador de la barra"). Lo nuevo aparece solo al agregar el disco.

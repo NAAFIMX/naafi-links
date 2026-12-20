@@ -79,6 +79,12 @@ function traduce() {
   $('sigue').setAttribute('aria-label', t('Siguiente', 'Next'));
   $('idioma').textContent = t('EN', 'ES');
   $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
+  $('busca-todo').placeholder = t('Busca un artista o lanzamiento', 'Search an artist or release');
+  $('busca-todo').setAttribute('aria-label', $('busca-todo').placeholder);
+  $('abre-buscador').setAttribute('aria-label', t('Buscar', 'Search'));
+  $('tu-correo').placeholder = t('Tu correo', 'Your email');
+  $('tu-correo').setAttribute('aria-label', $('tu-correo').placeholder);
+  pintaResultados();
   pintaDetalles();
   pintaCatalogo();
   pintaTienda();
@@ -394,6 +400,50 @@ document.addEventListener('click', e => {
   e.preventDefault();
   muestra({ artista: x.dataset.artista });
   $('catalogo').scrollIntoView();
+});
+
+/* ---------- Buscador de la barra ---------- */
+// El artista lleva a sus discos en el catálogo; el lanzamiento, a su página. Enter abre el primer resultado
+const RESULTADOS = { artistas: 6, discos: 12 };
+const simple = s => sinAcentos(s).replace(/[^\p{L}\p{N} ]/gu, ''); // "naafi" encuentra N.A.A.F.I
+function ordena(lista, texto, campo) {
+  // Primero lo que empieza con lo escrito, luego donde empieza una palabra, luego lo demás
+  const lugar = x => { const s = simple(campo(x)); return s.startsWith(texto) ? 0 : s.includes(` ${texto}`) ? 1 : s.includes(texto) ? 2 : 3; };
+  return lista.map(x => [lugar(x), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+}
+function pintaResultados() {
+  const texto = simple($('busca-todo').value).trim();
+  if (!texto) { $('resultados').innerHTML = ''; return; }
+  const arts = ordena(artistas.filter(([a]) => simple(a).includes(texto)), texto, x => x[0]).slice(0, RESULTADOS.artistas);
+  const todos = ordena(discos.filter(d => simple(`${d.titulo} ${d.artista}`).includes(texto)), texto, d => d.titulo);
+  const suyos = todos.slice(0, RESULTADOS.discos);
+  const solo = arts.length && suyos.length ? '' : ' solo';
+  $('resultados').innerHTML = (arts.length ? `<div class="arts${solo}"><h3>${t('Artistas', 'Artists')}</h3>${arts.map(([a, n]) =>
+    `<a href="?artista=${encodeURIComponent(a)}" data-artista="${escapa(a)}">${escapa(a)}<span>${n}</span></a>`).join('')}</div>` : '')
+    + (suyos.length ? `<div class="lanz${solo}"><h3>${t('Lanzamientos', 'Releases')}</h3><div>${suyos.map(d =>
+      `<a href="${d.multi ? `https://naafi.mx/${d.multi}/` : escapa(urlBandcamp(d.ruta))}"${d.multi ? '' : ' target="_blank" rel="noopener"'}><img src="${escapa(d.foto)}" width="64" height="64" alt=""><span><b>${escapa(d.titulo)}</b><span>${escapa(d.artista)}</span></span></a>`).join('')}</div></div>` : '')
+    || `<p>${t('Nada con esa búsqueda', 'No results')}</p>`;
+}
+function abreBuscador(abierto) {
+  $('buscador').hidden = !abierto;
+  $('abre-buscador').setAttribute('aria-expanded', abierto);
+  if (abierto) $('busca-todo').focus();
+  else { $('busca-todo').value = ''; pintaResultados(); }
+}
+$('abre-buscador').onclick = () => abreBuscador($('buscador').hidden);
+$('busca-todo').oninput = pintaResultados;
+$('buscador').querySelector('form').onsubmit = e => {
+  e.preventDefault();
+  $('resultados').querySelector('a')?.click();
+};
+$('resultados').addEventListener('click', e => {
+  if (e.target.closest('a') && !(e.metaKey || e.ctrlKey || e.shiftKey)) setTimeout(() => abreBuscador(false));
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !$('buscador').hidden) { abreBuscador(false); $('abre-buscador').focus(); }
+});
+document.addEventListener('pointerdown', e => {
+  if (!$('buscador').hidden && !e.target.closest('#buscador, #abre-buscador, #idioma')) abreBuscador(false);
 });
 
 /* ---------- Logo y "Catálogo": regresan a la página como al entrar ---------- */

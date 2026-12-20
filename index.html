@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="stylesheet" href="estilos.css?v=25">
+  <link rel="stylesheet" href="estilos.css?v=26">
   <link rel="stylesheet" href="reproductor.css?v=4">
   <!-- Datos del sello para Google. No se ven en la página. -->
   <script type="application/ld+json">
@@ -79,7 +79,12 @@
     <a href="#acerca" data-en="About">Acerca de</a>
     <a href="#contacto" data-en="Contact">Contacto</a>
   </nav>
+  <button id="abre-buscador" aria-expanded="false" aria-controls="buscador"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
   <button id="idioma">EN</button>
+  <div id="buscador" hidden>
+    <form role="search"><input id="busca-todo" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></form>
+    <div id="resultados" aria-live="polite"></div>
+  </div>
 </header>
 
 <main>
@@ -169,6 +174,18 @@
     </div>
     <div class="sol"><svg viewBox="687.0 2.5 92 92" aria-hidden="true"><use href="#sello-8"/></svg></div>
   </section>
+
+  <section id="newsletter" class="seccion" hidden>
+    <div>
+      <h2>Newsletter</h2>
+      <p data-en="News, Music, Records, Merch and more">Noticias, Música, Discos, Merch y más</p>
+    </div>
+    <form id="forma-newsletter" novalidate>
+      <input id="tu-correo" type="email" name="EMAIL" autocomplete="email" inputmode="email" required>
+      <button data-en="Sign up">Apuntarme</button>
+      <small id="aviso-newsletter" role="status" data-en="You can leave anytime.">Te sales cuando quieras.</small>
+    </form>
+  </section>
 </main>
 
 <footer id="contacto" class="seccion">
@@ -201,8 +218,8 @@
   </div>
 </footer>
 
-<script src="datos.js?v=19"></script>
+<script src="datos.js?v=20"></script>
 <script src="reproductor.js?v=4"></script>
-<script src="sitio.js?v=23"></script>
+<script src="sitio.js?v=24"></script>
 </body>
 </html>
