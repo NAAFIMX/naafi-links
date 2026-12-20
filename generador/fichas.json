@@ -854,7 +854,28 @@
 "album=2249319731": {
 "f": "2026-07-07",
 "x": "",
-"c": [],
+"c": [
+[
+"Production & Mix",
+"BJF"
+],
+[
+"“Equinoxe” lyrics",
+"Clara! & BJF"
+],
+[
+"Mastering",
+"Imaabs at Modos Estudio"
+],
+[
+"Cover Art",
+"Unfurled by Noah Barker, 2026"
+],
+[
+"Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Equinoxe",
@@ -2491,7 +2512,7 @@
 ]
 },
 "track=103070299": {
-"f": "2023-09-06",
+"f": "2023-06-09",
 "x": "",
 "c": [],
 "l": [
@@ -4415,7 +4436,16 @@
 "album=4229544102": {
 "f": "2017-07-28",
 "x": "",
-"c": [],
+"c": [
+[
+"Producción",
+"Imaabs, Lao y Paul Marmota"
+],
+[
+"Arte",
+"Teng Teng"
+]
+],
 "l": [
 [
 "Tototo",
@@ -4563,7 +4593,7 @@
 ]
 },
 "album=3354721976": {
-"f": "2017-07-15",
+"f": "2016-08-05",
 "x": "",
 "c": [],
 "l": [
@@ -4578,9 +4608,22 @@
 ]
 },
 "album=3496116412": {
-"f": "2017-07-10",
+"f": "2014-10-20",
 "x": "",
-"c": [],
+"c": [
+[
+"Producción y mezcla",
+"Smurphy"
+],
+[
+"Master",
+"Matthewdavid"
+],
+[
+"Arte",
+"Natalia Ibáñez Lario × Yautepec"
+]
+],
 "l": [
 [
 "Geminiss",
@@ -4609,9 +4652,18 @@
 ]
 },
 "album=3879686254": {
-"f": "2017-07-10",
+"f": "2014-04-21",
 "x": "",
-"c": [],
+"c": [
+[
+"Arte",
+"Clifford Sage"
+],
+[
+"Mezcla",
+"Wasted Fates"
+]
+],
 "l": [
 [
 "Dimensión",
@@ -4640,9 +4692,26 @@
 ]
 },
 "album=1513659808": {
-"f": "2017-07-10",
+"f": "2015-04-27",
 "x": "",
-"c": [],
+"c": [
+[
+"Producción y mezcla",
+"Imaabs"
+],
+[
+"Master",
+"Jeremy Cox"
+],
+[
+"Arte",
+"Ramiro Chaves"
+],
+[
+"Láser 3D",
+"Top Show"
+]
+],
 "l": [
 [
 "Voy",
@@ -4667,9 +4736,26 @@
 ]
 },
 "album=3217097799": {
-"f": "2017-07-10",
+"f": "2016-11-16",
 "x": "",
-"c": [],
+"c": [
+[
+"Mezcla",
+"Imaabs"
+],
+[
+"Master",
+"Jeremy Cox"
+],
+[
+"Arte",
+"Mexican Jihad"
+],
+[
+"Foto",
+"Cuauhtémoc García"
+]
+],
 "l": [
 [
 "Extravío feat. Lía Nadja & Felicia Morales",
@@ -4686,7 +4772,7 @@
 ]
 },
 "album=2759995802": {
-"f": "2017-07-10",
+"f": "2015-12-11",
 "x": "",
 "c": [],
 "l": [
@@ -4701,9 +4787,26 @@
 ]
 },
 "album=2260178889": {
-"f": "2017-07-10",
+"f": "2014-12-08",
 "x": "",
-"c": [],
+"c": [
+[
+"Producción y mezcla",
+"OMAAR"
+],
+[
+"Master",
+"Fat Mastering"
+],
+[
+"Arte",
+"PJ Rountree y Mexican Jihad"
+],
+[
+"Leds",
+"Top Show"
+]
+],
 "l": [
 [
 "NO!",
@@ -4730,7 +4833,20 @@
 "album=1243381927": {
 "f": "2017-06-30",
 "x": "",
-"c": [],
+"c": [
+[
+"Arte",
+"Orly Anan"
+],
+[
+"Foto",
+"José Espínola"
+],
+[
+"Producción",
+"Brutal Inc"
+]
+],
 "l": [
 [
 "Eder",
@@ -4788,7 +4904,16 @@
 "album=3832246852": {
 "f": "2017-04-28",
 "x": "",
-"c": [],
+"c": [
+[
+"Arte",
+"Sangree – The Oracle (2016). Cortesía de los artistas y Galería Yautepec."
+],
+[
+"Master",
+"Jeremy Cox"
+]
+],
 "l": [
 [
 "Perfil",
@@ -4815,7 +4940,16 @@
 "album=2147229050": {
 "f": "2017-02-24",
 "x": "",
-"c": [],
+"c": [
+[
+"Arte",
+"Ídolo II – Tezontle Studio"
+],
+[
+"Master",
+"Jeremy Cox"
+]
+],
 "l": [
 [
 "Placas",
