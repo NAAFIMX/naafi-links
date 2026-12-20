@@ -191,6 +191,7 @@ nav a { padding-block: 12px; }
 /* ---------- Botón de play sobre las portadas ---------- */
 .caratula { display: block; position: relative; }
 .caratula .foto { object-fit: cover; }
+.derecha .foto, #resultados img.derecha { object-position: right; }
 .lamina .reproduce { padding: 24px 24px 18px 18px; }
 .lamina .boton-play { width: clamp(52px, 7vw, 80px); height: auto; }
 .lamina .compartir { margin: 14px 0 0 -10px; width: 44px; min-height: 44px; }

@@ -290,10 +290,12 @@ function cargaTapes() {
   return cargando;
 }
 
+// En las portadas de NTS hasta mediados de 2020 el objeto está a la derecha: el recorte cuadrado va de ese lado
+const ladoFoto = p => (p.fecha < '2020-06-15' && p.fecha !== '2020-03-06' ? 'derecha' : '');
 function ponTapes(id, lista) {
   $(id).innerHTML = lista.map(p => ficha({
     url: paginaNTS(p.ruta), foto: p.foto, titulo: p.titulo, detalle: fechaLarga(p.fecha), suena: `data-tape="${escapa(p.ruta)}"`,
-  })).join('');
+  }, ladoFoto(p))).join('');
   $(id).querySelectorAll('img').forEach(i => { i.onerror = () => { i.style.visibility = 'hidden'; }; });
   marcaSonando();
 }
@@ -405,32 +407,34 @@ document.addEventListener('click', e => {
 
 /* ---------- Buscador de la barra ---------- */
 // El artista lleva a sus discos en el catálogo; el lanzamiento, a su página; el merch, a Bandcamp; los programas suenan. Enter abre el primero
-const RESULTADOS = { artistas: 6, discos: 9, productos: 6, tapes: 6 };
+const RESULTADOS = { artistas: 6, discos: 18, productos: 9, tapes: 12 };
 const simple = s => sinAcentos(s).replace(/[^\p{L}\p{N} ]/gu, ''); // "naafi" encuentra N.A.A.F.I
-function ordena(lista, texto, campo) {
-  // Primero lo que empieza con lo escrito, luego donde empieza una palabra, luego lo demás
-  const lugar = x => { const s = simple(campo(x)); return s.startsWith(texto) ? 0 : s.includes(` ${texto}`) ? 1 : s.includes(texto) ? 2 : 3; };
-  return lista.map(x => [lugar(x), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+// Todo sale del más nuevo al más viejo. Si no caben todos, no se quedan fuera los que empiezan con lo escrito
+function recientes(lista, texto, campo, tope) {
+  if (lista.length <= tope) return lista;
+  const exactos = lista.filter(x => simple(campo(x)).startsWith(texto)).slice(0, tope);
+  const van = new Set([...exactos, ...lista.filter(x => !exactos.includes(x))].slice(0, tope));
+  return lista.filter(x => van.has(x));
 }
 const grupo = (clase, titulo, filas) => (filas.length ? `<div class="${clase}"><h3>${titulo}</h3><div>${filas.join('')}</div></div>` : '');
-const fila = (attrs, foto, titulo, detalle) =>
-  `<a ${attrs}><img src="${escapa(foto)}" width="64" height="64" alt=""><span><b>${escapa(titulo)}</b><span>${escapa(detalle)}</span></span></a>`;
+const fila = (attrs, foto, titulo, detalle, clase = '') =>
+  `<a ${attrs}><img class="${clase}" src="${escapa(foto)}" width="64" height="64" alt=""><span><b>${escapa(titulo)}</b><span>${escapa(detalle)}</span></span></a>`;
 function pintaResultados() {
   const texto = simple($('busca-todo').value).trim();
   if (!texto) { $('resultados').innerHTML = ''; return; }
-  const busca = (lista, donde, campo, tope) => ordena(lista.filter(x => simple(donde(x)).includes(texto)), texto, campo).slice(0, tope);
+  const busca = (lista, donde, campo, tope) => recientes(lista.filter(x => simple(donde(x)).includes(texto)), texto, campo, tope);
   const arts = busca(artistas, x => x[0], x => x[0], RESULTADOS.artistas);
   const lanz = busca(discos, d => `${d.titulo} ${d.artista}`, d => d.titulo, RESULTADOS.discos);
   // Merch y ediciones físicas: también por tipo (playera, vinilo, CD, casete…), en los dos idiomas. Lo agotado va al final
   const prods = busca(productos, p => `${p.titulo} ${p.artista || ''} ${(TIPOS[p.tipo] || [p.tipo || '']).join(' ')}`, p => p.titulo, productos.length)
     .sort((x, y) => Boolean(y.precio) - Boolean(x.precio)).slice(0, RESULTADOS.productos);
-  const shows = busca(tapes, p => p.titulo, p => p.titulo, RESULTADOS.tapes);
+  const shows = busca([...tapes].sort((x, y) => y.fecha.localeCompare(x.fecha)), p => p.titulo, () => '', RESULTADOS.tapes);
   const resto = grupo('lanz', t('Lanzamientos', 'Releases'), lanz.map(d =>
     fila(d.multi ? `href="https://naafi.mx/${d.multi}/"` : `href="${escapa(urlBandcamp(d.ruta))}" target="_blank" rel="noopener"`, d.foto, d.titulo, d.artista)))
     + grupo('lanz', t('Tienda', 'Shop'), prods.map(p =>
       fila(destino({ url: urlBandcamp(p.ruta), compra: true }), p.foto, [p.artista, p.titulo].filter(Boolean).join(', '), describe(p))))
     + grupo('lanz', 'CDMX Tapes', shows.map(p =>
-      fila(destino({ url: paginaNTS(p.ruta), suena: `data-tape="${escapa(p.ruta)}"` }), p.foto, p.titulo, fechaLarga(p.fecha))));
+      fila(destino({ url: paginaNTS(p.ruta), suena: `data-tape="${escapa(p.ruta)}"` }), p.foto, p.titulo, fechaLarga(p.fecha), ladoFoto(p))));
   $('resultados').classList.toggle('junto', !arts.length || !resto);
   $('resultados').innerHTML = grupo('arts', t('Artistas', 'Artists'), arts.map(([a, n]) =>
     `<a href="?artista=${encodeURIComponent(a)}" data-artista="${escapa(a)}">${escapa(a)}<span>${n}</span></a>`))
