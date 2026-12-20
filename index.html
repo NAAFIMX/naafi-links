@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="stylesheet" href="estilos.css?v=31">
+  <link rel="stylesheet" href="estilos.css?v=32">
   <link rel="stylesheet" href="reproductor.css?v=4">
   <!-- Datos del sello para Google. No se ven en la página. -->
   <script type="application/ld+json">
@@ -184,7 +184,7 @@
       <input id="tu-correo" type="email" name="EMAIL" autocomplete="email" inputmode="email" required>
       <input id="trampa" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
       <button data-en="Sign up">Apuntarme</button>
-      <small id="aviso-newsletter" role="status"></small>
+      <small><span id="aviso-newsletter" role="status"></span> <a href="#privacidad" data-en="Privacy notice">Aviso de privacidad</a></small>
     </form>
   </section>
 </main>
@@ -217,10 +217,24 @@
     <a class="firma" href="#inicio"><svg class="logo" viewBox="181.1 406.9 884.1 182.8" role="img" aria-label="NAAFI"><use href="#logo"/></svg></a>
     <small data-en="N.A.A.F.I Mexico City Since 2010">N.A.A.F.I Ciudad de México Desde 2010</small>
   </div>
+  <details id="privacidad">
+    <summary data-en="Privacy notice">Aviso de privacidad</summary>
+    <dl>
+      <div><dt data-en="Who looks after your data">Quién cuida tus datos</dt><dd data-en="[LEGAL NAME], known as NAAFI, based at [ADDRESS], Mexico City.">[NOMBRE LEGAL], conocida como NAAFI, con domicilio en [DIRECCIÓN], Ciudad de México.</dd></div>
+      <div><dt data-en="What data">Qué datos</dt><dd data-en="If you sign up here: your email and the language you view the site in. If you gave us your email on Bandcamp: also your name, country and number of purchases. We don't ask for sensitive data.">Si te apuntas aquí: tu correo y el idioma en que ves la página. Si nos dejaste tu correo en Bandcamp: también tu nombre, país y número de compras. No pedimos datos sensibles.</dd></div>
+      <div><dt data-en="What for">Para qué</dt><dd data-en="Only to send you the newsletter: news, music, records, merch and more, and to see whether the emails get opened. You give us permission for this when you sign up.">Solo para mandarte el newsletter: noticias, música, discos, merch y más, y para saber si los correos se abren. Para eso nos das tu permiso al apuntarte.</dd></div>
+      <div><dt data-en="Who with">Con quién</dt><dd data-en="Brevo stores the list and sends the emails for us. We don't sell your data or pass it on to anyone else.">Brevo guarda la lista y manda los correos por nosotros. No vendemos tus datos ni se los pasamos a nadie más.</dd></div>
+      <div><dt data-en="How to leave">Cómo salirte</dt><dd data-en="With the link at the end of every email, or by writing to info@naafi.mx.">Con el link al final de cada correo, o escribiendo a info@naafi.mx.</dd></div>
+      <div><dt data-en="Your rights">Tus derechos</dt><dd data-en="You can ask to see, correct or delete your data, or object to our using it. Write to info@naafi.mx from the email you signed up with and tell us what you need. We reply within 20 days at most.">Puedes pedir ver, corregir o borrar tus datos, u oponerte a que los usemos. Escribe a info@naafi.mx desde el correo con el que te apuntaste y dinos qué necesitas. Respondemos en 20 días como máximo.</dd></div>
+      <div><dt data-en="Visits and players">Visitas y reproductores</dt><dd data-en="We count visits with GoatCounter, without cookies. Your browser remembers the language you choose. The Bandcamp, SoundCloud and Mixcloud players belong to those companies and follow their own rules.">Contamos las visitas con GoatCounter, sin cookies. Tu navegador guarda el idioma que escoges. Los reproductores de Bandcamp, SoundCloud y Mixcloud son de esas empresas y siguen sus propias reglas.</dd></div>
+      <div><dt data-en="Changes">Cambios</dt><dd data-en="If this notice changes, we post it here. If what we use your data for changes, we email you and ask for your permission again.">Si este aviso cambia, lo publicamos aquí. Si cambia para qué usamos tus datos, te avisamos por correo y te pedimos permiso otra vez.</dd></div>
+    </dl>
+    <p data-en="Last updated: December 19, 2026">Última actualización: 19 de diciembre de 2026</p>
+  </details>
 </footer>
 
 <script src="datos.js?v=21"></script>
 <script src="reproductor.js?v=4"></script>
-<script src="sitio.js?v=29"></script>
+<script src="sitio.js?v=30"></script>
 </body>
 </html>

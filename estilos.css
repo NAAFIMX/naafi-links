@@ -278,6 +278,14 @@ footer.seccion { padding-bottom: 28px; }
 .firma { display: block; width: clamp(130px, 16vw, 200px); }
 footer small { font-size: 14px; }
 
+/* Aviso de privacidad, cerrado al final de la página */
+#privacidad { margin-top: 20px; font-size: 14px; }
+#privacidad summary { width: fit-content; padding-block: 12px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+#privacidad dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px clamp(24px, 4vw, 56px); margin: 12px 0 24px; font-size: 16px; }
+#privacidad dt { color: var(--medio); }
+#privacidad dd { margin: 4px 0 0; }
+#newsletter small a { text-decoration: underline; text-underline-offset: 3px; }
+
 /* ---------- Efectos al pasar el cursor (no en pantallas táctiles) ---------- */
 @media (hover: hover) {
   .lamina h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }

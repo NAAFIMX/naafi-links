@@ -507,6 +507,8 @@ $('forma-newsletter').onsubmit = async e => {
   } catch { avisaNewsletter('error'); }
 };
 
+document.querySelector('a[href="#privacidad"]').onclick = () => { $('privacidad').open = true; };
+
 /* ---------- Logo y "Catálogo": regresan a la página como al entrar ---------- */
 document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a => a.addEventListener('click', () => {
   irA(0);
