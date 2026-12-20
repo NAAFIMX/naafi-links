@@ -502,7 +502,7 @@ $('forma-newsletter').onsubmit = async e => {
   try {
     const r = await fetch(BREVO, { method: 'POST', body: datos });
     const bien = r.ok && (await r.json()).success;
-    if (bien) campo.value = '';
+    if (bien) { campo.value = ''; dispatchEvent(new Event('naafi-newsletter')); }
     avisaNewsletter(bien ? 'listo' : 'error');
   } catch { avisaNewsletter('error'); }
 };
