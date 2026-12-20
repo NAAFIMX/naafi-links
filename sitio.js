@@ -84,6 +84,7 @@ function traduce() {
   $('abre-buscador').setAttribute('aria-label', t('Buscar', 'Search'));
   $('tu-correo').placeholder = t('Tu correo', 'Your email');
   $('tu-correo').setAttribute('aria-label', $('tu-correo').placeholder);
+  avisaNewsletter();
   pintaResultados();
   pintaDetalles();
   pintaCatalogo();
@@ -445,6 +446,38 @@ document.addEventListener('keydown', e => {
 document.addEventListener('pointerdown', e => {
   if (!$('buscador').hidden && !e.target.closest('#buscador, #abre-buscador, #idioma')) abreBuscador(false);
 });
+
+/* ---------- Newsletter ---------- */
+// Guarda el correo y el idioma de la página en la lista "Newsletter NAAFI" de Brevo (formulario "Newsletter naafi.mx")
+const BREVO = 'https://462ad2f9.sibforms.com/serve/MUIFAB-1rTPZCFEuRdcLqXVyzfSaLOYcIcdjWEodfoobWdqUuuw5r-Xrinkribfoq8RwVnFrVelouj-yFr4zQeq4nhRVQsTOXBP-fmIMZnpf7XqSRl94KbBoNJcgxqp8SyGaG_CQHD0zdcSmYc-a-RLtO9SHDxEOqV0X1_0Pfstt-0IxVb0jj70S8z-9vUQ8spNhtIZj4YVb3vKRtg==?isAjax=1';
+const AVISOS = {
+  inicio: ['Te sales cuando quieras.', 'You can leave anytime.'],
+  falta: ['Revisa tu correo, algo no cuadra.', 'Check your email, something looks off.'],
+  enviando: ['Enviando…', 'Sending…'],
+  listo: ['Listo, ya estás en la lista.', "Done, you're on the list."],
+  error: ['No se pudo. Inténtalo otra vez.', "That didn't work. Try again."],
+};
+let avisoNewsletter = 'inicio';
+function avisaNewsletter(cual = avisoNewsletter) {
+  avisoNewsletter = cual;
+  $('aviso-newsletter').textContent = t(...AVISOS[cual]);
+}
+$('forma-newsletter').onsubmit = async e => {
+  e.preventDefault();
+  const campo = $('tu-correo');
+  campo.value = campo.value.trim();
+  if (!campo.checkValidity() || !/@[^@]+\.[^@.]+$/.test(campo.value)) { avisaNewsletter('falta'); campo.focus(); return; }
+  if ($('trampa').value || avisoNewsletter === 'enviando') return; // solo un robot llena la trampa
+  avisaNewsletter('enviando');
+  const datos = new FormData();
+  for (const [clave, valor] of [['EMAIL', campo.value], ['IDIOMA', t('es', 'en')], ['email_address_check', ''], ['locale', t('es', 'en')]]) datos.append(clave, valor);
+  try {
+    const r = await fetch(BREVO, { method: 'POST', body: datos });
+    const bien = r.ok && (await r.json()).success;
+    if (bien) campo.value = '';
+    avisaNewsletter(bien ? 'listo' : 'error');
+  } catch { avisaNewsletter('error'); }
+};
 
 /* ---------- Logo y "Catálogo": regresan a la página como al entrar ---------- */
 document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a => a.addEventListener('click', () => {

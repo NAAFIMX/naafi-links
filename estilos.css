@@ -69,9 +69,9 @@ nav a { padding-block: 12px; }
 #idioma { width: 44px; min-height: 44px; padding: 0; border: 0; background: var(--tinta); color: var(--fondo); }
 
 /* Buscador: la lupa abre un panel debajo de la barra, con artistas y lanzamientos */
-#abre-buscador { display: grid; place-items: center; width: 44px; min-height: 44px; padding: 0; border: 0; margin-right: -10px; }
+#abre-buscador { display: grid; place-items: center; width: 44px; min-height: 44px; padding: 0; border: 0; margin-right: -6px; }
 #abre-buscador svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; }
-#abre-buscador[aria-expanded="true"] { margin-right: 0; background: var(--tinta); color: var(--fondo); }
+#abre-buscador[aria-expanded="true"] { background: var(--tinta); color: var(--fondo); }
 #buscador { position: absolute; inset: 100% 0 auto; max-height: calc(100dvh - 100%); overflow-y: auto; overscroll-behavior: contain; padding: 12px max(16px, 3vw) 32px; background: var(--fondo); border-bottom: 2px solid var(--tinta); }
 #buscador[hidden] { display: none; }
 #buscador form { margin: 0; }
@@ -247,10 +247,9 @@ nav a { padding-block: 12px; }
 
 /* ---------- Newsletter ---------- */
 #newsletter { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(32px, 5vw, 80px); align-items: center; }
-#newsletter[hidden] { display: none; }
 #newsletter p { margin-top: 12px; font-size: clamp(18px, 1.7vw, 22px); }
 #newsletter form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
-#newsletter input { min-height: 56px; padding: 0 22px; border: 2px solid currentColor; border-radius: 99px; background: transparent; color: inherit; font: inherit; font-size: 18px; }
+#newsletter input:not([hidden]) { min-height: 56px; padding: 0 22px; border: 2px solid currentColor; border-radius: 99px; background: transparent; color: inherit; font: inherit; font-size: 18px; }
 #newsletter input::placeholder { color: var(--medio); opacity: 1; }
 #newsletter form button { min-height: 56px; padding: 0 26px; background: var(--tinta); color: var(--fondo); border-color: var(--tinta); }
 #newsletter small { grid-column: 1 / -1; font-size: 15px; color: var(--medio); }
