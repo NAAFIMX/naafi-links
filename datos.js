@@ -149,6 +149,7 @@ const DATOS = {
   "productos": [
     {"id": "1530510161", "titulo": "La Era del Juego de Pelota", "artista": "", "tipo": "pl", "precio": "$35 USD", "ruta": "naafi/merch/la-era-del-juego-de-pelota", "foto": "tienda/31.jpg"},
     {"id": "2554604038", "titulo": "Tribal 2014", "artista": "", "tipo": "c3", "precio": "$20 USD", "ruta": "naafi/album/tribal-2014", "foto": "tienda/01.jpg", "copias": 30},
+    {"id": "224021104", "titulo": "NAAFI RAFFLE '26 - 27", "artista": "", "tipo": "ri", "precio": "$10 USD", "ruta": "naafi/merch/naafi-raffle-26-27", "foto": "tienda/33.jpg"},
     {"id": "3229449686", "titulo": "Loss Index", "artista": "Imaabs & Other Islands", "tipo": "cd", "precio": "$12 USD", "ruta": "imaabs/album/loss-index", "foto": "tienda/02.jpg", "copias": 100},
     {"id": "boomkat-potpourri", "titulo": "Potpourri", "artista": "Debit", "tipo": "lp", "precio": "£25.49", "ruta": "yourdebit/album/potpourri", "venta": "https://boomkat.com/artists/debit/releases/ai29ukmg/potpourri", "lugar": "Boomkat", "foto": "tienda/32.jpg"},
     {"id": "1733252943", "titulo": "DJ KEYCHAIN", "artista": "", "tipo": "ll", "precio": null, "ruta": "naafi/merch/dj-keychain", "foto": "tienda/03.jpg"},
