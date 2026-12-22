@@ -47,6 +47,8 @@
   }));
   // Se apuntó al newsletter: lo avisa sitio.js
   addEventListener('naafi-newsletter', () => anota('newsletter', 'Se apuntó al newsletter'));
+  // Pidió la promo de DJs y prensa: lo avisa promo/index.html
+  addEventListener('naafi-promo', () => anota('promo', 'Pidió la promo de DJs y prensa'));
   // Tiempo con la página a la vista o con música; se suma entre páginas de la misma visita
   const METAS = [[30, '30 s'], [120, '2 min'], [300, '5 min'], [600, '10 min'], [1800, '30 min']];
   let segundos = 0;

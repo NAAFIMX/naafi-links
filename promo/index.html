@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<!-- Promo NAAFI: solicitud de DJs, prensa y radio. El formulario guarda todo en la lista "Solicitudes promo" de Brevo (formulario "Promo DJs y prensa naafi.mx"). Los aprobados se pasan a la lista "Promo DJs y prensa". -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promo NAAFI — DJs, prensa y radio</title>
+  <meta name="description" content="Para DJs, prensa y radio: recibe cada lanzamiento de NAAFI antes de su salida, con descarga.">
+  <link rel="canonical" href="https://naafi.mx/promo/">
+  <meta property="og:title" content="Promo NAAFI — DJs, prensa y radio">
+  <meta property="og:description" content="Recibe cada lanzamiento de NAAFI antes de su salida, con descarga.">
+  <meta property="og:url" content="https://naafi.mx/promo/">
+  <meta property="og:image" content="https://naafi.mx/logo-preview.png">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../estilos.css?v=33">
+  <style>
+    #promo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px clamp(32px, 6vw, 110px); align-items: start; }
+    #promo h1 { font-size: clamp(44px, 7vw, 92px); line-height: .95; letter-spacing: -.03em; }
+    #promo .entrada > p { margin-top: 20px; font-size: clamp(18px, 1.7vw, 22px); }
+    #promo .entrada ul { margin: 28px 0 0; padding: 0; list-style: none; border-top: 2px solid var(--tinta); }
+    #promo .entrada li { padding: 12px 0; border-bottom: 1px solid var(--linea); }
+    #promo .entrada li span, #promo .entrada .chico { color: var(--medio); }
+    #promo .entrada .chico { font-size: 15px; }
+    #forma-promo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 14px; }
+    #forma-promo .ancho { grid-column: 1 / -1; }
+    #forma-promo label:not(.acepto), #forma-promo legend { display: block; margin-bottom: 8px; padding: 0; font-size: 15px; color: var(--medio); }
+    #forma-promo label b, #forma-promo legend b { color: var(--tinta); }
+    #forma-promo input[type=text], #forma-promo input[type=email], #forma-promo input[type=url] { width: 100%; min-height: 54px; padding: 0 20px; border: 2px solid var(--tinta); border-radius: 99px; background: transparent; color: inherit; font: inherit; font-size: 17px; }
+    #forma-promo input::placeholder { color: var(--medio); opacity: 1; }
+    #forma-promo fieldset { margin: 0; padding: 0; border: 0; }
+    .opciones { display: flex; flex-wrap: wrap; gap: 8px; }
+    .opciones button { min-height: 44px; }
+    .links { display: grid; gap: 10px; }
+    .acepto { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; cursor: pointer; }
+    .acepto input { width: 24px; height: 24px; margin: 0; accent-color: var(--tinta); flex: none; }
+    #forma-promo .enviar { justify-self: start; min-height: 56px; padding: 0 30px; background: var(--tinta); color: var(--fondo); border-color: var(--tinta); font-size: 18px; }
+    #aviso-promo { font-size: 16px; }
+    #forma-promo small { color: var(--medio); font-size: 14px; }
+    #forma-promo small a { text-decoration: underline; text-underline-offset: 3px; }
+    #listo { padding: 28px 0; border-top: 2px solid var(--tinta); font-size: clamp(22px, 2.4vw, 30px); }
+    @media (max-width: 820px) {
+      #promo, #forma-promo { grid-template-columns: 1fr; }
+      header nav { order: 0; width: auto; margin-left: auto; gap: 18px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <a href="/"><svg class="logo" viewBox="181.1 406.9 884.1 182.8" role="img" aria-label="NAAFI"><path id="logo" fill="currentColor" d="M 181.1 454.6 L 238.5 454.6 L 238.5 470.7 L 239.0 470.7 C 245.1 462.4 264.1 451.0 292.6 451.0 C 325.3 451.0 350.0 465.7 350.0 501.8 L 350.0 584.4 L 290.7 584.4 L 290.7 517.2 C 290.7 500.8 281.9 493.7 267.9 493.7 C 252.3 493.7 240.4 503.0 240.4 524.6 L 240.4 584.4 L 181.1 584.4 Z M 181.1 454.6 M 508.5 525.3 C 498.6 527.4 481.7 528.8 460.6 530.7 C 449.7 531.7 444.5 535.2 444.5 543.5 C 444.5 552.6 451.8 558.3 466.5 558.3 C 486.5 558.3 508.5 553.3 508.5 531.0 Z M 390.3 494.0 C 393.9 476.2 401.3 465.2 416.0 458.4 C 430.5 451.7 452.0 449.3 483.4 449.3 C 543.9 449.3 567.8 462.9 567.8 501.5 L 567.8 564.2 C 567.8 574.2 570.5 580.1 573.3 584.4 L 512.6 584.4 C 511.4 580.6 510.7 576.3 510.4 571.6 C 497.1 583.9 477.0 589.6 445.4 589.6 C 405.5 589.6 380.4 578.9 380.4 545.7 C 380.4 522.0 397.2 506.8 441.1 504.9 L 491.2 502.5 C 503.1 501.8 507.1 498.9 507.1 491.8 C 507.1 483.3 496.4 479.2 479.6 479.2 C 466.0 479.2 452.5 481.4 449.7 494.0 Z M 390.3 494.0 M 725.9 525.3 C 715.9 527.4 699.1 528.8 677.9 530.7 C 667.0 531.7 661.8 535.2 661.8 543.5 C 661.8 552.6 669.2 558.3 683.9 558.3 C 703.8 558.3 725.9 553.3 725.9 531.0 Z M 607.7 494.0 C 611.3 476.2 618.6 465.2 633.3 458.4 C 647.8 451.7 669.4 449.3 700.7 449.3 C 761.2 449.3 785.2 462.9 785.2 501.5 L 785.2 564.2 C 785.2 574.2 787.8 580.1 790.7 584.4 L 729.9 584.4 C 728.7 580.6 728.0 576.3 727.8 571.6 C 714.5 583.9 694.3 589.6 662.8 589.6 C 622.9 589.6 597.7 578.9 597.7 545.7 C 597.7 522.0 614.6 506.8 658.5 504.9 L 708.6 502.5 C 720.4 501.8 724.5 498.9 724.5 491.8 C 724.5 483.3 713.8 479.2 696.9 479.2 C 683.4 479.2 669.9 481.4 667.0 494.0 Z M 607.7 494.0 M 839.5 491.6 L 812.0 491.6 L 812.0 454.6 L 839.5 454.6 L 839.5 440.8 C 839.5 417.1 853.5 407.6 892.0 407.6 C 903.4 407.6 918.6 407.8 930.9 409.0 L 930.9 440.3 L 913.1 440.3 C 902.2 440.3 898.9 443.6 898.9 450.8 L 898.9 454.6 L 930.9 454.6 L 930.9 491.6 L 898.9 491.6 L 898.9 584.4 L 839.5 584.4 Z M 839.5 491.6 M 979.1 521.6 L 1038.4 521.6 L 1038.4 584.4 L 979.1 584.4 Z M 979.1 521.6 M 962.9 428.2 L 994.4 441.2 L 993.0 406.8 L 1025.7 406.8 L 1024.3 441.2 L 1055.9 428.2 L 1065.1 458.6 L 1033.6 468.0 L 1054.7 494.4 L 1028.4 514.1 L 1009.4 486.1 L 990.4 514.1 L 964.0 494.4 L 985.2 468.0 L 953.6 458.6 Z M 962.9 428.2"/></svg></a>
+  <nav><a href="/" data-en="Home">Inicio</a><a href="/#newsletter">Newsletter</a></nav>
+  <button id="idioma" type="button">EN</button>
+</header>
+<main>
+  <section id="promo" class="seccion">
+    <div class="entrada">
+      <h1>Promo<br>NAAFI</h1>
+      <p data-en="For DJs, press and radio. Get every release before it comes out, with download.">Para DJs, prensa y radio. Recibe cada lanzamiento antes de su salida, con descarga.</p>
+      <ul>
+        <li><b data-en="New music before release day">Música nueva antes del día de salida</b> <span data-en="· private link to listen">· link privado para escuchar</span></li>
+        <li><b data-en="WAV and MP3 download">Descarga en WAV y MP3</b> <span data-en="· personal Bandcamp code">· código personal de Bandcamp</span></li>
+        <li><b data-en="Texts, photos and credits for press">Textos, fotos y créditos para prensa</b></li>
+      </ul>
+      <p class="chico" data-en="We review every request by hand. If you're in, you'll get a welcome email.">Revisamos cada solicitud a mano. Si te aceptamos, te llega un correo de bienvenida.</p>
+    </div>
+    <form id="forma-promo" novalidate>
+      <div><label for="p-nombre"><b data-en="Name">Nombre</b></label><input id="p-nombre" type="text" autocomplete="name" required></div>
+      <div><label for="p-alias"><b>Alias</b> <span data-en="· artist name">· nombre artístico</span></label><input id="p-alias" type="text"></div>
+      <div class="ancho"><label for="p-correo"><b data-en="Email">Correo</b></label><input id="p-correo" type="email" autocomplete="email" inputmode="email" required></div>
+      <fieldset class="ancho" id="p-tipo"><legend><b data-en="I am">Soy</b> <span data-en="· pick all that apply">· elige los que apliquen</span></legend>
+        <div class="opciones"><button type="button" data-v="DJ" aria-pressed="false">DJ</button><button type="button" data-v="Prensa" data-en="Press" aria-pressed="false">Prensa</button><button type="button" data-v="Radio" aria-pressed="false">Radio</button><button type="button" data-v="Playlists" aria-pressed="false">Playlists</button><button type="button" data-v="Sello" data-en="Label" aria-pressed="false">Sello</button><button type="button" data-v="Otro" data-en="Other" aria-pressed="false">Otro</button></div>
+      </fieldset>
+      <div class="ancho"><label for="p-medio"><b data-en="Outlet, show or club">Medio, programa o club</b></label><input id="p-medio" type="text"></div>
+      <div><label for="p-ciudad"><b data-en="City">Ciudad</b></label><input id="p-ciudad" type="text" autocomplete="address-level2"></div>
+      <div><label for="p-pais"><b data-en="Country">País</b></label><input id="p-pais" type="text" autocomplete="country-name"></div>
+      <div class="ancho links"><label for="p-link1"><b>Links</b> <span data-en="· SoundCloud, Resident Advisor, Instagram or your outlet">· SoundCloud, Resident Advisor, Instagram o tu medio</span></label>
+        <input id="p-link1" type="url" inputmode="url" placeholder="https://"><input id="p-link2" type="url" inputmode="url" placeholder="https://" aria-label="Link 2"></div>
+      <div class="ancho"><label for="p-generos"><span data-en="Genres you play or cover">Géneros que tocas o cubres</span></label><input id="p-generos" type="text"></div>
+      <fieldset class="ancho" id="p-idioma"><legend data-en="Email language">Idioma de los correos</legend>
+        <div class="opciones"><button type="button" data-v="es" aria-pressed="true">Español</button><button type="button" data-v="en" aria-pressed="false">English</button></div>
+      </fieldset>
+      <input id="p-trampa" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+      <label class="acepto ancho"><input id="p-acepto" type="checkbox"> <span data-en="I agree to receive NAAFI promo emails and not to share the music before its release date.">Acepto recibir los correos de promo de NAAFI y no compartir la música antes de su fecha de salida.</span></label>
+      <button class="enviar" data-en="Request access">Solicitar acceso</button>
+      <small class="ancho"><span id="aviso-promo" role="status"></span> <a href="/#privacidad" data-en="Privacy notice">Aviso de privacidad</a></small>
+    </form>
+  </section>
+</main>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const BREVO = 'https://462ad2f9.sibforms.com/serve/MUIFAHDDng8imzFWRtS26xuBmnJuKeUyimTMc9zSMdTvSX62GFxgFnXY3Np2WBWZqFUO6k2vhaDVbSOpx_Bvfc4LRnWgeSHB7YVWIJzYCQBWH6-RWjnbk0lMVq80haXPruMBRq_upcsu3uiucnFJd4crSfjo5OUO8l2hf2YHYVjx6QYKfp3-3tF1lZhSaOhuGnrFQTh3ev64xPaNog==?isAjax=1';
+  let ingles = !/^es/i.test(navigator.language || 'es');
+  try { const g = localStorage.getItem('naafi-idioma'); if (g) ingles = g === 'en'; } catch {}
+  const t = (es, en) => (ingles ? en : es);
+  const AVISOS = {
+    nada: ['', ''],
+    falta: ['Falta tu nombre, un correo válido o elegir qué eres.', 'Add your name, a valid email and what you do.'],
+    acepta: ['Marca la casilla para seguir.', 'Tick the box to continue.'],
+    enviando: ['Enviando…', 'Sending…'],
+    error: ['No se pudo. Inténtalo otra vez.', "That didn't work. Try again."],
+  };
+  let aviso = 'nada';
+  const avisa = (c = aviso) => { aviso = c; $('aviso-promo').textContent = t(...AVISOS[c]); };
+  function traduce() {
+    document.documentElement.lang = t('es', 'en');
+    document.querySelectorAll('[data-en]').forEach(e => { e.dataset.es ??= e.textContent; e.textContent = t(e.dataset.es, e.dataset.en); });
+    $('idioma').textContent = t('EN', 'ES');
+    $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
+    $('p-medio').placeholder = t('Ej. NTS, Mixmag, tu residencia', 'E.g. NTS, Mixmag, your residency');
+    $('p-generos').placeholder = t('Ej. club, tribal, bass, experimental', 'E.g. club, tribal, bass, experimental');
+    avisa();
+  }
+  $('idioma').onclick = () => {
+    ingles = !ingles;
+    try { localStorage.setItem('naafi-idioma', t('es', 'en')); } catch {}
+    traduce();
+  };
+  // "Soy": varios a la vez. Idioma de los correos: solo uno
+  $('p-tipo').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+  });
+  $('p-idioma').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    $('p-idioma').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  });
+  const valor = id => $(id).value.trim();
+  $('forma-promo').onsubmit = async e => {
+    e.preventDefault();
+    if (valor('p-trampa') || aviso === 'enviando') return; // solo un robot llena la trampa
+    const correo = valor('p-correo');
+    const tipos = [...$('p-tipo').querySelectorAll('[aria-pressed=true]')].map(b => b.dataset.v);
+    if (!valor('p-nombre') || !/^[^@\s]+@[^@\s]+\.[^@.\s]+$/.test(correo) || !tipos.length) { avisa('falta'); return; }
+    if (!$('p-acepto').checked) { avisa('acepta'); return; }
+    avisa('enviando');
+    const datos = new FormData();
+    const campos = {
+      EMAIL: correo, NOMBRE: valor('p-nombre'), ALIAS: valor('p-alias'), TIPO: tipos.join(', '),
+      MEDIO: valor('p-medio'), CIUDAD: valor('p-ciudad'), PAIS: valor('p-pais'),
+      LINKS: [valor('p-link1'), valor('p-link2')].filter(Boolean).join(' | '), GENEROS: valor('p-generos'),
+      IDIOMA: $('p-idioma').querySelector('[aria-pressed=true]').dataset.v, email_address_check: '', locale: t('es', 'en'),
+    };
+    for (const [k, v] of Object.entries(campos)) datos.append(k, v);
+    try {
+      const r = await fetch(BREVO, { method: 'POST', body: datos });
+      if (r.ok && (await r.json()).success) {
+        dispatchEvent(new Event('naafi-promo'));
+        const listo = document.createElement('p');
+        listo.id = 'listo';
+        listo.textContent = t('Listo, recibimos tu solicitud. Te escribimos cuando la revisemos.', "Done, we got your request. We'll write to you once we review it.");
+        $('forma-promo').replaceWith(listo);
+        return;
+      }
+      avisa('error');
+    } catch { avisa('error'); }
+  };
+  traduce();
+  { const s = document.createElement('script'); s.src = '/contador.js'; s.async = true; if (location.hostname === 'naafi.mx') document.head.append(s); }
+})();
+</script>
+</body>
+</html>
