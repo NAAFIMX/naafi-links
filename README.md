@@ -46,7 +46,7 @@ Buscador: la lupa de la barra busca en artistas, lanzamientos y productos de `da
 
 Newsletter: la caja de la página manda el correo y el idioma a la lista "Newsletter NAAFI" de Brevo (en `sitio.js`, "Newsletter"). Si se borra o se vuelve a hacer el formulario en Brevo, hay que cambiar la dirección `BREVO`.
 
-Promo de DJs y prensa: `/promo/` manda la solicitud (nombre, alias, correo, tipo, medio, ciudad, país, links, géneros, idioma) a la lista "Solicitudes promo" de Brevo, con el formulario "Promo DJs y prensa". Los aprobados se mueven a la lista "Promo DJs y prensa". El código de Bandcamp de cada persona va en el campo CODIGO. Los links a la promo están en la caja del Newsletter y en Contacto.
+Promo de DJs y prensa: `/promo/` manda la solicitud (nombre, alias, correo, tipo, medio, ciudad, país, links, géneros, idioma) a la lista "Solicitudes promo" de Brevo, con el formulario "Promo DJs y prensa". Los aprobados se mueven a "Promo DJs" (les llegan singles, EPs y álbumes) o a "Promo prensa y radio" (solo EPs y álbumes). El código de Bandcamp de cada persona va en el campo CODIGO. Los links a la promo están en la caja del Newsletter y en Contacto.
 
 Aviso de privacidad: al final de `index.html`, en español e inglés. Si cambia qué datos se piden o para qué (por ejemplo, la lista de DJs), hay que actualizarlo con su fecha. No lleva el domicilio completo, por decisión de Tomás.
 
