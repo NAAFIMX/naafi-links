@@ -25,13 +25,19 @@ def sello(i, lado):
 porRuta = {x['ruta']: x for x in W['discos']}
 porMulti = {x['multi']: x for x in W['discos'] if x.get('multi')}
 mil = lambda n: f'{n:,}'.replace(',', ' ')
-def barras(filas, tope=None, foto=False):
+def barras(filas, tope=None, foto=False, fmt=None):
+    fmt = fmt or mil
     if not filas: return '<p class="vacio">Sin datos este mes.</p>'
     m = tope or max(f[1] for f in filas)
     return '<div class="barras">' + ''.join(
         f'<div class="b{" f" if foto else ""}">' + (f'<img src="file://{R}/{f[3]}">' if foto else '') +
-        f'<div><div class="r"><span><b>{e(f[0])}</b>{"<i>"+e(f[2])+"</i>" if len(f) > 2 and f[2] else ""}</span><b>{mil(f[1])}</b></div><div class="l"><u style="width:{max(1.5, 100*f[1]/m):.1f}%"></u></div></div></div>' for f in filas) + '</div>'
+        f'<div><div class="r"><span><b>{e(f[0])}</b>{"<i>"+e(f[2])+"</i>" if len(f) > 2 and f[2] else ""}</span><b>{fmt(f[1])}</b></div><div class="l"><u style="width:{max(1.5, 100*f[1]/m):.1f}%"></u></div></div></div>' for f in filas) + '</div>'
 visitas = sum(p[2] for p in d['paginas'])
+# Origen, países y equipos en GoatCounter también cuentan la actividad (plays, clics), así que van en porcentaje
+def pct(filas):
+    t = sum(f[1] for f in filas) or 1
+    return [[f[0], round(100 * f[1] / t)] + list(f[2:]) for f in filas]
+mil_pct = lambda n: f'{n}%'
 discos, artistas = [], []
 for ruta, titulo, n in d['paginas']:
     a = re.match(r'/\?artista=(.+)', ruta)
@@ -80,7 +86,7 @@ h1 {{ font-size: 124px; line-height: .98; letter-spacing: -.03em; margin-top: 52
 </style><body>
 <section class="n">{LOGO}<h1>{e(d["mes"])}<br>{d["anio"]}</h1><div class="gran">{mil(visitas)}</div><p style="font-size:40px">visitas a naafi.mx</p><p class="m">{e(cambio)}. {e(d.get("nota", ""))}</p><div class="cal">{cel}</div></section>
 <section><h2>Lo más visto</h2>{barras(discos[:6], foto=True)}<h3>Artistas</h3>{barras(artistas[:3])}{pie(2)}</section>
-<section><h2>De dónde llegaron</h2>{barras(d["origen"][:5])}<div class="dos"><div><h3>Países</h3>{barras(d["paises"][:5])}</div><div><h3>Con qué entraron</h3>{barras([["Computadora", eq["computadora"]], ["Celular", eq["celular"]]], te)}</div></div>
+<section><h2>De dónde llegaron</h2>{barras(pct(d["origen"])[:5], 100, fmt=mil_pct)}<div class="dos"><div><h3>Países</h3>{barras(pct(d["paises"])[:5], 100, fmt=mil_pct)}</div><div><h3>Con qué entraron</h3>{barras(pct([["Computadora", eq["computadora"]], ["Celular", eq["celular"]]]), 100, fmt=mil_pct)}</div></div>
 <h2 style="margin-top:72px">Newsletter</h2><div class="dos"><div><div class="num">{mil(nl["nuevos"])}</div><p>{"se apuntó" if nl["nuevos"] == 1 else "se apuntaron"} en la página</p><p class="m">{tasa} de cada 100 visitas</p></div><div><div class="num">{mil(nl["total"])}</div><p>contactos en la lista</p></div></div>{pie(3)}</section>
 <section class="n">{etiqueta}<h2>Qué hicieron</h2><div class="dos"><div><div class="num">{mil(sum(p[2] for p in plays))}</div><p>plays</p></div><div><div class="num">{mil(sum(c[2] for c in compras))}</div><p>clics a comprar</p></div></div><h3>Lo más escuchado</h3>{barras([filaPlay(p) for p in plays[:3]], foto=True)}<div class="dos"><div><h3>Se fueron a</h3>{barras(sorted([[k, v] for k, v in clics.items()], key=lambda x: -x[1])[:4])}</div><div><h3>Se quedaron más de</h3>{barras([[t, tiempo[k]] for k, t in METAS if k in tiempo], max([visitas] + list(tiempo.values())) or 1)}</div></div>{pie(4)}</section>
 <section><h2>Qué haría ahora</h2><ol>{"".join(f"<li>{sello(i * 4 + 3, 150)}<span>{e(x)}</span></li>" for i, x in enumerate(d["ideas"]))}</ol>{pie(5)}</section></body></html>'''
