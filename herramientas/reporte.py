@@ -61,7 +61,7 @@ if d.get('antes'):
 else: cambio = 'Primer mes: todavía no hay con qué comparar'
 eq = d['equipos']; te = sum(eq.values()) or 1; nl = d['newsletter']
 tasa = f'{100 * nl["nuevos"] / visitas:.1f}'.replace('.0', '') if visitas else '0'
-etiqueta = '<div class="ej">Números de ejemplo: esto se empezó a contar el 20 de diciembre</div>' if d.get('ejemplo') else ''
+etiqueta = '<div class="ej">Números de ejemplo: esto se empezó a contar el 20 de diciembre</div>' if d.get('ejemplo') else (f'<div class="ej">{e(d["nota_actividad"])}</div>' if d.get('nota_actividad') else '')
 pie = lambda n: f'<footer>{LOGO}<span>{e(d["mes"])} {d["anio"]}</span><span>{n}</span></footer>'
 METAS = [('0030', '30 segundos'), ('0120', '2 minutos'), ('0300', '5 minutos'), ('0600', '10 minutos')]
 H = f'''<!doctype html><html lang="es"><meta charset="utf-8"><style>
