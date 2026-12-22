@@ -20,8 +20,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="stylesheet" href="estilos.css?v=33">
+  <link rel="stylesheet" href="estilos.css?v=34">
   <link rel="stylesheet" href="reproductor.css?v=7">
+  <link rel="stylesheet" href="promo.css?v=1">
   <!-- Datos del sello para Google. No se ven en la página. -->
   <script type="application/ld+json">
 {
@@ -77,6 +78,7 @@
     <a href="#tapes"><span class="largo">CDMX </span>Tapes</a>
     <a href="#artistas" data-en="Artists">Artistas</a>
     <a href="#acerca" data-en="About">Acerca de</a>
+    <a href="#newsletter">Newsletter</a>
     <a href="#contacto" data-en="Contact">Contacto</a>
   </nav>
   <button id="abre-buscador" aria-expanded="false" aria-controls="buscador"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
@@ -238,8 +240,46 @@
   </details>
 </footer>
 
+<dialog id="caja-promo" aria-labelledby="titulo-promo">
+  <button class="cierra" type="button" aria-label="Cerrar" data-en-label="Close">×</button>
+  <section id="promo" class="seccion">
+    <div class="entrada">
+      <h1 id="titulo-promo">Promo<br>NAAFI</h1>
+      <p data-en="For DJs, press and radio. Get every release before it comes out, with download.">Para DJs, prensa y radio. Recibe cada lanzamiento antes de su salida, con descarga.</p>
+      <ul>
+        <li><b data-en="New music before release day">Música nueva antes del día de salida</b> <span data-en="· private link to listen">· link privado para escuchar</span></li>
+        <li><b data-en="WAV and MP3 download">Descarga en WAV y MP3</b> <span data-en="· personal Bandcamp code">· código personal de Bandcamp</span></li>
+        <li><b data-en="Texts, photos and credits for press">Textos, fotos y créditos para prensa</b></li>
+      </ul>
+      <p class="chico" data-en="We review every request by hand. If you're in, you'll get a welcome email.">Revisamos cada solicitud a mano. Si te aceptamos, te llega un correo de bienvenida.</p>
+    </div>
+    <form id="forma-promo" novalidate>
+      <div><label for="p-nombre"><b data-en="Name">Nombre</b></label><input id="p-nombre" type="text" autocomplete="name" required></div>
+      <div><label for="p-alias"><b>Alias</b> <span data-en="· artist name">· nombre artístico</span></label><input id="p-alias" type="text"></div>
+      <div class="ancho"><label for="p-correo"><b data-en="Email">Correo</b></label><input id="p-correo" type="email" autocomplete="email" inputmode="email" required></div>
+      <fieldset class="ancho" id="p-tipo"><legend><b data-en="I am">Soy</b> <span data-en="· pick all that apply">· elige los que apliquen</span></legend>
+        <div class="opciones"><button type="button" data-v="DJ" aria-pressed="false">DJ</button><button type="button" data-v="Prensa" data-en="Press" aria-pressed="false">Prensa</button><button type="button" data-v="Radio" aria-pressed="false">Radio</button><button type="button" data-v="Playlists" aria-pressed="false">Playlists</button><button type="button" data-v="Otro" data-en="Other" aria-pressed="false">Otro</button></div>
+      </fieldset>
+      <div class="ancho"><label for="p-medio"><b data-en="Outlet, show or club">Medio, programa o club</b></label><input id="p-medio" type="text"></div>
+      <div><label for="p-ciudad"><b data-en="City">Ciudad</b></label><input id="p-ciudad" type="text" autocomplete="address-level2"></div>
+      <div><label for="p-pais"><b data-en="Country">País</b></label><input id="p-pais" type="text" autocomplete="country-name"></div>
+      <div class="ancho links"><label for="p-link1"><b>Links</b> <span data-en="· SoundCloud, Resident Advisor, Instagram or your outlet">· SoundCloud, Resident Advisor, Instagram o tu medio</span></label>
+        <input id="p-link1" type="url" inputmode="url" placeholder="https://"><input id="p-link2" type="url" inputmode="url" placeholder="https://" aria-label="Link 2"></div>
+      <div class="ancho"><label for="p-generos"><span data-en="Genres you play or cover">Géneros que tocas o cubres</span></label><input id="p-generos" type="text"></div>
+      <fieldset class="ancho" id="p-idioma"><legend data-en="Email language">Idioma de los correos</legend>
+        <div class="opciones"><button type="button" data-v="es" aria-pressed="true">Español</button><button type="button" data-v="en" aria-pressed="false">English</button></div>
+      </fieldset>
+      <input id="p-trampa" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+      <label class="acepto ancho"><input id="p-acepto" type="checkbox"> <span data-en="I agree to receive NAAFI promo emails and not to share the music before its release date.">Acepto recibir los correos de promo de NAAFI y no compartir la música antes de su fecha de salida.</span></label>
+      <button class="enviar" data-en="Request access">Solicitar acceso</button>
+      <small class="ancho"><span id="aviso-promo" role="status"></span> <a href="/#privacidad" data-en="Privacy notice">Aviso de privacidad</a></small>
+    </form>
+  </section>
+</dialog>
+
 <script src="datos.js?v=22"></script>
 <script src="reproductor.js?v=7"></script>
 <script src="sitio.js?v=32"></script>
+<script src="promo.js?v=1"></script>
 </body>
 </html>

@@ -15,37 +15,9 @@
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="../icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../icon.png">
-  <link rel="stylesheet" href="../estilos.css?v=33">
-  <style>
-    #promo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px clamp(32px, 6vw, 110px); align-items: start; }
-    #promo h1 { font-size: clamp(44px, 7vw, 92px); line-height: .95; letter-spacing: -.03em; }
-    #promo .entrada > p { margin-top: 20px; font-size: clamp(18px, 1.7vw, 22px); }
-    #promo .entrada ul { margin: 28px 0 0; padding: 0; list-style: none; border-top: 2px solid var(--tinta); }
-    #promo .entrada li { padding: 12px 0; border-bottom: 1px solid var(--linea); }
-    #promo .entrada li span, #promo .entrada .chico { color: var(--medio); }
-    #promo .entrada .chico { font-size: 15px; }
-    #forma-promo { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 14px; }
-    #forma-promo .ancho { grid-column: 1 / -1; }
-    #forma-promo label:not(.acepto), #forma-promo legend { display: block; margin-bottom: 8px; padding: 0; font-size: 15px; color: var(--medio); }
-    #forma-promo label b, #forma-promo legend b { color: var(--tinta); }
-    #forma-promo input[type=text], #forma-promo input[type=email], #forma-promo input[type=url] { width: 100%; min-height: 54px; padding: 0 20px; border: 2px solid var(--tinta); border-radius: 99px; background: transparent; color: inherit; font: inherit; font-size: 17px; }
-    #forma-promo input::placeholder { color: var(--medio); opacity: 1; }
-    #forma-promo fieldset { margin: 0; padding: 0; border: 0; }
-    .opciones { display: flex; flex-wrap: wrap; gap: 8px; }
-    .opciones button { min-height: 44px; }
-    .links { display: grid; gap: 10px; }
-    .acepto { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; cursor: pointer; }
-    .acepto input { width: 24px; height: 24px; margin: 0; accent-color: var(--tinta); flex: none; }
-    #forma-promo .enviar { justify-self: start; min-height: 56px; padding: 0 30px; background: var(--tinta); color: var(--fondo); border-color: var(--tinta); font-size: 18px; }
-    #aviso-promo { font-size: 16px; }
-    #forma-promo small { color: var(--medio); font-size: 14px; }
-    #forma-promo small a { text-decoration: underline; text-underline-offset: 3px; }
-    #listo { padding: 28px 0; border-top: 2px solid var(--tinta); font-size: clamp(22px, 2.4vw, 30px); }
-    @media (max-width: 820px) {
-      #promo, #forma-promo { grid-template-columns: 1fr; }
-      header nav { order: 0; width: auto; margin-left: auto; gap: 18px; font-size: 15px; }
-    }
-  </style>
+  <link rel="stylesheet" href="../estilos.css?v=34">
+  <link rel="stylesheet" href="../promo.css?v=1">
+  <style>@media (max-width: 820px) { header nav { order: 0; width: auto; margin-left: auto; gap: 18px; font-size: 15px; } }</style>
 </head>
 <body>
 <header>
@@ -90,76 +62,26 @@
 </main>
 <script>
 (() => {
-  const $ = id => document.getElementById(id);
-  const BREVO = 'https://462ad2f9.sibforms.com/serve/MUIFAHDDng8imzFWRtS26xuBmnJuKeUyimTMc9zSMdTvSX62GFxgFnXY3Np2WBWZqFUO6k2vhaDVbSOpx_Bvfc4LRnWgeSHB7YVWIJzYCQBWH6-RWjnbk0lMVq80haXPruMBRq_upcsu3uiucnFJd4crSfjo5OUO8l2hf2YHYVjx6QYKfp3-3tF1lZhSaOhuGnrFQTh3ev64xPaNog==?isAjax=1';
+  // Idioma: el que se escogió en naafi.mx; si no, el del teléfono o la computadora
   let ingles = !/^es/i.test(navigator.language || 'es');
   try { const g = localStorage.getItem('naafi-idioma'); if (g) ingles = g === 'en'; } catch {}
   const t = (es, en) => (ingles ? en : es);
-  const AVISOS = {
-    nada: ['', ''],
-    falta: ['Falta tu nombre, un correo válido o elegir qué eres.', 'Add your name, a valid email and what you do.'],
-    acepta: ['Marca la casilla para seguir.', 'Tick the box to continue.'],
-    enviando: ['Enviando…', 'Sending…'],
-    error: ['No se pudo. Inténtalo otra vez.', "That didn't work. Try again."],
-  };
-  let aviso = 'nada';
-  const avisa = (c = aviso) => { aviso = c; $('aviso-promo').textContent = t(...AVISOS[c]); };
-  function traduce() {
+  const traduce = () => {
     document.documentElement.lang = t('es', 'en');
     document.querySelectorAll('[data-en]').forEach(e => { e.dataset.es ??= e.textContent; e.textContent = t(e.dataset.es, e.dataset.en); });
-    $('idioma').textContent = t('EN', 'ES');
-    $('idioma').setAttribute('aria-label', t('View in English', 'Ver en español'));
-    $('p-medio').placeholder = t('Ej. NTS, Mixmag, tu residencia', 'E.g. NTS, Mixmag, your residency');
-    $('p-generos').placeholder = t('Ej. club, tribal, bass, experimental', 'E.g. club, tribal, bass, experimental');
-    avisa();
-  }
-  $('idioma').onclick = () => {
+    const b = document.getElementById('idioma');
+    b.textContent = t('EN', 'ES');
+    b.setAttribute('aria-label', t('View in English', 'Ver en español'));
+  };
+  document.getElementById('idioma').onclick = () => {
     ingles = !ingles;
     try { localStorage.setItem('naafi-idioma', t('es', 'en')); } catch {}
     traduce();
-  };
-  // "Soy": varios a la vez. Idioma de los correos: solo uno
-  $('p-tipo').addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
-  });
-  $('p-idioma').addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    $('p-idioma').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  });
-  const valor = id => $(id).value.trim();
-  $('forma-promo').onsubmit = async e => {
-    e.preventDefault();
-    if (valor('p-trampa') || aviso === 'enviando') return; // solo un robot llena la trampa
-    const correo = valor('p-correo');
-    const tipos = [...$('p-tipo').querySelectorAll('[aria-pressed=true]')].map(b => b.dataset.v);
-    if (!valor('p-nombre') || !/^[^@\s]+@[^@\s]+\.[^@.\s]+$/.test(correo) || !tipos.length) { avisa('falta'); return; }
-    if (!$('p-acepto').checked) { avisa('acepta'); return; }
-    avisa('enviando');
-    const datos = new FormData();
-    const campos = {
-      EMAIL: correo, NOMBRE: valor('p-nombre'), ALIAS: valor('p-alias'), TIPO: tipos.join(', '),
-      MEDIO: valor('p-medio'), CIUDAD: valor('p-ciudad'), PAIS: valor('p-pais'),
-      LINKS: [valor('p-link1'), valor('p-link2')].filter(Boolean).join(' | '), GENEROS: valor('p-generos'),
-      IDIOMA: $('p-idioma').querySelector('[aria-pressed=true]').dataset.v, email_address_check: '', locale: t('es', 'en'),
-    };
-    for (const [k, v] of Object.entries(campos)) datos.append(k, v);
-    try {
-      const r = await fetch(BREVO, { method: 'POST', body: datos });
-      if (r.ok && (await r.json()).success) {
-        dispatchEvent(new Event('naafi-promo'));
-        const listo = document.createElement('p');
-        listo.id = 'listo';
-        listo.textContent = t('Listo, recibimos tu solicitud. Te escribimos cuando la revisemos.', "Done, we got your request. We'll write to you once we review it.");
-        $('forma-promo').replaceWith(listo);
-        return;
-      }
-      avisa('error');
-    } catch { avisa('error'); }
   };
   traduce();
   { const s = document.createElement('script'); s.src = '/contador.js'; s.async = true; if (location.hostname === 'naafi.mx') document.head.append(s); }
 })();
 </script>
+<script src="../promo.js?v=1"></script>
 </body>
 </html>
