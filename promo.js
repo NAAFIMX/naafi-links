@@ -16,7 +16,7 @@
   let aviso = 'nada';
   const avisa = (c = aviso) => { aviso = c; if ($('aviso-promo')) $('aviso-promo').textContent = t(...AVISOS[c]); };
   const textos = () => {
-    $('p-medio').placeholder = t('Ej. NTS, Rinse FM, Berghain, Fold', 'E.g. NTS, Rinse FM, Berghain, Fold');
+    $('p-medio').placeholder = t('Ej. NTS, Rinse FM, Berghain, tu residencia', 'E.g. NTS, Rinse FM, Berghain, your residency');
     $('p-generos').placeholder = t('Ej. club, tribal, bass, experimental', 'E.g. club, tribal, bass, experimental');
     avisa();
   };
