@@ -198,7 +198,7 @@
     }
    ],
    "title": "Loss Index",
-   "upc": "",
+   "upc": "840200581080",
    "cover": "/loss-index/cover.jpg",
    "up": 1797539140035,
    "cw": 800,
@@ -483,7 +483,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/driving-force",
-   "upc": "",
+   "upc": "840200581240",
    "rows": [
     {
      "n": "Bandcamp",
@@ -619,7 +619,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/running-supa-cheeks-2",
-   "upc": "",
+   "upc": "840200582049",
    "rows": [
     {
      "n": "Bandcamp",
@@ -895,7 +895,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/placas",
-   "upc": "",
+   "upc": "8429006937486",
    "rows": [
     {
      "n": "Bandcamp",
@@ -964,7 +964,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/perfil",
-   "upc": "",
+   "upc": "8429006963591",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1102,7 +1102,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/la-devoracion",
-   "upc": "",
+   "upc": "8429006035144",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1171,7 +1171,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/no",
-   "upc": "",
+   "upc": "8429006047123",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1240,7 +1240,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/gtr",
-   "upc": "",
+   "upc": "8429006047116",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1309,7 +1309,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/extravio",
-   "upc": "",
+   "upc": "8429006047093",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1378,7 +1378,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/distancia",
-   "upc": "",
+   "upc": "8429006046423",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1447,7 +1447,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/catedral",
-   "upc": "",
+   "upc": "8429006047109",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1516,7 +1516,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/geminiss",
-   "upc": "",
+   "upc": "8429006047239",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1585,7 +1585,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/tra",
-   "upc": "",
+   "upc": "8429006047246",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1723,7 +1723,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/tototo",
-   "upc": "",
+   "upc": "8429006047062",
    "rows": [
     {
      "n": "Bandcamp",
@@ -1930,7 +1930,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/mundialero",
-   "upc": "",
+   "upc": "8429006215935",
    "rows": [
     {
      "n": "Bandcamp",
@@ -2265,7 +2265,8 @@
    "pl": "track=357709174",
    "up": 1797402497000,
    "cover": "/time-to-waste-ft-bclip/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "MXD781804600"
   },
   "solo": {
    "title": "Solo",
@@ -2334,7 +2335,8 @@
    "pl": "track=1269539325",
    "up": 1797402498000,
    "cover": "/solo/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "MXD781805411"
   },
   "turbio": {
    "title": "Turbio",
@@ -2344,7 +2346,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/turbio",
-   "upc": "",
+   "upc": "8429006381647",
    "rows": [
     {
      "n": "Bandcamp",
@@ -2472,7 +2474,8 @@
    "pl": "track=3343335777",
    "up": 1797402500000,
    "cover": "/fake-doi/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "MXD781902562"
   },
   "system": {
    "title": "SYSTEM",
@@ -2482,7 +2485,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/system",
-   "upc": "",
+   "upc": "8429006421060",
    "rows": [
     {
      "n": "Bandcamp",
@@ -2620,7 +2623,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/tierra-del-fuego",
-   "upc": "",
+   "upc": "8429006661961",
    "rows": [
     {
      "n": "Bandcamp",
@@ -2689,7 +2692,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/naafi-x",
-   "upc": "",
+   "upc": "8445162074858",
    "rows": [
     {
      "n": "Bandcamp",
@@ -2827,7 +2830,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/fiebre",
-   "upc": "",
+   "upc": "8445162209076",
    "rows": [
     {
      "n": "Bandcamp",
@@ -2965,7 +2968,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/drum-temple",
-   "upc": "",
+   "upc": "8445162336703",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3034,7 +3037,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/industrial-princess",
-   "upc": "",
+   "upc": "8445162391610",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3103,7 +3106,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/descifrar",
-   "upc": "",
+   "upc": "8445162427647",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3172,7 +3175,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/a-time-to-die",
-   "upc": "",
+   "upc": "8445162495790",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3241,7 +3244,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/suchitoto",
-   "upc": "",
+   "upc": "8445162528863",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3310,7 +3313,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/fauna",
-   "upc": "",
+   "upc": "8445162604185",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3379,7 +3382,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/desire-path",
-   "upc": "",
+   "upc": "8445162630535",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3448,7 +3451,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/stamina",
-   "upc": "",
+   "upc": "8445162675307",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3655,7 +3658,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/merdeka",
-   "upc": "",
+   "upc": "8445162702256",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3724,7 +3727,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/marcha",
-   "upc": "",
+   "upc": "840200514323",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3793,7 +3796,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/pesadillas-y-caramelos",
-   "upc": "",
+   "upc": "840200514316",
    "rows": [
     {
      "n": "Bandcamp",
@@ -3921,7 +3924,8 @@
    "pl": "track=3899014912",
    "up": 1797402522000,
    "cover": "/guacamaya/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2201913"
   },
   "si": {
    "title": "Si",
@@ -3931,7 +3935,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/si",
-   "upc": "",
+   "upc": "840200514637",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4000,7 +4004,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/el-fin-de-un-mundo-en-comun",
-   "upc": "",
+   "upc": "840200515467",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4128,7 +4132,8 @@
    "pl": "track=1253633941",
    "up": 1797402525000,
    "cover": "/ha-da-he-he/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2300417"
   },
   "sendero": {
    "title": "Sendero",
@@ -4138,7 +4143,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/sendero",
-   "upc": "",
+   "upc": "840200594226",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4266,7 +4271,8 @@
    "pl": "track=4233315456",
    "up": 1797402527000,
    "cover": "/formato-funky/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2300427"
   },
   "milpa": {
    "title": "Milpa",
@@ -4276,7 +4282,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/milpa",
-   "upc": "",
+   "upc": "840200594455",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4345,7 +4351,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/costa-brava",
-   "upc": "",
+   "upc": "840200594417",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4473,7 +4479,8 @@
    "pl": "track=2706171913",
    "up": 1797402530000,
    "cover": "/sinais/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2300655"
   },
   "tinker": {
    "title": "Tinker",
@@ -4483,7 +4490,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/tinker",
-   "upc": "",
+   "upc": "840200594714",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4552,7 +4559,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/desgarradura",
-   "upc": "",
+   "upc": "840200596329",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4749,7 +4756,8 @@
    "pl": "track=103070299",
    "up": 1797402534000,
    "cover": "/nanaras/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2301183"
   },
   "freseo": {
    "title": "FRESEO",
@@ -4818,7 +4826,8 @@
    "pl": "track=1682397327",
    "up": 1797402535000,
    "cover": "/freseo/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2301772"
   },
   "sobrio": {
    "title": "Sobrio",
@@ -4828,7 +4837,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/sobrio",
-   "upc": "",
+   "upc": "840200598651",
    "rows": [
     {
      "n": "Bandcamp",
@@ -4956,7 +4965,8 @@
    "pl": "track=2856433247",
    "up": 1797402537000,
    "cover": "/santo-tambor/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2302065"
   },
   "naafi-zip": {
    "title": "NAAFI.zip",
@@ -5094,7 +5104,8 @@
    "pl": "track=1671459219",
    "up": 1797402539000,
    "cover": "/badda-sinais-vip/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2302205"
   },
   "chapultepec": {
    "title": "Chapultepec",
@@ -5104,7 +5115,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/chapultepec",
-   "upc": "",
+   "upc": "840200585514",
    "rows": [
     {
      "n": "Bandcamp",
@@ -5232,7 +5243,8 @@
    "pl": "track=2358162771",
    "up": 1797402541000,
    "cover": "/sinais-the-glitch-mob-remix/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2400416"
   },
   "sinais-remixes": {
    "title": "Sinais Remixes",
@@ -5242,7 +5254,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/sinais-remixes",
-   "upc": "",
+   "upc": "840200585699",
    "rows": [
     {
      "n": "Bandcamp",
@@ -5370,7 +5382,8 @@
    "pl": "track=3443601287",
    "up": 1797402543000,
    "cover": "/buzzbuzz/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2400649"
   },
   "surge": {
    "title": "Surge",
@@ -5380,7 +5393,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/surge",
-   "upc": "",
+   "upc": "840200599375",
    "rows": [
     {
      "n": "Bandcamp",
@@ -5508,7 +5521,8 @@
    "pl": "track=555026974",
    "up": 1797402545000,
    "cover": "/tehuacan/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2400641"
   },
   "elixyr": {
    "title": "Elixyr",
@@ -5518,7 +5532,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/elixyr",
-   "upc": "",
+   "upc": "840200586054",
    "rows": [
     {
      "n": "Bandcamp",
@@ -5646,7 +5660,8 @@
    "pl": "track=768419872",
    "up": 1797402547000,
    "cover": "/ceiba/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2401227"
   },
   "badddmannn": {
    "title": "BADDDMANNN",
@@ -5715,7 +5730,8 @@
    "pl": "track=2885658306",
    "up": 1797402549000,
    "cover": "/badddmannn/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2401689"
   },
   "fragments": {
    "title": "Fragments",
@@ -5725,7 +5741,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/fragments",
-   "upc": "",
+   "upc": "840200588539",
    "rows": [
     {
      "n": "Bandcamp",
@@ -5794,7 +5810,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/el-infierno",
-   "upc": "",
+   "upc": "840200589062",
    "rows": [
     {
      "n": "Bandcamp",
@@ -5863,7 +5879,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/balkan-prince-chronicles-vol-2",
-   "upc": "",
+   "upc": "840200591188",
    "rows": [
     {
      "n": "Bandcamp",
@@ -5991,7 +6007,8 @@
    "pl": "track=3955483165",
    "up": 1797402553000,
    "cover": "/furia-bajio/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2500846"
   },
   "zozobra": {
    "title": "Zozobra",
@@ -6001,7 +6018,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/zozobra",
-   "upc": "",
+   "upc": "840200591386",
    "rows": [
     {
      "n": "Bandcamp",
@@ -6129,7 +6146,8 @@
    "pl": "track=1705258936",
    "up": 1797402555000,
    "cover": "/criminala-nekiuchek/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2501269"
   },
   "gashadokuro": {
    "title": "Gashadokuro",
@@ -6198,7 +6216,8 @@
    "pl": "track=632119041",
    "up": 1797402557000,
    "cover": "/gashadokuro/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2501163"
   },
   "chama": {
    "title": "CHAMA",
@@ -6208,7 +6227,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/chama",
-   "upc": "",
+   "upc": "840200591393",
    "rows": [
     {
      "n": "Bandcamp",
@@ -6277,7 +6296,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/senssorial",
-   "upc": "",
+   "upc": "840200591997",
    "rows": [
     {
      "n": "Bandcamp",
@@ -6405,7 +6424,8 @@
    "pl": "track=13106864",
    "up": 1797402560000,
    "cover": "/memory-index-3035/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2501232"
   },
   "sin-afuera": {
    "title": "Sin Afuera",
@@ -6415,7 +6435,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/sin-afuera",
-   "upc": "",
+   "upc": "840200592673",
    "rows": [
     {
      "n": "Bandcamp",
@@ -6543,7 +6563,8 @@
    "pl": "track=1876457862",
    "up": 1797402562000,
    "cover": "/luxuria/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2510006"
   },
   "laser-donker": {
    "title": "Laser Donker",
@@ -6612,7 +6633,8 @@
    "pl": "track=1582762796",
    "up": 1797402563000,
    "cover": "/laser-donker/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2510027"
   },
   "supe": {
    "title": "SUPE",
@@ -6622,7 +6644,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/supe",
-   "upc": "",
+   "upc": "840200593144",
    "rows": [
     {
      "n": "Bandcamp",
@@ -6750,7 +6772,8 @@
    "pl": "track=2469938621",
    "up": 1797402565000,
    "cover": "/negdedunn-mizik-pou-la-klib/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2510129"
   },
   "kaosmetrik": {
    "title": "Kaosmetrik",
@@ -6760,7 +6783,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/kaosmetrik",
-   "upc": "",
+   "upc": "840200593236",
    "rows": [
     {
      "n": "Bandcamp",
@@ -6829,7 +6852,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/hotwire",
-   "upc": "",
+   "upc": "840200573795",
    "rows": [
     {
      "n": "Bandcamp",
@@ -6957,7 +6980,8 @@
    "pl": "track=3099231321",
    "up": 1797402568000,
    "cover": "/na-pista/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2510501"
   },
   "ce-eh": {
    "title": "Ce Eh",
@@ -6967,7 +6991,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/ce-eh",
-   "upc": "",
+   "upc": "840200573832",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7095,7 +7119,8 @@
    "pl": "track=3599208776",
    "up": 1797402570000,
    "cover": "/en-el-fondo-hay-asiento/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2510715"
   },
   "abismo": {
    "title": "Abismo",
@@ -7164,7 +7189,8 @@
    "pl": "track=2567123104",
    "up": 1797402571000,
    "cover": "/abismo/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2510711"
   },
   "rituales": {
    "title": "Rituales",
@@ -7174,7 +7200,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/rituales",
-   "upc": "",
+   "upc": "840200574693",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7312,7 +7338,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/tribal-2025",
-   "upc": "",
+   "upc": "840200574853",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7381,7 +7407,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/vai-dj-forty",
-   "upc": "",
+   "upc": "840200575621",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7509,17 +7535,18 @@
    "pl": "track=1245115220",
    "up": 1797402576000,
    "cover": "/camomila/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2600463"
   },
   "lotus-chasm-tanaka": {
    "title": "Lotus Chasm & Tanaka",
    "artists": "Sonia Calico & WRACK",
-   "cat": "NF103",
+   "cat": "NF103A",
    "date": "2026-02-24",
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/lotus-chasm-tanaka",
-   "upc": "",
+   "upc": "840200576338",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7588,7 +7615,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/mechabatuca",
-   "upc": "",
+   "upc": "840200576574",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7657,7 +7684,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/soraya",
-   "upc": "",
+   "upc": "840200576758",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7785,7 +7812,8 @@
    "pl": "track=2908523440",
    "up": 1797402580000,
    "cover": "/tabano/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2600689"
   },
   "tvnkvntvn": {
    "title": "TVNKVNTVN",
@@ -7795,7 +7823,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/tvnkvntvn",
-   "upc": "",
+   "upc": "840200577236",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7864,7 +7892,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/kunuku",
-   "upc": "",
+   "upc": "840200578554",
    "rows": [
     {
      "n": "Bandcamp",
@@ -7933,7 +7961,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/potpourri",
-   "upc": "",
+   "upc": "840200576925",
    "rows": [
     {
      "n": "Bandcamp",
@@ -8002,7 +8030,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/epic-ella-quiere-party",
-   "upc": "",
+   "upc": "840200578646",
    "rows": [
     {
      "n": "Bandcamp",
@@ -8071,7 +8099,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/visions",
-   "upc": "",
+   "upc": "840200578875",
    "rows": [
     {
      "n": "Bandcamp",
@@ -8199,7 +8227,8 @@
    "pl": "track=2783842948",
    "up": 1797402586000,
    "cover": "/sclera/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2601314"
   },
   "se-lo-wa-meter": {
    "title": "SE LO WA METER",
@@ -8268,7 +8297,8 @@
    "pl": "track=3611534103",
    "up": 1797402587000,
    "cover": "/se-lo-wa-meter/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2601440"
   },
   "ravengue": {
    "title": "Ravengue",
@@ -8278,7 +8308,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/ravengue",
-   "upc": "",
+   "upc": "840200579643",
    "rows": [
     {
      "n": "Bandcamp",
@@ -8347,7 +8377,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/veneno",
-   "upc": "",
+   "upc": "840200580007",
    "rows": [
     {
      "n": "Bandcamp",
@@ -8416,7 +8446,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/nxe-2",
-   "upc": "",
+   "upc": "840200580380",
    "rows": [
     {
      "n": "Bandcamp",
@@ -8544,7 +8574,8 @@
    "pl": "track=949891196",
    "up": 1797402592000,
    "cover": "/se-pico/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2601792"
   },
   "insurgencia": {
    "title": "Insurgencia",
@@ -8554,7 +8585,7 @@
    "city": "CDMX",
    "lang": "en",
    "page": "https://naafi.mx/insurgencia",
-   "upc": "",
+   "upc": "840200580809",
    "rows": [
     {
      "n": "Bandcamp",
@@ -8682,7 +8713,8 @@
    "pl": "track=3999263911",
    "up": 1797402594000,
    "cover": "/cascabel/cover.jpg",
-   "cw": 400
+   "cw": 400,
+   "isrc": "USYBL2601950"
   },
   "tribal-2014": {
    "title": "Tribal 2014",
