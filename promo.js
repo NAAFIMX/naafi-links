@@ -33,6 +33,16 @@
   idiomaCorreos(t('es', 'en'));
 
   const valor = id => $(id).value.trim();
+  // Brevo no acepta textos de más de ~250 caracteres: a los links les quita lo de rastreo (utm, si, igsh…) y todo se corta a 250
+  const limpiaLink = l => {
+    try {
+      const u = new URL(/^https?:\/\//i.test(l) ? l : 'https://' + l);
+      [...u.searchParams.keys()].filter(k => /^(utm_|si$|igsh|igshid|fbclid|ref|ref_src|feature|share)/i.test(k)).forEach(k => u.searchParams.delete(k));
+      u.hash = '';
+      return u.toString().replace(/\?$/, '');
+    } catch { return l; }
+  };
+  const corta = v => (v.length > 250 ? v.slice(0, 250) : v);
   forma.onsubmit = async e => {
     e.preventDefault();
     if (valor('p-trampa') || aviso === 'enviando') return; // solo un robot llena la trampa
@@ -44,11 +54,11 @@
     const campos = {
       EMAIL: correo, NOMBRE: valor('p-nombre'), ALIAS: valor('p-alias'), TIPO: tipos.join(', '),
       MEDIO: valor('p-medio'), CIUDAD: valor('p-ciudad'), PAIS: valor('p-pais'),
-      LINKS: [valor('p-link1'), valor('p-link2')].filter(Boolean).join(' | '), GENEROS: valor('p-generos'),
+      LINKS: [valor('p-link1'), valor('p-link2')].filter(Boolean).map(limpiaLink).join(' | '), GENEROS: valor('p-generos'),
       IDIOMA: $('p-idioma').querySelector('[aria-pressed=true]').dataset.v, email_address_check: '', locale: t('es', 'en'),
     };
     const datos = new FormData();
-    for (const [k, v] of Object.entries(campos)) datos.append(k, v);
+    for (const [k, v] of Object.entries(campos)) datos.append(k, corta(v));
     try {
       const r = await fetch(BREVO, { method: 'POST', body: datos });
       if (r.ok && (await r.json()).success) {
