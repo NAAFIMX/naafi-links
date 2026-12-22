@@ -3,7 +3,7 @@
   "6227ce40-2707-4ea0-82a6-b6aee1a9e66c": {
    "artists": "V/A",
    "at": 1797409912626,
-   "cat": "",
+   "cat": "NFP07",
    "city": "CDMX",
    "date": "2026-09-04",
    "lang": "en",
@@ -139,7 +139,7 @@
   "dbc4d1ff-b24a-4d3e-a2a3-cae0c7c35d3d": {
    "artists": "Imaabs & Other Islands",
    "at": 1797409369584,
-   "cat": "",
+   "cat": "NF123",
    "city": "CDMX",
    "date": "",
    "lang": "en",
@@ -410,7 +410,7 @@
   "a95c5b52-c29b-426b-b058-4ba1f06e9a03": {
    "title": "PIRATA",
    "artists": "V/A",
-   "cat": "",
+   "cat": "NFP01",
    "date": "2014-07-01",
    "city": "CDMX",
    "lang": "en",
@@ -752,7 +752,7 @@
   "pirata-2": {
    "title": "PIRATA 2",
    "artists": "V/A",
-   "cat": "",
+   "cat": "NFP02",
    "date": "2015-07-28",
    "city": "CDMX",
    "lang": "en",
@@ -821,7 +821,7 @@
   "pirata-3": {
    "title": "PIRATA 3",
    "artists": "V/A",
-   "cat": "",
+   "cat": "NFP03",
    "date": "2016-07-20",
    "city": "CDMX",
    "lang": "en",
@@ -1649,7 +1649,7 @@
   "pirata-4": {
    "title": "PIRATA 4",
    "artists": "V/A",
-   "cat": "",
+   "cat": "NFP04",
    "date": "2017-07-24",
    "city": "CDMX",
    "lang": "en",
@@ -3512,7 +3512,7 @@
   "pirata-5": {
    "title": "PIRATA 5",
    "artists": "V/A",
-   "cat": "",
+   "cat": "NFP05",
    "date": "2022-06-20",
    "city": "CDMX",
    "lang": "en",
@@ -3581,7 +3581,7 @@
   "vestigio": {
    "title": "Vestigio",
    "artists": "El Irreal Veintiuno",
-   "cat": "",
+   "cat": "NF048",
    "date": "2022-07-29",
    "city": "CDMX",
    "lang": "en",
@@ -6203,7 +6203,7 @@
   "chama": {
    "title": "CHAMA",
    "artists": "TRA FO",
-   "cat": "",
+   "cat": "NF084",
    "date": "2025-06-06",
    "city": "CDMX",
    "lang": "en",
@@ -8273,7 +8273,7 @@
   "ravengue": {
    "title": "Ravengue",
    "artists": "Keynoise",
-   "cat": "",
+   "cat": "NF114",
    "date": "2026-08-18",
    "city": "CDMX",
    "lang": "en",

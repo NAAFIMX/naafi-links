@@ -86,8 +86,21 @@
 },
 "album=2913591404": {
 "f": "2026-12-15",
-"x": "",
-"c": [],
+"x": "UK funky y grime juntos en dos bombas para la pista, del Edomex para el mundo.",
+"c": [
+[
+"Production and Mix",
+"Omaar"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Art",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Running",
@@ -97,12 +110,22 @@
 "Supa Cheeks",
 307
 ]
-]
+],
+"xe": "Uk Funky and grime all together build two bangerz to the dance floor, from EDO MEX to the world."
 },
 "album=1851833478": {
 "f": "2026-12-11",
 "x": "Publicado en 2014 por NAAFI en colaboración con el Centro de Cultura Digital, TRIBAL reúne tres mixtapes en tres CD. Cada disco explora una vertiente distinta del tribal mexicano a través de la selección de uno de sus productores.\n\nEn Prehispánico, Javier Estrada, de Monterrey, lleva la imaginería prehispánica a paisajes posapocalípticos. En Guarachero, Alan Rosales recurre a su red de colaboradores para capturar los sonidos callejeros de la Ciudad de México. En Costeño, Alejandro Triste, alias DJ Tetris, de Puerto Escondido, retrabaja con los ritmos del tribal la música popular que suena en los bailes de las costas de Guerrero y Oaxaca.\n\nCon producciones originales, colaboraciones, remixes y edits de canciones populares, TRIBAL documenta el sonido de tres escenas del tribal mexicano en 2014.",
-"c": [],
+"c": [
+[
+"Production and Mix",
+"Javier Estrada, Alan Rosales y Dj Tetris"
+],
+[
+"Cover Art",
+"Zombra"
+]
+],
 "l": [
 [
 "Javier Estrada - Intro",
@@ -598,14 +621,28 @@
 },
 "track=949891196": {
 "f": "2026-09-29",
-"x": "",
-"c": [],
+"x": "“Se Picó” parte de una idea sencilla: llevar la pista al límite haciendo chocar distintas energías rítmicas.\nCucarazha toma el impulso hipnótico de los ritmos tribales y lo cruza con el golpe inmediato de los drops de guaracha, y lo sostiene todo con un rebote constante. El track se mueve desde abajo: los graves y subgraves funcionan como materia física, en capas con texturas orgánicas que le dan peso, movimiento y presencia en un sistema de club.\n\nAquí no hay interés en quedarse quieto. “Se Picó” es un track de club funcional en el sentido más directo: un motor rítmico continuo hecho de tensión, liberación y la respuesta física de la pista.\nCucarazha es un DJ y productor chileno que fusiona la energía de la música de club global con la identidad de los ritmos latinos. Su propuesta conecta percusión urbana, sonidos tribales, frecuencias bajas y selecciones dinámicas pensadas para encender la pista.",
+"c": [
+[
+"Production & Mix",
+"Cucarazha"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Se Picó",
 198
 ]
-]
+],
+"xe": "“Se Picó” is built around a simple premise: push the dancefloor to its limits by bringing different rhythmic energies into collision.\nCucarazha takes the hypnotic drive of tribal rhythms and crosses it with the immediate impact of guaracha drops, holding everything together with a constant sense of bounce. The track is driven by its low end, with bass and sub-bass frequencies treated as physical material — layered with organic textures that give the sound weight, movement, and presence on a club system.\n\nThere is little interest here in standing still. “Se Picó” is a functional club track in the most direct sense: a continuous rhythmic engine designed around tension, release, and the physical response of the dancefloor.\nCucarazha is a Chilean DJ and producer who fuses the energy of global club music with the identity of Latin rhythms. His approach connects urban percussion, tribal sounds, low frequencies, and dynamic selections designed to ignite the dancefloor."
 },
 "album=2519135985": {
 "f": "2026-09-24",
@@ -692,7 +729,16 @@
 "album=659193713": {
 "f": "2026-09-04",
 "x": "Séptima entrega de bootlegs, con Other Islands, Entrañas, Zutzut, Imaabs, Lao, WRACK, Bclip y más.",
-"c": [],
+"c": [
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Juan Gabriel — Así Fue (Other Islands Ambient Edit)",
@@ -866,7 +912,7 @@
 },
 "album=2249319731": {
 "f": "2026-07-07",
-"x": "Quinto EP del productor francés BJF, dos años después de Sirens en Couvre x Chefs. Cuatro temas de percusión, voces cortadas y bajos pensados para la pista. En “Equinoxe” cantan Clara! y él mismo, algo nuevo en su sonido.",
+"x": "Visions es el quinto EP del DJ y productor francés BJF, dos años después de Sirens en Couvre x Chefs. En cuatro tracks, el proyecto concentra lo esencial de su sonido: grooves percusivos, golpes vocales filosos, sirenas suspendidas y sistemas de bajo pensados para pegar directo en la pista.\n\nEl track de apertura, “Equinoxe”, rompe un poco con su fórmula habitual e incorpora melodías cantadas por Clara! y el propio BJF. El resultado amplía el vocabulario rítmico del EP sin quitarle presión: Visions sigue siendo un disco de club, pero uno donde la melodía aparece como una señal más dentro de la maquinaria.",
 "c": [
 [
 "Production & Mix",
@@ -907,7 +953,7 @@
 166
 ]
 ],
-"xe": "The fifth EP from French producer BJF, two years after Sirens on Couvre x Chefs. Four tracks of percussion, chopped vocals and heavy low end made for the floor. “Equinoxe” features Clara! and BJF himself on vocals, a first step into melody."
+"xe": "Visions is the fifth EP by French DJ and producer BJF, arriving two years after Sirens on Couvre x Chefs. Across four tracks, the project condenses the core elements of his sound: percussive grooves, sharp vocal shots, suspended siren signals and loud bass systems engineered for direct dancefloor impact.\n\nThe opening track, “Equinoxe”, marks a slight rupture in his usual formula, bringing in sung melodies from Clara! and BJF himself. The result expands the EP’s rhythmic vocabulary without softening its pressure: Visions remains a club record, but one where melody appears as another signal inside the machinery."
 },
 "album=1359769009": {
 "f": "2026-06-30",
@@ -1098,7 +1144,7 @@
 ],
 [
 "Cover Design",
-"Alberto Bustamante (Mexican Jihad)"
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -1124,7 +1170,20 @@
 "track=2908523440": {
 "f": "2026-03-31",
 "x": "“Tábano” es una pieza de club experimental construida desde una lógica de cruce: no como una suma decorativa de estilos, sino como fricción real entre sistemas rítmicos. El groove se despliega en frecuencias altas y evoca un rave de mosquitos: una vibración insistente, hipnótica, casi microscópica, que tensa el cuerpo y activa la pista con el detalle y la persistencia.\n\nLao aborda el cruce como metodología. Las capas rítmicas no responden a una geografía fija ni a una etiqueta de identidad, sino a un ensamblaje mutante donde percusión de raíz, síntesis abrasiva y estructuras de club conviven en estado de interferencia. El resultado es un enjambre sonoro: una arquitectura afilada que mueve la centralidad de los graves dominantes en la música de club global hacia una zona punzante, nerviosa, casi quirúrgica.",
-"c": [],
+"c": [
+[
+"Mix & Production",
+"Lao"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante\n(@mexicanjihad)"
+]
+],
 "l": [
 [
 "Tábano",
@@ -1202,7 +1261,20 @@
 "album=2119637502": {
 "f": "2026-02-24",
 "x": "Un lanzamiento compartido entre WRACK, de Tokio, Japón, y Sonia Calico, de Taipéi, Taiwán. Una mezcla de elementos asiáticos y latinoamericanos.",
-"c": [],
+"c": [
+[
+"Production and Mix",
+"WRACK & Sonia Calico"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Lotus Chasm",
@@ -1217,19 +1289,32 @@
 },
 "track=1245115220": {
 "f": "2026-02-10",
-"x": "Miami bass y baile funk llevados a un club actual, con el bajo al frente. Lupone es DJ y productor de la Ciudad de México, estudió flauta transversa y batería de niño y lleva más de nueve años en las raves de la ciudad.",
-"c": [],
+"x": "Camomila es un track con el ADN rítmico del Miami bass y el baile funk, reactivado en un contexto de club actual definido por el peso, la presión y el dominio de los graves. En lugar de citar esos géneros como formas fijas, Lupone traduce su energía al lenguaje de un sound system moderno: directo, físico y hecho para moverse en colectivo.\nEl track funciona con una arquitectura densa de bajos y una percusión clara, y equilibra groove e impacto sin perder un enfoque crudo y funcional para la pista. Camomila es un punto de continuidad entre las historias del club en la diáspora y la dinámica del rave de hoy.\n\nLupone es un DJ y productor de la Ciudad de México que explora, a través del sonido, las conexiones y fricciones entre géneros musicales. Su formación en música clásica, estudiando flauta transversal y batería desde pequeño, le dio desde temprano una sensibilidad para el ritmo, la estructura y la composición.\n\nEn los últimos nueve años, Lupone ha desarrollado su identidad sonora en el circuito rave de la Ciudad de México, donde la música electrónica, la búsqueda de discos y la cultura DJ se volvieron sus principales herramientas de expresión. Su trabajo refleja la intensidad y la escala de la megalópolis, y traduce la herencia rítmica en música de club cargada de bajos, anclada en la experiencia urbana.",
+"c": [
+[
+"Production & Mix",
+"Lupone"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Camomila",
 202
 ]
 ],
-"xe": "Miami bass and baile funk brought into a present-day club, bass first. Lupone is a Mexico City DJ and producer who studied flute and drums as a child and has spent over nine years in the city’s rave circuit."
+"xe": "Camomila is a track rooted in the rhythmic DNA of Miami Bass and Baile Funk, reactivated within a contemporary club context defined by weight, pressure, and low-end dominance. Rather than referencing these genres as static forms, Lupone translates their energy into a modern sound system language—direct, physical, and designed for collective movement.\nThe track operates through dense bass architecture and percussive clarity, balancing groove and impact while maintaining a raw, functional approach to the dancefloor. Camomila exists as a point of continuity between diasporic club histories and present-day rave dynamics.\n\nLupone is a DJ and producer from Mexico City focused on exploring the connections and frictions between musical genres through sound. His background in classical music—studying transverse flute and drums from a young age—shaped an early sensitivity to rhythm, structure, and composition.\n\nOver the last nine years, Lupone has developed his sonic identity within Mexico City’s rave circuit, where electronic music, crate digging, and DJ culture became central tools for expression. His work reflects the intensity and scale of the megapolis, translating rhythmic heritage into bass-forward club music grounded in lived urban experience."
 },
 "album=1762371214": {
 "f": "2026-01-13",
-"x": "Un tema corto y percusivo hecho para que el DJ suba la pista. Clementaum parte del kuduro angoleño y lo lleva a los clubes de Brasil. El remix de Luiz Santys, de São Paulo, lo acerca al tribal house.",
+"x": "Con raíces en las escenas queer de club y de ballroom de Brasil, Clementaum junta baile funk, electro y percusión tribal en una sesión de intensidad rítmica sin pausa. Con un remix más oscuro y pesado de Luiz Santys, VAI DJ + FORTY extiende el diálogo entre la música de club brasileña actual y la estética de pista periférica de NAAFI.",
 "c": [
 [
 "Production & Mix",
@@ -1254,7 +1339,7 @@
 252
 ]
 ],
-"xe": "A short, percussive track built for DJs to lift the room. Clementaum starts from Angolan kuduro and takes it to Brazil’s clubs. The remix by São Paulo producer Luiz Santys moves it toward tribal house."
+"xe": "Rooted in Brazil’s queer club and ballroom scenes, Clementaum brings baile funk, electro and tribal percussion into a session of relentless rhythmic intensity. Accompanied by Luiz Santys’ darker, bass-driven remix, VAI DJ + FORTY extends the dialogue between contemporary Brazilian club music and NAAFI’s peripheral dancefloor aesthetics."
 },
 "album=1663740070": {
 "f": "2025-12-02",
@@ -1359,8 +1444,17 @@
 },
 "album=3683115867": {
 "f": "2025-12-01",
-"x": "Los sencillos que NAAFI publicó en 2025, reunidos en diez temas.",
-"c": [],
+"x": "NAAFI.zip 2025 reúne diez sencillos que salieron durante 2025 y traza la geografía rítmica del sello, cada vez más amplia. Del linaje tribal mexicano de Clap Freckles y las mutaciones de club balcánicas de Goro al bouyon acelerado de Negdedunn, la reinterpretación del funk brasileño de King Kami y los experimentos psicoacústicos de Microhm, la compilación documenta distintas formas de hacer música de club hoy. Una colección que refleja el compromiso de NAAFI con la circulación y la transformación de sonidos que surgen de escenas underground conectadas entre sí.",
+"c": [
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Carlo Canún"
+]
+],
 "l": [
 [
 "Furia Bajío",
@@ -1403,7 +1497,7 @@
 212
 ]
 ],
-"xe": "NAAFI’s 2025 singles, gathered in ten tracks."
+"xe": "Bringing together ten singles released throughout 2025, NAAFI.zip 2025 traces the expanding rhythmic geography of the label. From the Mexican tribal lineage of Clap Freckles and the Balkan club mutations of Goro to Negdedunn’s accelerated bouyon, King Kami’s reworking of Brazilian funk and Microhm’s psychoacoustic experiments, the compilation documents distinct approaches to contemporary club music. A collection that reflects NAAFI’s ongoing commitment to the circulation and transformation of sounds emerging from interconnected underground scenes."
 },
 "album=3639506144": {
 "f": "2025-11-11",
@@ -1423,7 +1517,7 @@
 ],
 [
 "Cover Design",
-"Alberto Bustamante\n(@mexicanjihad)"
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -1493,7 +1587,7 @@
 ],
 [
 "Cover Design",
-"Alberto Bustamante\n(@mexicanjihad)"
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -1556,6 +1650,10 @@
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -1609,7 +1707,7 @@
 },
 "album=3508807623": {
 "f": "2025-09-09",
-"x": "Cuatro temas donde la percusión polirrítmica se mezcla con collage y sonidos reciclados. fransia 98 es productor y DJ de Valparaíso, Chile, y desde 2022 cruza ritmos afrolatinos con música de club experimental.",
+"x": "“Cuando el ojo del árbol se abre / Cuando vuelve a oler el deseo / Y nos nota, cansados y empapados junto al lago / A pesar de la furia de las nubes.”\nCuatro tracks donde la percusión polirrítmica impulsa una fusión entre la música de club y paisajes imaginarios, fuera del tiempo. El reciclaje sonoro y el collage se vuelven herramientas concretas para explorar texturas nuevas y formas crípticas, en una experiencia donde la complejidad rítmica se encuentra con estados de sueño digitales.",
 "c": [
 [
 "Producción",
@@ -1646,7 +1744,7 @@
 161
 ]
 ],
-"xe": "Four tracks where polyrhythmic percussion meets collage and recycled sound. fransia 98 is a producer and DJ from Valparaíso, Chile, who has been crossing Afro-Latin rhythms with experimental club music since 2022."
+"xe": "“When the tree's eye opens / When it smells desire again / And it notices us, tired and soaked by the lake / Despite the rage of the clouds.”\nFour tracks where polyrhythmic percussion drives a fusion between club music and imaginary, timeless landscapes. Sound recycling and collage techniques become concrete tools for exploring new textures and cryptic forms—building an experience where rhythmic complexity meets digital dream states."
 },
 "track=2469938621": {
 "f": "2025-08-26",
@@ -1659,6 +1757,10 @@
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -1721,6 +1823,10 @@
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -1733,14 +1839,28 @@
 },
 "track=1876457862": {
 "f": "2025-07-29",
-"x": "",
-"c": [],
+"x": "Con voces sugerentes y sintetizadores hipnóticos sobre un ritmo pulsante que no para, LUXURIA reimagina un clásico del house venezolano de los noventa como un arma seductora de verano para el club. Es la primera colaboración entre FLOR2k y xxveneco, dos artistas cuyas sensibilidades de estudio se complementan y ofrecen una visión fresca y potente de la música de club latina.\nCargada de energía femenina divina, LUXURIA es una fantasía sonora donde bajos sensuales y provocadores se encuentran con texturas de ensueño e intensidad de club. ¿Qué es? Luxuriaaa.\n\nFLOR2k es una diva y productora de música de baile mexicoestadounidense, conocida por sus producciones híbridas de alto impacto que fusionan la estética del hard dance con energía de pista. Su música irradia seguridad, intensidad y glamour, hecha para el rave y más allá.\n\nxxveneco es un productor y DJ venezolano radicado en el Área de la Bahía de San Francisco, figura clave de la escena de club experimental. Reconocido por su diseño sonoro preciso y sus presentaciones que no se dejan encasillar, crea sets y producciones hipnóticas que se mueven con fluidez entre estilos, formatos y frecuencias.",
+"c": [
+[
+"Production and Mix",
+"FLOR2K & XXVENECO"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "LUXURIA",
 322
 ]
-]
+],
+"xe": "Fusing sultry vocals and hypnotic synths over a relentless, pulsating rhythm, LUXURIA reimagines a classic ‘90s Venezuelan house track into a seductive summer weapon for the club. This release marks the debut collaboration between FLOR2k and xxveneco—two artists whose complementary studio sensibilities offer a fresh and powerful vision of Latin club music.\nCharged with divine feminine energy, LUXURIA is a sonic fantasy where sensual, provocative basslines meet dreamy textures and club-driven intensity. What is it? Luxuriaaa.\n\nFLOR2k is a Mexican-American dance music diva and producer known for her high-impact hybrid productions that fuse hard-dance aesthetics with dancefloor-focused energy. Her music radiates confidence, intensity, and glamour—shaped for the rave and beyond.\n\nxxveneco is a Venezuelan producer and DJ based in the San Francisco Bay Area, and a key figure in the experimental club scene. Renowned for his precise sound design and genre-defying performances, xxveneco crafts hypnotic sets and productions that move fluidly across styles, formats, and frequencies."
 },
 "album=1628337700": {
 "f": "2025-07-15",
@@ -1847,7 +1967,7 @@
 },
 "album=2035606445": {
 "f": "2025-06-06",
-"x": "Cuatro temas desde Río de Janeiro, producidos y mezclados por Alex Sheeny y João Braga.",
+"x": "TRA FO es un dúo de Río de Janeiro, Brasil, formado en 2018 por Alex Sheeny y João Braga. Hasta ahora solo se presentaba en vivo en fiestas locales de Brasil, tocando modulares analógicos y MPC para explorar sonidos pesados que crean un estilo propio, con influencias del electro temprano, el techno y el funk carioca.",
 "c": [
 [
 "Produced and mixed by",
@@ -1884,7 +2004,7 @@
 280
 ]
 ],
-"xe": "Four tracks from Rio de Janeiro, produced and mixed by Alex Sheeny and João Braga."
+"xe": "TRA FO is a duo from Rio de Janeiro, Brazil, formed in 2018 by Alex Sheeny and João Braga - who until now only operated as a live act in local parties in Brazil, playing analog modulars and MPCs in order to explore heavy sounds that creates its own particular style with influences of early electro, techno and funk carioca."
 },
 "track=632119041": {
 "f": "2025-05-30",
@@ -1897,6 +2017,10 @@
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -1958,19 +2082,42 @@
 },
 "track=1705258936": {
 "f": "2025-05-14",
-"x": "",
-"c": [],
+"x": "Goro retoma el primer track de Balkan Prince Chronicles Vol. 2 y lleva su cruce entre el chalga búlgaro y los ritmos de club latinoamericanos a un terreno más rápido. A 150 BPM, Criminala Nekiuchek abre otra línea de resonancia entre dos culturas periféricas de la música de baile.",
+"c": [
+[
+"Production and Mix",
+"Goro"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Photo",
+"_kalista.s_"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "CRIMINALA NEKIUCHEK",
 153
 ]
-]
+],
+"xe": "Reworking the opening track from Balkan Prince Chronicles Vol. 2, Goro pushes his encounter between Bulgarian chalga and Latin American club rhythms into faster rhythmic territory. At 150 BPM, Criminala Nekiuchek opens another line of resonance between two peripheral dance music cultures."
 },
 "album=257488628": {
 "f": "2025-05-02",
 "x": "Escrito, producido y mezclado por David Silva en Marinos Estudios. Masterizado por Imaabs en Modos Estudios",
-"c": [],
+"c": [
+[
+"",
+"Written, produced and mixed by David Silva at Marinos Estudios. Mastered by Imaabs at Modos Estudios"
+]
+],
 "l": [
 [
 "TNT",
@@ -1993,7 +2140,7 @@
 },
 "track=3955483165": {
 "f": "2025-04-18",
-"x": "",
+"x": "A 154 BPM, “Furia Bajío” sitúa la producción de Ruido con H dentro del paisaje de club actual que surge de Celaya, y reafirma al Bajío como territorio de experimentación de música electrónica en México.",
 "c": [
 [
 "Producción y Mezcla",
@@ -2002,6 +2149,10 @@
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2009,7 +2160,8 @@
 "Furia Bajío",
 162
 ]
-]
+],
+"xe": "At 154 BPM, “Furia Bajío” situates Ruido con H’s production within the contemporary club landscape emerging from Celaya, reaffirming the Bajío as a territory of electronic music experimentation in Mexico."
 },
 "album=2732355548": {
 "f": "2025-04-04",
@@ -2026,6 +2178,10 @@
 [
 "Cover art",
 "Ivana Vladislava - Digital Hybris courtesy of Robert Grunenberg Gallery"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2120,11 +2276,19 @@
 },
 "track=2885658306": {
 "f": "2024-08-30",
-"x": "",
+"x": "El productor venezolano WOST y el portugués Pedro Da Linha se encuentran en “BADDDMANNN”, con sintetizadores rebeldes y percusión que empuja, en un cruce de club claramente transatlántico.",
 "c": [
+[
+"Production and Mix",
+"WOST & Pedro Da Linha"
+],
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2132,7 +2296,8 @@
 "BADDDMANNN",
 231
 ]
-]
+],
+"xe": "Venezuelan producer WOST and Portugal’s Pedro Da Linha converge on “BADDDMANNN”, combining unruly synthesizers and propulsive percussion in a distinctly transatlantic club encounter."
 },
 "album=1673887112": {
 "f": "2024-06-28",
@@ -2145,6 +2310,10 @@
 [
 "Arte",
 "Yeni Mao, fig 39.1 freemartin, 2024.\nCortesía del artista y Make Room LA."
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2169,15 +2338,28 @@
 },
 "track=768419872": {
 "f": "2024-06-14",
-"x": "Tres minutos de dembow cruzado con grime, dubstep y UK funky, con tonos de teléfono viejo entre los tambores. Es el regreso a NAAFI de juanny, productor de raíces hondureñas, después de SUCHITOTO.",
-"c": [],
+"x": "DJ Juanny regresa a NAAFI con un dembow mutado, que entrelaza tonos de teclado de teléfono, bajos elásticos y sintetizadores de electro en su diálogo constante con la música rave del Reino Unido.",
+"c": [
+[
+"Production and Mix",
+"juanny"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Ceiba",
 202
 ]
 ],
-"xe": "Three minutes of dembow crossed with grime, dubstep and UK funky, with old phone tones running through the drums. It marks the return to NAAFI of juanny, a producer with Honduran roots, after SUCHITOTO."
+"xe": "DJ Juanny returns to NAAFI with a mutated dembow track, weaving telephone keypad tones, elastic basslines and electro synths into his ongoing dialogue with UK rave music."
 },
 "album=2918934269": {
 "f": "2024-05-31",
@@ -2222,26 +2404,48 @@
 },
 "track=555026974": {
 "f": "2024-04-16",
-"x": "",
-"c": [],
+"x": "Desde Celaya, Guanajuato, El Chico Callado trae al catálogo de NAAFI los sonidos de club experimental del Bajío con una producción compacta a 150 BPM.",
+"c": [
+[
+"Production & Mix",
+"El Chico Callado"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Tehuacán",
 176
 ]
-]
+],
+"xe": "From Celaya, Guanajuato, El Chico Callado brings the experimental club sounds of Mexico’s Bajío region into NAAFI’s catalogue with a compact 150 BPM production."
 },
 "album=4022725915": {
 "f": "2024-03-22",
 "x": "“Surge” es un proyecto ep creado entre los años 2020 y 2023, consiste en 4 tracks pensados desde la etiqueta latintek, sonido creado en las entrañas de Sudamérica y concebido desde la cultura rave.\n“Surge” es un trabajo profundamente personal, de experimentación estética, sonora y conceptual, que busca llevar más allá la estética de soundcloud y los edits del club latino para brindar sonidos cercanos al techno, al gabber y al hard drum, sin dejar de referenciar la cultura popular latinoamericana.\n\nNAAFI\nCDMX\n2024",
 "c": [
 [
-"",
-"Mamali Shafahi - Portal (2023) courtesy of the artist"
+"Production and Mix",
+"Malo2k"
 ],
 [
 "Master",
 "Imaabs"
+],
+[
+"",
+"Mamali Shafahi - Portal (2023) courtesy of the artist"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2266,11 +2470,19 @@
 },
 "track=3443601287": {
 "f": "2024-03-01",
-"x": "",
+"x": "El productor WRACK, radicado en Tokio, regresa a NAAFI con un sencillo de club a 140 BPM y sigue explorando el bass global y sus cruces rítmicos.",
 "c": [
+[
+"Production and Mix",
+"WRACK"
+],
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2278,12 +2490,22 @@
 "BUZZBUZZ",
 195
 ]
-]
+],
+"xe": "Tokyo-based producer WRACK returns to NAAFI with a 140 BPM club single, continuing his exploration of global bass music and its rhythmic intersections."
 },
 "album=1664095505": {
 "f": "2024-02-23",
 "x": "“Sinais” en manos de The Glitch Mob, Sage Introspekt, Thys, BJF y Estoc. Cinco versiones que la llevan al Jersey club, al UK garage, al jungle y a más ritmos latinos. Incluye la original de 2023.",
-"c": [],
+"c": [
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Sinais",
@@ -2314,14 +2536,28 @@
 },
 "track=2358162771": {
 "f": "2024-02-16",
-"x": "",
-"c": [],
+"x": "The Glitch Mob reconfigura el híbrido de grime y baile funk de Bianca Oblivion y ONHELL en un track de club a 140 BPM, y abre la serie de reinterpretaciones reunidas en Sinais Remixes.",
+"c": [
+[
+"Original",
+"Bianca Oblivion & Onhell"
+],
+[
+"Mix and Production",
+"The Glitch Mob"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Sinais (The Glitch Mob Remix)",
 205
 ]
-]
+],
+"xe": "The Glitch Mob reconfigure Bianca Oblivion and ONHELL’s grime and baile funk hybrid into a 140 BPM club track, opening the series of reinterpretations assembled for Sinais Remixes."
 },
 "album=238116672": {
 "f": "2024-02-02",
@@ -2439,7 +2675,12 @@
 "album=1912054947": {
 "f": "2023-11-24",
 "x": "Trece temas que resumen lo que NAAFI publicó en 2023, con Dj Babatr, Lao y TSVI, OMAAR y Cid Rim, Imaabs y Merca Bae, Bianca Oblivion y ONHELL, WRACK, Isaac Soto, Dj Fucci, Abssys, Loe y Nico.",
-"c": [],
+"c": [
+[
+"Master",
+"Imaabs"
+]
+],
 "l": [
 [
 "Balance",
@@ -2498,11 +2739,19 @@
 },
 "track=2856433247": {
 "f": "2023-11-17",
-"x": "",
+"x": "Después de su EP Si, Nico regresa a NAAFI con un corte de club a 100 BPM y amplía su exploración de la música de baile centrada en los graves.",
 "c": [
+[
+"Production and Mix",
+"Nico"
+],
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2510,19 +2759,24 @@
 "Santo Tambor",
 244
 ]
-]
+],
+"xe": "Following his Si EP, Nico returns to NAAFI with a 100 BPM club cut, extending his exploration of bass-oriented dance music."
 },
 "album=3038284969": {
 "f": "2023-11-03",
 "x": "El debut de Isaac Soto en NAAFI baja la velocidad y deja espacio. Con formación clásica, trabaja tresillos, marimba y cumbia con pocos elementos, de lo ligero de “Flujo” a lo denso de “Reconocer”.",
 "c": [
 [
+"Master",
+"Imaabs"
+],
+[
 "Arte",
 "Tyler Matthew Oyer – Sigil 2023"
 ],
 [
-"Master",
-"Imaabs"
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2547,7 +2801,7 @@
 },
 "track=1682397327": {
 "f": "2023-10-06",
-"x": "",
+"x": "México y Colombia se encuentran en la versión de alta velocidad del trance de DJ Fucci y CRRDR. A 150 BPM, “Freseo” canaliza la intensidad de la cultura rave latinoamericana de hoy.",
 "c": [
 [
 "Mix",
@@ -2556,6 +2810,10 @@
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2563,22 +2821,37 @@
 "FRESEO",
 300
 ]
-]
+],
+"xe": "Mexico and Colombia meet through DJ Fucci and CRRDR’s high-velocity take on trance. Operating at 150 BPM, “Freseo” channels the intensity of contemporary Latin American rave culture."
 },
 "track=103070299": {
 "f": "2023-06-09",
-"x": "",
-"c": [],
+"x": "Con “Ñañaras”, Loe se acerca al techno desde la sensibilidad rítmica de la música de club latinoamericana, con especial atención al groove.",
+"c": [
+[
+"Production and Mix",
+"Loe"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Ñañaras",
 248
 ]
-]
+],
+"xe": "With “Ñañaras”, Loe approaches techno through the rhythmic sensibilities of Latin American club music, placing particular emphasis on the groove."
 },
 "album=4146595371": {
 "f": "2023-07-25",
-"x": "NAAFI PIRATA 666\nNuestra colección de bootlegs, edits, unofficial remixes y club tools de amigos y familia.",
+"x": "Nuestra colección de verano de bootlegs, edits, remixes no oficiales y herramientas de club de la familia y los amigos de NAAFI.\n\nEn 46 tracks, PIRATA 666 lleva la tradición bootleg de NAAFI a los mundos sonoros, cada vez más numerosos, de los corridos tumbados, el reggaetón, el RKT, el trance y el rave actual. Selena, Peso Pluma, Ice Spice y hasta Holly Herndon se vuelven material de mutación sonora colectiva. Una foto de una pista donde las historias musicales regionales y el pop global circulan sin jerarquías fijas.",
 "c": [
 [
 "Compilado por",
@@ -2779,7 +3052,7 @@
 188
 ]
 ],
-"xe": "NAAFI PIRATA 666\nOur summer collection of bootlegs, edits, unofficial remixes and club tools from the naafi family & friends."
+"xe": "Our summer collection of bootlegs, edits, unofficial remixes and club tools from the naafi family & friends.\n\nAcross 46 tracks, PIRATA 666 extends NAAFI's bootleg tradition into the proliferating sound worlds of corridos tumbados, reggaeton, RKT, trance and contemporary rave music. Selena, Peso Pluma, Ice Spice and even Holly Herndon become material for collective sonic mutation. A snapshot of a dancefloor where regional musical histories and global pop circulate without stable hierarchies."
 },
 "album=3941149320": {
 "f": "2023-06-30",
@@ -2856,25 +3129,53 @@
 },
 "track=2706171913": {
 "f": "2023-04-28",
-"x": "",
-"c": [],
+"x": "Bianca Oblivion y ONHELL juntan la intensidad rítmica del baile funk con los tonos más oscuros del grime, con percusión pesada y fragmentos de voz que reverberan.",
+"c": [
+[
+"Production and Mix",
+"Bianca Oblivion & ONHELL"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Sinais",
 153
 ]
-]
+],
+"xe": "Bianca Oblivion and ONHELL bring together the rhythmic intensity of baile funk and the darker tonalities of grime, punctuated by heavy percussion and reverberating vocal fragments."
 },
 "album=3803480714": {
 "f": "2023-04-14",
-"x": "",
-"c": [],
+"x": "Imaabs y Merca Bae se encuentran en un track de club percusivo que parte de ritmos tribales y ballroom deconstruido, con un diseño sonoro que sube la tensión a lo largo de sus cinco minutos: horror club y tensión latina.",
+"c": [
+[
+"Production & Mix",
+"Imaabs & Merca Bae"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Costa Brava",
 332
 ]
-]
+],
+"xe": "Imaabs and Merca Bae converge on a percussive club track, drawing on tribal rhythms, deconstructed ballroom and escalating tension across on sound design its five-minute duration, horror club and latin tension."
 },
 "album=4017551061": {
 "f": "2023-03-31",
@@ -2911,11 +3212,19 @@
 },
 "track=4233315456": {
 "f": "2023-03-17",
-"x": "",
+"x": "Omaar se junta con Cid Rim para explorar el vocabulario rítmico del UK funky, y extiende desde México su largo diálogo con la música de club del Reino Unido.",
 "c": [
 [
+"Production & Mix",
+"Omaar & Cid Rim"
+],
+[
 "Master",
-"Cristo Vargas"
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -2923,7 +3232,8 @@
 "Formato Funky",
 305
 ]
-]
+],
+"xe": "Omaar teams up with Cid Rim to explore the rhythmic vocabulary of UK funky, further extending his longstanding dialogue with UK club music from Mexico."
 },
 "album=272561132": {
 "f": "2023-03-10",
@@ -2965,6 +3275,10 @@
 [
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -3010,8 +3324,12 @@
 },
 "album=1586187083": {
 "f": "2022-11-18",
-"x": "Debut en NAAFI de Nicolás Guerrero, Nico, productor de la Ciudad de México que ya había publicado en Timedance, Mother’s Finest y Midnight Shift. Cuatro temas entre dembow, drum and bass y electro.",
+"x": "Después de sacar música en Timedance, Mother’s Finest y Midnight Shift, Nico llega a NAAFI con Si, un EP de cuatro tracks que recorre los cruces entre dembow, drum & bass en halfstep y electro. De la presión de sound system de “THE SOUND” y la percusión fracturada de “Radio” a los toques de electro y Miami bass de “Trampa” y “Juno”, Nico explora las afinidades rítmicas entre distintas genealogías de la música de club.",
 "c": [
+[
+"Production and Mix",
+"Nico"
+],
 [
 "Mastering",
 "Imaabs"
@@ -3039,30 +3357,52 @@
 264
 ]
 ],
-"xe": "The NAAFI debut of Nicolás Guerrero, aka Nico, a Mexico City producer with earlier releases on Timedance, Mother’s Finest and Midnight Shift. Four tracks between dembow, drum and bass and electro."
+"xe": "Following releases on Timedance, Mother’s Finest and Midnight Shift, Nico joins NAAFI with Si, a four-track EP navigating the intersections of dembow, halfstep drum & bass and electro. From the soundsystem pressure of “THE SOUND” and the fractured percussion of “Radio” to the electro and Miami bass inflections of “Trampa” and “Juno”, Nico explores the rhythmic affinities between distinct club music genealogies."
 },
 "track=3899014912": {
 "f": "2022-11-11",
-"x": "",
-"c": [],
+"x": "Lao y DJ Fucci unen fuerzas en un track de club con raíces en el tribal guarachero, y continúan la exploración de NAAFI de las tradiciones periféricas de la música de baile en México.",
+"c": [
+[
+"Production & Mix",
+"Lao & Dj Fucci"
+],
+[
+"Master",
+"Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Guacamaya",
 322
 ]
-]
+],
+"xe": "Lao and DJ Fucci join forces on a club track rooted in tribal guarachero, continuing NAAFI’s exploration of Mexico’s peripheral dance music traditions."
 },
 "album=1750220940": {
 "f": "2022-11-04",
 "x": "Algo distinto en el catálogo: cuatro canciones de guitarras, entre el indie de los ochenta, el surf y el reggaetón. Baladas que de pronto aceleran y una voz siempre al frente.",
 "c": [
 [
-"Arte",
-"Alejandro Nuñez"
+"Composition, Mix",
+"Moro"
 ],
 [
 "Master",
 "Imaabs"
+],
+[
+"Arte",
+"Alejandro Nuñez"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -3096,6 +3436,10 @@
 [
 "Arte",
 "@aeon.2000"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -3188,8 +3532,16 @@
 "x": "Tribal guarachero, cumbia, dembow y footwork con referencias prehispánicas, en cinco temas. Segundo EP de El Irreal Veintiuno, después de publicar en Subreal.",
 "c": [
 [
+"Production & Mix",
+"El Irreal Veintiuno"
+],
+[
 "Master",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -3218,7 +3570,7 @@
 },
 "album=765937058": {
 "f": "2022-06-20",
-"x": "La quinta entrega de nuestra tradicional compilación de bootlegs.\nAmigos y familia.",
+"x": "Después de cinco años de pausa, PIRATA 5 regresa a un paisaje de club radicalmente transformado. Del nu metal y el baile drill al dembow, el hyperpop y la nostalgia rave, sus edits reúnen a distintas generaciones de productores underground. La compilación revisita la memoria musical de internet con la irreverencia y la intensidad rítmica de la cultura de club latinoamericana actual.",
 "c": [
 [
 "Arte",
@@ -3367,15 +3719,23 @@
 202
 ]
 ],
-"xe": "The fifth installment of our traditional bootleg compilation.\nFriends & Family."
+"xe": "Returning after a five-year hiatus, PIRATA 5 reconnects with a radically transformed club landscape. From nu-metal and baile drill to dembow, hyperpop and rave nostalgia, its edits bring together different generations of underground producers. The compilation revisits the musical memory of the internet through the irreverence and rhythmic intensity of contemporary Latin American club culture."
 },
 "album=3765366310": {
 "f": "2022-06-10",
 "x": "El debut de Bapari: breaks rápidos, bombos hardcore y sintetizadores de trance en cuatro temas para la madrugada, con algo de las bodegas de fines de los noventa.",
 "c": [
 [
+"Production and Mix",
+"Bapari"
+],
+[
 "Masters",
 "Imaabs"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -3497,12 +3857,20 @@
 "x": "Primer EP de juanny en NAAFI, publicado como Juanny Depp. Cuatro temas de dembow, dancehall y techno, casi todos lentos y de bajo pesado; “CAPITAL” es el que acelera.",
 "c": [
 [
-"Mastered",
-"IMAABS"
+"Production & Mix",
+"juanny"
+],
+[
+"Master",
+"Imaabs"
 ],
 [
 "Arte",
-"Jesh Martin\n®️naafi 2021"
+"Jesh Martin"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -3653,8 +4021,13 @@
 },
 "album=676443937": {
 "f": "2021-05-21",
-"x": "Lanzamos una nueva línea de catálogo, de temporalidad más inmediata. Empezamos con Marissa Malik, alias Manuka Honey.\n\n“Industrial Princess”, el EP debut de Manuka Honey, encarna su personaje impactante y a la vez místico. Entre la nostalgia y un futurismo desinhibido, Industrial Princess está lleno de guiños al sonido rave abandonado, recontextualizado por los ritmos latinos característicos de Manuka Honey y su desdén por las convenciones que definen los géneros. Debajo del EP hay una sensación ominosa de angustia e incomodidad por la que Manuka Honey es conocida, diseñada para provocar en los clubes un frenesí ansioso y reacciones corporales intensas.",
-"c": [],
+"x": "“Industrial Princess”, el EP debut de Manuka Honey, encarna su personaje imponente y místico. Entre la nostalgia y un futurismo sin inhibiciones, Industrial Princess está lleno de guiños a sonidos de rave abandonados, recontextualizados con los ritmos latinos característicos de Manuka Honey y su desprecio por cualquier convención de género. Debajo de todo el EP corre esa sensación ominosa de angustia e incomodidad por la que Manuka Honey es conocida, pensada para llevar a los clubes a frenesís ansiosos y a reacciones corporales intensas.",
+"c": [
+[
+"Master",
+"Imaabs"
+]
+],
 "l": [
 [
 "Industrial Princess",
@@ -3673,19 +4046,23 @@
 210
 ]
 ],
-"xe": "We’re launching a new line of catalogue of more immediate temporality. Starting with Marissa Malik aka Manuka Honey.\n\n“Industrial Princess”, Manuka Honey’s debut EP embodies her striking but mystic persona. Torn between nostalgia and uninhibited futurism, Industrial Princess is laced with nods to abandoned rave sound, recontextualised by Manuka Honey’s signature Latin rhythms and disregard for any genre-defining conventions. Underpinning the EP is an ominous feeling of distress and discomfort that Manuka Honey is renowned for, designed to provoke clubs into anxious frenzies and heightened bodily reactions."
+"xe": "“Industrial Princess”, Manuka Honey’s debut EP embodies her striking but mystic persona. Torn between nostalgia and uninhibited futurism, Industrial Princess is laced with nods to abandoned rave sound, recontextualised by Manuka Honey’s signature Latin rhythms and disregard for any genre-defining conventions. Underpinning the EP is an ominous feeling of distress and discomfort that Manuka Honey is renowned for, designed to provoke clubs into anxious frenzies and heightened bodily reactions."
 },
 "album=2845777714": {
 "f": "2021-04-16",
 "x": "El primer álbum de OMAAR pone el tambor al centro: UK funky, gqom y dembow en siete temas propios, más remixes de Lao, Nick León y WRACK. También salió en vinilo.",
 "c": [
 [
+"Master",
+"Imaabs"
+],
+[
 "Arte",
 "Andy Medina – Circuito, de la serie Manual Códice Vial, MACO (2018) cortesía del artista."
 ],
 [
-"Master",
-"Imaabs"
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -3819,7 +4196,7 @@
 },
 "album=1618714": {
 "f": "2020-10-16",
-"x": "Siete temas producidos y mezclados por el dúo peruano.",
+"x": "Producido entre Lima y Berlín, Fiebre marca un giro más oscuro e introspectivo en una década de exploraciones rítmicas de Dengue Dengue Dengue. En siete tracks, el dúo peruano reconfigura referencias musicales afroperuanas y amazónicas con capas de percusión acústica, texturas sintéticas y polirritmos complejos. Al alejarse de las estructuras lineales de sus trabajos anteriores, Fiebre amplía el potencial psicodélico del ritmo más allá de lo que pide la pista.",
 "c": [
 [
 "",
@@ -3868,7 +4245,7 @@
 340
 ]
 ],
-"xe": "Seven tracks produced and mixed by the Peruvian duo."
+"xe": "Produced between Lima and Berlin, Fiebre marks a darker, more introspective turn in Dengue Dengue Dengue’s decade-long rhythmic explorations. Across seven tracks, the Peruvian duo reconfigures Afro-Peruvian and Amazonian musical references through layers of acoustic percussion, synthetic textures and intricate polyrhythms. Moving away from the linear structures of their earlier work, Fiebre expands the psychedelic potential of rhythm beyond the immediate demands of the dancefloor."
 },
 "album=2506714603": {
 "f": "2020-07-03",
@@ -4027,8 +4404,17 @@
 },
 "album=389347467": {
 "f": "2019-11-18",
-"x": "Álbum debut de TAYHANA, productora argentina que vive en la Ciudad de México. Nueve temas melancólicos que van del perreo lento a la velocidad, a veces en la misma canción. Con Wasted Fates y Aggromance.",
-"c": [],
+"x": "Inspirado en los paisajes de la Patagonia argentina, el primer disco de TAYHANA pone la intensidad emocional de la cumbia villera en contacto con el dembow, el reggaetón y el rave. En nueve tracks, con colaboraciones de Wasted Fates y Aggromance, la melancolía y la agresividad rítmica conviven y convierten la pista en un espacio de deseo, pérdida y catarsis.",
+"c": [
+[
+"Production",
+"Tayhana"
+],
+[
+"Master",
+"Jeremy Cox"
+]
+],
 "l": [
 [
 "Some days back I had a happy ending in my grasp",
@@ -4067,7 +4453,7 @@
 165
 ]
 ],
-"xe": "The debut album by TAYHANA, an Argentine producer living in Mexico City. Nine melancholic tracks that move from slow perreo to full speed, sometimes within the same song. With Wasted Fates and Aggromance."
+"xe": "Drawing on the landscapes of Argentine Patagonia, TAYHANA’s debut album brings the emotional intensity of cumbia villera into contact with dembow, reggaetón and rave music. Across nine tracks, including collaborations with Wasted Fates and Aggromance, melancholy and rhythmic aggression coexist, turning the dancefloor into a space for desire, loss and catharsis."
 },
 "album=3509122438": {
 "f": "2019-08-26",
@@ -4242,25 +4628,57 @@
 },
 "track=1269539325": {
 "f": "2018-12-10",
-"x": "",
-"c": [],
+"x": "Entre los mundos de NAAFI y Homegrown Entertainment, LAO y Fntxy se meten en el desamor y el aislamiento emocional, en el cruce entre la producción electrónica y el rap mexicano.",
+"c": [
+[
+"Production & Mix",
+"Lao"
+],
+[
+"Master",
+"Jeremy Cox"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Solo",
 182
 ]
-]
+],
+"xe": "Bridging the worlds of NAAFI and Homegrown Entertainment, LAO and Fntxy delve into heartbreak and emotional isolation through the intersection of electronic production and Mexican rap."
 },
 "track=357709174": {
 "f": "2018-12-01",
-"x": "",
-"c": [],
+"x": "LAO y SPEAK exploran un registro más melódico entre el rap y el reggaetón, con voces con Auto-Tune, un guiño a El General y la participación de Bclip, de Barranquilla.",
+"c": [
+[
+"Production & Mix",
+"Lao & Bclip"
+],
+[
+"Lyrics",
+"Speaks"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+],
+[
+"Master",
+"Jeremy Cox"
+]
+],
 "l": [
 [
 "Time to Waste ft. Bclip",
 229
 ]
-]
+],
+"xe": "LAO and SPEAK explore a more melodic register between rap and reggaeton, with Auto-Tuned vocals, a nod to El General and a guest appearance from Barranquilla's Bclip."
 },
 "album=756832828": {
 "f": "2018-10-26",
@@ -4353,7 +4771,7 @@
 },
 "album=1539733786": {
 "f": "2018-06-01",
-"x": "Cuatro temas con el futbol como motivo, publicados el año del Mundial de 2018: redoblantes, bajos graves y líneas de rave. “Copa Mundial” es con Zutzut.",
+"x": "Publicado antes del Mundial de 2018, Mundialero traduce a música de club el frenesí colectivo del estadio de futbol. Percusión polirrítmica, metales desafinados, redobles y sintetizadores de rave evocan la acústica abrumadora de las tribunas. En cuatro tracks, incluida una colaboración con Zutzut, Wasted Fates traza un paralelo entre dos espacios de euforia colectiva: el estadio y la pista.",
 "c": [
 [
 "Arte",
@@ -4390,7 +4808,7 @@
 154
 ]
 ],
-"xe": "Four football-themed tracks released in the 2018 World Cup year: snare rolls, deep bass and rave lines. “Copa Mundial” features Zutzut."
+"xe": "Released ahead of the 2018 FIFA World Cup, Mundialero translates the collective frenzy of the football stadium into club music. Polyrhythmic percussion, detuned brass, rolling snares and rave synths evoke the overwhelming acoustics of the terraces. Across four tracks, including a collaboration with Zutzut, Wasted Fates draws a parallel between two spaces of collective euphoria: the stadium and the dancefloor."
 },
 "album=2054686894": {
 "f": "2018-02-23",
@@ -4527,15 +4945,31 @@
 },
 "album=4229544102": {
 "f": "2017-07-28",
-"x": "",
+"x": "La primera colaboración de MC Bin Laden con NAAFI pone el baile funk de São Paulo en contacto con las sonoridades industriales de las producciones del sello. Percusión metálica y bombos fracturados enmarcan la voz confrontativa del MC.",
 "c": [
 [
-"Producción",
-"Imaabs, Lao y Paul Marmota"
+"Composition",
+"Mc Bin Laden, Lao, Paul Marmota & Imaabs"
 ],
 [
-"Arte",
+"Mix & Production",
+"Lao, Paul Marmota & Imaabs"
+],
+[
+"Master",
+"Jeremy Cox"
+],
+[
+"Artwork",
 "Teng Teng"
+],
+[
+"Photo",
+"PJ Rountree"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -4543,12 +4977,22 @@
 "Tototo",
 206
 ]
-]
+],
+"xe": "MC Bin Laden’s first collaboration with NAAFI brings São Paulo’s baile funk into contact with the industrial sonorities of the label’s productions. Metallic percussion and fractured bass drums frame the MC’s confrontational vocal delivery."
 },
 "album=138926397": {
 "f": "2017-07-24",
-"x": "Cuarta entrega de bootlegs, con Lao, Debit, OMAAR, Wasted Fates, TAYHANA, Imaabs, Zutzut y más.",
-"c": [],
+"x": "La cuarta entrega captura la geografía cada vez más amplia de la comunidad de NAAFI. Tribal guarachero, UK funky, funk brasileño, trap y los sonidos emergentes del neoperreo conviven en intervenciones de artistas como Jubilee, Tygapaw, OMAAR, DEBIT y Tayhana. Material pop conocido se saca de su contexto original y queda disponible para otros cuerpos, territorios y formas de experiencia colectiva.",
+"c": [
+[
+"Master",
+"Paul Marmota & Lao"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Mareo (Lao Remix On The Floor Bootleg)",
@@ -4683,12 +5127,21 @@
 176
 ]
 ],
-"xe": "Fourth installment of bootlegs, with Lao, Debit, OMAAR, Wasted Fates, TAYHANA, Imaabs, Zutzut and more."
+"xe": "The fourth installment captures the expanding geography of NAAFI's community. Tribal guarachero, UK funky, Brazilian funk, trap and the emerging sounds of neoperreo coexist through interventions by artists including Jubilee, Tygapaw, OMAAR, DEBIT and Tayhana. Familiar pop material is displaced from its original context and made available to other bodies, territories and forms of collective experience."
 },
 "album=3354721976": {
 "f": "2016-08-05",
-"x": "Dos temas de Füete Billete entre el reggaetón y el trap, con mucho autotune. En “Una Changa” participa Yung Beef.",
-"c": [],
+"x": "Mucho antes de que el trap latino se volviera una industria global, el trío puertorriqueño Füete Billete ya estaba transformando el rap en español con el trap del sur de Estados Unidos, el reggaetón y el habla callejera boricua. En TRÅ, combinan un track titular nocturno y de combustión lenta con el exceso de Auto-Tune de “Una Changa”, con Yung Beef, y documentan los intercambios underground que conectan Puerto Rico, México y España.",
+"c": [
+[
+"Master",
+"Jeremy Cox"
+],
+[
+"Cover Art",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "TRÅ",
@@ -4699,7 +5152,7 @@
 255
 ]
 ],
-"xe": "Two tracks by Füete Billete between reggaeton and trap, heavy on the autotune. Yung Beef guests on “Una Changa”."
+"xe": "Long before Latin trap became a global industry, Puerto Rican trio Füete Billete was reshaping Spanish-language rap through Southern US trap, reggaetón and Boricua street vernacular. On TRÅ, they pair a nocturnal, slow-burning title track with the Auto-Tuned excess of “Una Changa”, featuring Yung Beef, documenting the underground exchanges connecting Puerto Rico, Mexico and Spain."
 },
 "album=3496116412": {
 "f": "2014-10-20",
@@ -4748,15 +5201,19 @@
 },
 "album=3879686254": {
 "f": "2014-04-21",
-"x": "",
+"x": "Uno de los primeros hitos del catálogo de NAAFI, Catedral captura la exploración de LAO sobre la relación entre texturas electrónicas envolventes y estructuras rítmicas latinoamericanas. Publicado en los años en que se formaba la escena de club experimental de la Ciudad de México, el EP ayudó a definir un vocabulario sonoro que sería central en las producciones posteriores de NAAFI.",
 "c": [
 [
-"Arte",
-"Clifford Sage"
+"Production and Mix",
+"Lao"
 ],
 [
-"Mezcla",
-"Wasted Fates"
+"Master",
+"Jeremy Cox"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -4784,14 +5241,15 @@
 "Dissolved Space",
 343
 ]
-]
+],
+"xe": "An early landmark in NAAFI’s catalogue, Catedral captures LAO’s exploration of the relationship between immersive electronic textures and Latin American rhythmic structures. Released during the formative years of Mexico City’s experimental club scene, the EP helped articulate a sonic vocabulary that would become central to NAAFI’s subsequent productions."
 },
 "album=1513659808": {
 "f": "2015-04-27",
-"x": "Cuatro temas de Imaabs y un remix de Lao a “Densidad Cero”.",
+"x": "Uno de los primeros documentos del vocabulario de club periférico de NAAFI, Distancia traza conexiones sonoras entre Santiago, Monterrey y la Ciudad de México. Imaabs reconfigura dembow, grime, ritmos tribales y Jersey club con disonancia sintética, fragmentación rítmica y atmósferas inquietantes. Con un remix de LAO, el EP explora la cercanía entre el éxtasis de la pista y el horror sonoro.",
 "c": [
 [
-"Producción y mezcla",
+"Production & Mix",
 "Imaabs"
 ],
 [
@@ -4799,12 +5257,8 @@
 "Jeremy Cox"
 ],
 [
-"Arte",
-"Ramiro Chaves"
-],
-[
-"Láser 3D",
-"Top Show"
+"Cover Art",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -4829,14 +5283,14 @@
 201
 ]
 ],
-"xe": "Four tracks by Imaabs and a Lao remix of “Densidad Cero”."
+"xe": "An early document of NAAFI’s peripheral club vocabulary, Distancia traces sonic connections between Santiago, Monterrey and Mexico City. Imaabs reconfigures dembow, grime, tribal rhythms and Jersey club through synthetic dissonance, rhythmic fragmentation and unsettling atmospheres. Completed by a remix from LAO, the EP explores the proximity between dancefloor ecstasy and sonic horror."
 },
 "album=3217097799": {
 "f": "2016-11-16",
-"x": "Grabado en el estudio de Red Bull Music Academy, con el chelo de Felicia Morales y la voz de Lía Nadja sobre un dembow roto. Incluye “Mordaza” y un remix de M.E.S.H.",
+"x": "Extravío lleva la exploración de Imaabs de la música de club industrial a territorios más cinematográficos e íntimos. Con la voz procesada de Lía Nadja y el violonchelo de Felicia Morales, el track titular se despliega sobre ritmos de dembow fracturados y texturas metálicas. La austeridad percusiva de “Mordaza” y la reinterpretación espectral de M.E.S.H. completan un EP suspendido entre el ritual, la vulnerabilidad y la violencia rítmica.",
 "c": [
 [
-"Mezcla",
+"Production and Mix",
 "Imaabs"
 ],
 [
@@ -4844,12 +5298,8 @@
 "Jeremy Cox"
 ],
 [
-"Arte",
-"Mexican Jihad"
-],
-[
-"Foto",
-"Cuauhtémoc García"
+"Cover Art",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -4866,12 +5316,25 @@
 279
 ]
 ],
-"xe": "Recorded at the Red Bull Music Academy studio, with Felicia Morales on cello and Lía Nadja’s voice over fractured dembow. Includes “Mordaza” and a remix by M.E.S.H."
+"xe": "Extravío expands Imaabs’ exploration of industrial club music into more cinematic and intimate territories. Featuring Lía Nadja’s processed vocals and Felicia Morales’ cello, the title track unfolds against fractured dembow rhythms and metallic textures. The percussive austerity of “Mordaza” and M.E.S.H.’s spectral reinterpretation complete an EP suspended between ritual, vulnerability and rhythmic violence."
 },
 "album=2759995802": {
 "f": "2015-12-11",
-"x": "",
-"c": [],
+"x": "Inspirado en el sonido del Nissan GT-R R35, OMAAR convierte la ingeniería automotriz en material rítmico. En dos tracks, el encendido y la aceleración del motor se vuelven la base de una primera exploración de la velocidad, la maquinaria y la música de club.",
+"c": [
+[
+"Production and Mix",
+"Omaar"
+],
+[
+"Master",
+"Jeremy Cox"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "GTR Startup",
@@ -4881,27 +5344,24 @@
 "GTR Acceleration",
 220
 ]
-]
+],
+"xe": "Inspired by the sound of the Nissan GT-R R35, OMAAR transforms automotive engineering into rhythmic material. Across two tracks, the ignition and acceleration of its engine become the basis for an early exploration of speed, machinery and club music."
 },
 "album=2260178889": {
 "f": "2014-12-08",
 "x": "Cuatro temas de OMAAR y un remix de Massacooramaan.",
 "c": [
 [
-"Producción y mezcla",
-"OMAAR"
+"Production and Mix",
+"Omaar"
 ],
 [
 "Master",
-"Fat Mastering"
+"Jeremy Cox"
 ],
 [
-"Arte",
-"PJ Rountree y Mexican Jihad"
-],
-[
-"Leds",
-"Top Show"
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -4933,16 +5393,24 @@
 "x": "La chilena Kali Mutsa e Imaabs en cinco temas. Tomasa del Real canta en “Lady Dragon”.",
 "c": [
 [
-"Arte",
+"Composition",
+"Kali Mutsa & Imaabs"
+],
+[
+"Production & Mix",
+"Imaabs"
+],
+[
+"Master",
+"Jeremy Cox"
+],
+[
+"Art",
 "Orly Anan"
 ],
 [
-"Foto",
-"José Espínola"
-],
-[
-"Producción",
-"Brutal Inc"
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -5003,15 +5471,23 @@
 },
 "album=3832246852": {
 "f": "2017-04-28",
-"x": "",
+"x": "En cinco tracks, Perfil pone bachata, reggaetón, ballroom, grime y baile funk en contacto con texturas industriales y síntesis distorsionada. De las estructuras rítmicas aceleradas del track titular a la contención y la presión de graves de “Dudoso”, LAO explora la tensión entre la inmediatez física de la pista y sus posibilidades sonoras más desorientadoras.",
 "c": [
 [
-"Arte",
-"Sangree – The Oracle (2016). Cortesía de los artistas y Galería Yautepec."
+"Production & Mix",
+"Lao"
 ],
 [
 "Master",
 "Jeremy Cox"
+],
+[
+"Art",
+"The Oracle By Sangree"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -5035,19 +5511,24 @@
 "Melting Scheme",
 300
 ]
-]
+],
+"xe": "Across five tracks, Perfil brings bachata, reggaeton, ballroom, grime and baile funk into contact with industrial textures and distorted synthesis. From the accelerated rhythmic structures of its title track to the restraint and low-end pressure of “Dudoso”, LAO explores the tension between the physical immediacy of the dancefloor and its more disorienting sonic possibilities."
 },
 "album=2147229050": {
 "f": "2017-02-24",
-"x": "",
+"x": "Pensado como una narración continua en seis tracks, Placas explora las dimensiones afectivas de la música de club experimental. ZUTZUT trabaja con la paranoia, la tensión y momentos de belleza frágil, y deja que el peso emocional del material defina su desarrollo rítmico y formal.",
 "c": [
 [
-"Arte",
-"Ídolo II – Tezontle Studio"
+"Production and Mix",
+"Lao"
 ],
 [
 "Master",
 "Jeremy Cox"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
 ]
 ],
 "l": [
@@ -5075,12 +5556,22 @@
 "Torque",
 295
 ]
-]
+],
+"xe": "Conceived as a continuous narrative across six tracks, Placas explores the affective dimensions of experimental club music. ZUTZUT works through paranoia, tension and moments of fragile beauty, allowing the emotional weight of the material to determine its rhythmic and formal development."
 },
 "album=3476589225": {
 "f": "2016-07-20",
-"x": "Tercera entrega de bootlegs, con Lechuga Zafiro, Imaabs, Santa Muerte, Zakmatic, Zutzut y más.",
-"c": [],
+"x": "Pensada alrededor de la idea de los palazos, PIRATA 3 reúne una red creciente de productores de toda Latinoamérica y más allá. Dembow dominicano, funk brasileño, reggaetón, hard trance y R&B se reconfiguran como herramientas inmediatas para la pista, y capturan la intensidad colectiva de las fiestas de NAAFI y su eco cada vez mayor en los circuitos de club internacionales.",
+"c": [
+[
+"Master",
+"Paul Marmota & Lao"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "LA GOZADERA (LECHUGA ZAFIRO CUMBRE LATINX TOOL)",
@@ -5195,12 +5686,21 @@
 304
 ]
 ],
-"xe": "Third installment of bootlegs, with Lechuga Zafiro, Imaabs, Santa Muerte, Zakmatic, Zutzut and more."
+"xe": "Conceived around the idea of palazos, PIRATA 3 brings together a growing network of producers across Latin America and beyond. Dominican dembow, Brazilian funk, reggaeton, hard trance and R&B are reconfigured into immediate dancefloor tools, capturing the collective intensity of NAAFI's parties and their increasing resonance across international club circuits."
 },
 "album=3937004590": {
 "f": "2015-07-28",
-"x": "Segunda entrega de bootlegs, con Paul Marmota, Lao, Zutzut, Imaabs, Lechuga Zafiro y más.",
-"c": [],
+"x": "Con su segunda entrega, NAAFI amplió el alcance de sus operaciones piratas. El reggaetón puertorriqueño, el pop mexicano y el R&B contemporáneo chocan con las producciones de Lotic, Rabit y otros contemporáneos del club experimental. PIRATA 2 documenta un momento en que escenas underground dispersas geográficamente empezaron a articular un lenguaje común a través del ritmo, la apropiación y el intercambio digital.",
+"c": [
+[
+"Master",
+"Paul Marmota & Lao"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "My Jam x Nuestro Combo (Paul Marmota Pirata Mix)",
@@ -5291,12 +5791,21 @@
 232
 ]
 ],
-"xe": "Second installment of bootlegs, with Paul Marmota, Lao, Zutzut, Imaabs, Lechuga Zafiro and more."
+"xe": "With its second installment, NAAFI expanded the scope of its pirate operations. Puerto Rican reggaeton, Mexican pop and contemporary R&B collide with the productions of Lotic, Rabit and other experimental club contemporaries. PIRATA 2 documents a moment when geographically dispersed underground scenes began articulating a shared language through rhythm, appropriation and digital exchange."
 },
 "album=1535110458": {
 "f": "2014-07-01",
-"x": "La primera entrega de los bootlegs de NAAFI: ediciones no oficiales de Zutzut, Lao, Imaabs, Paul Marmota, Smurphy, Zakmatic y más.",
-"c": [],
+"x": "La primera entrega de la serie bootleg de NAAFI nació del intercambio de edits entre su propia crew. Con intervenciones tempranas de ZUTZUT, LAO, Paul Marmota, Imaabs y Smurphy, PIRATA juntó reggaetón, R&B, tribal guarachero y música de club experimental en el mismo territorio rítmico, y estableció la piratería como un método colectivo de producción y circulación.",
+"c": [
+[
+"Master",
+"Paul Marmota & Lao"
+],
+[
+"Cover Design",
+"Alberto Bustamante"
+]
+],
 "l": [
 [
 "Tu no tiene view (ZUTZUT U MAKE ME WANNA )",
@@ -5347,6 +5856,6 @@
 192
 ]
 ],
-"xe": "The first installment of NAAFI’s bootlegs: unofficial edits by Zutzut, Lao, Imaabs, Paul Marmota, Smurphy, Zakmatic and more."
+"xe": "The first installment of NAAFI's bootleg series emerged from the exchange of edits among its own crew. Featuring early interventions by ZUTZUT, LAO, Paul Marmota, Imaabs and Smurphy, PIRATA brought reggaeton, R&B, tribal guarachero and experimental club music into the same rhythmic territory, establishing piracy as a collective method of production and circulation."
 }
 }
