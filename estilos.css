@@ -346,3 +346,10 @@ footer small { font-size: 14px; }
   html, #pista { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Géneros (etiquetas de Bandcamp) en las fichas del catálogo: cada uno filtra el catálogo */
+.ficha .gen { margin-top: 3px; font-size: .85em; opacity: .5; }
+.ficha .gen button { all: unset; cursor: pointer; }
+.ficha .gen button:focus-visible { outline: 2px solid; }
+.ficha .gen button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.lista .ficha .gen { display: none; }

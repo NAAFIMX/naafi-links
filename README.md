@@ -57,3 +57,5 @@ Actividad: `contador.js` también cuenta, en totales, plays, clics a plataformas
 Reporte mensual: `herramientas/reporte.js` saca los números del tablero de GoatCounter y `herramientas/reporte.py` hace el PDF. Los datos no van en este repositorio, que es público.
 
 Textos: se dice "hacer clic", no "picar".
+
+Géneros: `generos` en cada disco de `datos.js`, sacados de las etiquetas de Bandcamp de cada lanzamiento (limpias: sin ciudades, sin "Electronic", sin nombres; los más específicos primero y los generales como club o bass al final). Salen hasta 3 en la ficha del catálogo y como botones en la página del lanzamiento, y la ficha lleva la línea "Género" con todos. Cada uno lleva a naafi.mx/?genero=tribal, que filtra el catálogo; el buscador también busca por género. Si cambian las etiquetas en Bandcamp, se vuelven a leer y se arman las páginas.

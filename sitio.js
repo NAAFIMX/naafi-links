@@ -29,7 +29,7 @@ const firma = s => s.split(/( & |, )/).map((a, i) => (i % 2 || a === 'V/A' || a 
 const ficha = (d, clase = '') => `<article class="ficha ${clase}">
   ${caratula(d, 400)}
   <div class="texto">${d.artista
-    ? `<div class="nombre"><a ${d.pagina ? `href="${d.pagina}"` : destino(d)}><b>${escapa(d.titulo)}</b></a><span>${firma(d.artista)}</span></div>`
+    ? `<div class="nombre"><a ${d.pagina ? `href="${d.pagina}"` : destino(d)}><b>${escapa(d.titulo)}</b></a><span>${firma(d.artista)}</span>${d.generos ? `<span class="gen">${d.generos.slice(0, 3).map(g => `<button type="button" data-genero="${escapa(g)}">${escapa(g)}</button>`).join(' · ')}</span>` : ''}</div>`
     : `<a class="nombre" ${destino(d)}><b>${escapa(d.titulo)}</b><span>${escapa(d.detalle)}</span></a>`}${compartir(d)}</div></article>`;
 const paginaNTS = ruta => `https://www.nts.live/shows/naafi/episodes/${encodeURIComponent(ruta)}`;
 
@@ -74,7 +74,7 @@ function traduce() {
     e.dataset.es ??= e.textContent;
     e.textContent = t(e.dataset.es, e.dataset.en);
   });
-  $('busca').placeholder = t('Buscar artista o título', 'Search artist or title');
+  $('busca').placeholder = t('Buscar artista, título o género', 'Search artist, title or genre');
   $('busca').setAttribute('aria-label', $('busca').placeholder);
   $('antes').setAttribute('aria-label', t('Anterior', 'Previous'));
   $('sigue').setAttribute('aria-label', t('Siguiente', 'Next'));
@@ -140,20 +140,22 @@ marcaPunto();
 /* ---------- Catálogo ---------- */
 let filtro = '';        // '' = vista corta, 'todo' o 'compilaciones'
 let artistaElegido = '';
+let generoElegido = '';  // naafi.mx/?genero=tribal: los géneros vienen de las etiquetas de Bandcamp ("generos" en datos.js)
 
 function pintaCatalogo() {
   const texto = sinAcentos($('busca').value.trim());
   const encontrados = discos.filter(d =>
     (filtro !== 'compilaciones' || d.compilacion) &&
     (!artistaElegido || d.artistas.includes(artistaElegido)) &&
-    (!texto || sinAcentos(`${d.titulo} ${d.artista}`).includes(texto)));
-  const filtrado = Boolean(texto || artistaElegido || filtro === 'compilaciones');
+    (!generoElegido || (d.generos || []).includes(generoElegido)) &&
+    (!texto || sinAcentos(`${d.titulo} ${d.artista} ${(d.generos || []).join(' ')}`).includes(texto)));
+  const filtrado = Boolean(texto || artistaElegido || generoElegido || filtro === 'compilaciones');
   const corto = !filtrado && filtro !== 'todo';
   const tope = $('lista').classList.contains('lista') ? DISCOS_EN_LISTA : FILAS_CATALOGO * columnas('lista');
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
   $('lista').innerHTML = visibles.map(d => ficha({
-    url: urlBandcamp(d.ruta), pagina: d.multi && `https://naafi.mx/${d.multi}/`, comparte: linkDe(d), foto: d.foto, titulo: d.titulo, artista: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`,
+    url: urlBandcamp(d.ruta), pagina: d.multi && `https://naafi.mx/${d.multi}/`, comparte: linkDe(d), foto: d.foto, titulo: d.titulo, artista: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`, generos: d.generos && generoElegido && d.generos.includes(generoElegido) ? [generoElegido, ...d.generos.filter(g => g !== generoElegido)] : d.generos,
   })).join('');
 
   const n = encontrados.length;
@@ -164,7 +166,7 @@ function pintaCatalogo() {
   $('cuenta').innerHTML = `<span>${cuenta}</span>${filtrado ? `<button data-filtro="todo">${t('Ver todo', 'Show all')}</button>` : ''}`;
 
   // Con un artista escogido, la sección lleva su nombre y suma su merch y sus tapes
-  $('titulo-catalogo').textContent = artistaElegido || t('Catálogo', 'Catalog');
+  $('titulo-catalogo').textContent = artistaElegido || (generoElegido && generoElegido[0].toUpperCase() + generoElegido.slice(1)) || t('Catálogo', 'Catalog');
   pintaRedes();
   const suyos = artistaElegido ? productos.filter(p => p.artista.split(/ & |, /).includes(artistaElegido)) : [];
   $('merch-artista').hidden = !suyos.length;
@@ -194,25 +196,29 @@ function pintaRedes() {
   }).join('');
 }
 
-function muestra({ nuevoFiltro = '', artista = '' } = {}) {
+function muestra({ nuevoFiltro = '', artista = '', genero = '' } = {}) {
   filtro = nuevoFiltro;
   artistaElegido = artista;
+  generoElegido = genero;
   $('busca').value = '';
   ponDireccion();
   pintaCatalogo();
 }
 // naafi.mx/?artista=Lao abre directo en ese artista; es a donde mandan los nombres en las páginas de lanzamientos
 function ponDireccion() {
-  try { history.replaceState(history.state, '', artistaElegido ? `?artista=${encodeURIComponent(artistaElegido)}` : location.pathname); } catch {}
+  const q = artistaElegido ? `?artista=${encodeURIComponent(artistaElegido)}` : generoElegido ? `?genero=${encodeURIComponent(generoElegido)}` : location.pathname;
+  try { history.replaceState(history.state, '', q); } catch {}
   window.cuentaVisita?.();
 }
 
 $('catalogo').addEventListener('click', e => {
   const elegido = e.target.dataset.filtro;
   if (elegido) muestra({ nuevoFiltro: elegido });
+  const genero = e.target.dataset.genero;
+  if (genero) { muestra({ genero }); $('catalogo').scrollIntoView(); }
 });
 $('busca').oninput = () => {
-  if (artistaElegido) { artistaElegido = ''; ponDireccion(); }
+  if (artistaElegido || generoElegido) { artistaElegido = ''; generoElegido = ''; ponDireccion(); }
   if (filtro === 'todo') filtro = '';
   pintaCatalogo();
 };
@@ -431,7 +437,7 @@ function pintaResultados() {
   if (!texto) { $('resultados').innerHTML = ''; return; }
   const busca = (lista, donde, campo, tope) => recientes(lista.filter(x => simple(donde(x)).includes(texto)), texto, campo, tope);
   const arts = busca(artistas, x => x[0], x => x[0], RESULTADOS.artistas);
-  const lanz = busca(discos, d => `${d.titulo} ${d.artista}`, d => d.titulo, RESULTADOS.discos);
+  const lanz = busca(discos, d => `${d.titulo} ${d.artista} ${(d.generos || []).join(' ')}`, d => d.titulo, RESULTADOS.discos);
   // Merch y ediciones físicas: también por tipo (playera, vinilo, CD, casete…), en los dos idiomas. Lo agotado va al final
   const prods = busca(productos, p => `${p.titulo} ${p.artista || ''} ${(TIPOS[p.tipo] || [p.tipo || '']).join(' ')}`, p => p.titulo, productos.length)
     .sort((x, y) => Boolean(y.precio) - Boolean(x.precio)).slice(0, RESULTADOS.productos);
@@ -527,10 +533,15 @@ const pedido = () => {
   const p = sinAcentos(new URLSearchParams(location.search).get('artista') || '');
   return (p && discos.flatMap(d => d.artistas).find(a => sinAcentos(a) === p)) || '';
 };
+const pedidoGenero = () => {
+  const p = sinAcentos(new URLSearchParams(location.search).get('genero') || '');
+  return (p && discos.flatMap(d => d.generos || []).find(g => sinAcentos(g) === p)) || '';
+};
 const baja = () => $('catalogo').scrollIntoView({ behavior: 'instant' });
 artistaElegido = pedido();
+generoElegido = artistaElegido ? '' : pedidoGenero();
 traduce();
-if (artistaElegido) {
+if (artistaElegido || generoElegido) {
   // El carrusel y las fotos terminan de acomodarse después: se baja al cargar y se corrige al final
   baja();
   if (document.readyState !== 'complete') addEventListener('load', baja, { once: true });
@@ -541,11 +552,11 @@ Repro.alVolver = atras => {
   try { guardado = localStorage.getItem('naafi-idioma'); } catch {}
   const cambia = guardado && (guardado === 'en') !== ingles;
   if (cambia) ingles = !ingles;
-  if (!atras || pedido() !== artistaElegido) muestra({ artista: pedido() });
+  if (!atras || pedido() !== artistaElegido || pedidoGenero() !== generoElegido) muestra({ artista: pedido(), genero: pedido() ? '' : pedidoGenero() });
   if (cambia) traduce();
   document.documentElement.lang = t('es', 'en');
   dispatchEvent(new Event('resize'));
-  if (!atras && artistaElegido) baja();
+  if (!atras && (artistaElegido || generoElegido)) baja();
 };
 
 /* ---------- Al cambiar el tamaño de la ventana, las filas se vuelven a completar ---------- */

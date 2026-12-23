@@ -121,3 +121,9 @@
 }
 @media (prefers-color-scheme: dark) { .pg .resto { border-top: 1px solid #333; } }
 @media (prefers-reduced-motion: reduce) { .pg .tira { scroll-behavior: auto; } }
+
+/* Géneros: etiquetas de Bandcamp ("generos" en datos.js). Llevan al catálogo de ese género */
+.pg .generos { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.pg .generos a { border: 1.5px solid currentColor; border-radius: 999px; padding: 5px 14px 6px; font-size: 16px; line-height: 1; }
+.pg .generos a:active { opacity: .6; }
+@media (hover: hover) { .pg .generos a:hover { background: #fff; color: #000; border-color: #fff; } }
