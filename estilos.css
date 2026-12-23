@@ -315,6 +315,7 @@ footer small { font-size: 14px; }
 @media (max-width: 640px) {
   #circulos-portada .completo { position: absolute; width: 0; height: 0; }
   #circulos-portada .mitad { display: block; }
+  #circulos-portada .mitad + .mitad { display: none; } /* en celular, solo dos líneas de círculos */
 }
 @media (max-width: 760px) {
   .acerca, #newsletter { grid-template-columns: minmax(0, 1fr); }
