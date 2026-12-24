@@ -146,6 +146,7 @@ let artistaElegido = '';  // sale cuando hay un solo artista escogido: el catál
    La dirección los guarda: naafi.mx/?genero=tribal,dembow&pais=México&anio=2016&orden=viejo */
 const CRITERIOS = {
   genero: ['Género', 'Genre'],
+  artista: ['Artista', 'Artist'],
   formato: ['Formato', 'Format'],
   pais: ['País', 'Country'],
   anio: ['Año', 'Year'],
@@ -162,7 +163,7 @@ const PAISES_EN = {
   'Francia': 'France', 'Brasil': 'Brazil', 'Italia': 'Italy', 'España': 'Spain', 'Alemania': 'Germany', 'Turquía': 'Turkey',
   'Suiza': 'Switzerland', 'Bélgica': 'Belgium', 'Sudáfrica': 'South Africa', 'Perú': 'Peru',
 };
-const elegidos = { genero: new Set(), formato: new Set(), pais: new Set(), anio: new Set(), artista: new Set() };  // artista no tiene botón: llega por ?artista= o al hacer clic en un nombre
+const elegidos = { genero: new Set(), artista: new Set(), formato: new Set(), pais: new Set(), anio: new Set() };
 let orden = 'nuevo';
 let critAbierto = '';      // en computadora: el filtro cuyo recuadro está abierto
 let filtrosAbiertos = false; // en celular: todos los filtros se despliegan juntos
@@ -269,12 +270,14 @@ function opciones(c) {
   const lista = [...n];
   if (c === 'anio') return lista.sort(([a], [b]) => b - a);
   if (c === 'formato') return lista.sort(([a], [b]) => FORMATOS.indexOf(a) - FORMATOS.indexOf(b));
+  if (c === 'artista') return lista.filter(([v]) => v !== 'V/A' && v !== 'N.A.A.F.I').sort(([a], [b]) => porNombre(a, b));
   return lista.sort(([a, x], [b, y]) => y - x || porNombre(a, b));
 }
 function chipsDe(c) {
   if (c === 'orden') return `<div class="chips">${Object.entries(ORDENES).map(([v, [es, en]]) =>
     `<button type="button" data-c="orden" data-v="${v}" aria-pressed="${orden === v}">${t(es, en)}</button>`).join('')}</div>`;
-  return `<div class="chips">${opciones(c).map(([v, n]) =>
+  const busca = c === 'artista' ? `<input class="busca-crit" type="search" placeholder="${t('Buscar artista', 'Search artist')}" aria-label="${t('Buscar artista', 'Search artist')}">` : '';
+  return `${busca}<div class="chips">${opciones(c).map(([v, n]) =>
     `<button type="button" data-c="${c}" data-v="${escapa(v)}" aria-pressed="${elegidos[c].has(v)}"${!n && !elegidos[c].has(v) ? ' hidden' : ''}>${escapa(nombreValor(c, v))}<small>${n}</small></button>`).join('')}</div>`;
 }
 const nombreCrit = c => c === 'orden' ? t('Orden', 'Order') : t(...CRITERIOS[c]);
@@ -342,6 +345,13 @@ $('criterios').addEventListener('click', e => {
   if (c === 'orden') orden = v;
   else elegidos[c].has(v) ? elegidos[c].delete(v) : elegidos[c].add(v);
   cambiaFiltros();
+});
+$('criterios').addEventListener('input', e => {
+  if (!e.target.matches('.busca-crit')) return;
+  const q = sinAcentos(e.target.value.trim());
+  e.target.nextElementSibling.querySelectorAll('button').forEach(b => {
+    b.style.display = !q || sinAcentos(b.dataset.v).includes(q) ? '' : 'none';
+  });
 });
 $('activos').addEventListener('click', e => {
   const b = e.target.closest('button');

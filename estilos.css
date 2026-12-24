@@ -356,7 +356,7 @@ footer small { font-size: 14px; }
 .lista .ficha .gen { display: none; }
 
 /* ---------- Fonoteca: filtros del catálogo ---------- */
-.criterios { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 0 0 12px; }
+.criterios { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 0 0 12px; }
 .criterios > button { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 48px; padding: 0 20px; border: 2px solid var(--tinta); border-radius: 99px; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .criterios > button span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .criterios > button::after { content: ""; flex: none; width: 8px; height: 8px; border-right: 2px solid; border-bottom: 2px solid; transform: translateY(-3px) rotate(45deg); }
@@ -370,7 +370,7 @@ footer small { font-size: 14px; }
 .panel-crit .chips button { display: inline-flex; align-items: baseline; min-height: 0; gap: 5px; padding: 6px 12px 7px; border: 1.5px solid currentColor; border-radius: 99px; background: transparent; color: inherit; font: inherit; font-size: 15px; line-height: 1.1; cursor: pointer; }
 .panel-crit .chips button[aria-pressed="true"] { background: var(--tinta); color: var(--fondo); border-color: var(--tinta); }
 .panel-crit .chips small { opacity: .55; }
-.panel-crit .busca-crit { width: 100%; min-height: 42px; margin-bottom: 12px; padding: 0 16px; border: 2px solid var(--tinta); border-radius: 99px; background: transparent; color: inherit; font: inherit; }
+.panel-crit .busca-crit { outline: 0; width: 100%; min-height: 42px; margin-bottom: 12px; padding: 0 16px; border: 2px solid var(--tinta); border-radius: 99px; background: transparent; color: inherit; font: inherit; }
 .activos { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 4px; }
 .activos[hidden] { display: none; }
 .activos button { min-height: 0; padding: 6px 14px 7px; border: 0; border-radius: 99px; background: var(--tinta); color: var(--fondo); font: inherit; font-size: 15px; cursor: pointer; }
@@ -380,8 +380,11 @@ footer small { font-size: 14px; }
 @media (hover: hover) {
   .criterios > button:not(.activo):hover, .panel-crit .chips button:not([aria-pressed="true"]):hover { background: var(--tinta); color: var(--fondo); }
 }
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
   .criterios > button { padding: 0 14px; font-size: 15px; }
+}
+@media (max-width: 900px) and (min-width: 641px) {
+  .criterios { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   .criterios { grid-template-columns: minmax(0, 1fr); }
