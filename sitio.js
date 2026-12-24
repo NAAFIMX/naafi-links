@@ -362,7 +362,8 @@ $('activos').addEventListener('click', e => {
 });
 // El recuadro se cierra al hacer clic fuera o con Esc
 document.addEventListener('click', e => {
-  if (critAbierto && !e.target.closest('#criterios')) { critAbierto = ''; pintaCriterios(); }
+  // composedPath: el botón o la opción a la que se le hizo clic ya se volvió a pintar, pero sigue contando como dentro
+  if (critAbierto && !e.composedPath().includes($('criterios'))) { critAbierto = ''; pintaCriterios(); }
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && (critAbierto || filtrosAbiertos)) { critAbierto = ''; filtrosAbiertos = false; pintaCriterios(); }
