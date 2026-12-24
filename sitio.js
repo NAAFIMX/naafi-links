@@ -139,23 +139,56 @@ marcaPunto();
 
 /* ---------- Catálogo ---------- */
 let filtro = '';        // '' = vista corta, 'todo' o 'compilaciones'
-let artistaElegido = '';
-let generoElegido = '';  // naafi.mx/?genero=tribal: los géneros vienen de las etiquetas de Bandcamp ("generos" en datos.js)
+let artistaElegido = '';  // sale cuando hay un solo artista escogido: el catálogo lleva su nombre, redes, merch y tapes
+
+/* Fonoteca: filtros que se combinan. Dentro de un filtro suman (tribal o dembow); entre filtros se cruzan (tribal y México).
+   Géneros: etiquetas de Bandcamp ("generos" en datos.js). País: el lugar del lanzamiento en Bandcamp ("pais"). Año: "anio".
+   La dirección los guarda: naafi.mx/?genero=tribal,dembow&pais=México&anio=2016&orden=viejo */
+const CRITERIOS = {
+  genero: ['Género', 'Genre'],
+  artista: ['Artista', 'Artist'],
+  pais: ['País', 'Country'],
+  anio: ['Año', 'Year'],
+};
+const ORDENES = {
+  nuevo: ['Más nuevo', 'Newest'],
+  viejo: ['Más viejo', 'Oldest'],
+  artista: ['Artista A–Z', 'Artist A–Z'],
+  titulo: ['Título A–Z', 'Title A–Z'],
+};
+const PAISES_EN = {
+  'México': 'Mexico', 'Estados Unidos': 'United States', 'Japón': 'Japan', 'Países Bajos': 'Netherlands', 'Reino Unido': 'United Kingdom',
+  'Francia': 'France', 'Brasil': 'Brazil', 'Italia': 'Italy', 'España': 'Spain', 'Alemania': 'Germany', 'Turquía': 'Turkey',
+  'Suiza': 'Switzerland', 'Bélgica': 'Belgium', 'Sudáfrica': 'South Africa', 'Perú': 'Peru',
+};
+const elegidos = { genero: new Set(), artista: new Set(), pais: new Set(), anio: new Set() };
+let orden = 'nuevo';
+let critAbierto = '';      // en computadora: el filtro cuyo recuadro está abierto
+let filtrosAbiertos = false; // en celular: todos los filtros se despliegan juntos
+const enCelular = matchMedia('(max-width: 640px)');
+const valoresDe = (d, c) => c === 'genero' ? (d.generos || []) : c === 'artista' ? d.artistas : c === 'pais' ? (d.pais ? [d.pais] : []) : [String(d.anio)];
+const nombreValor = (c, v) => c === 'pais' ? t(v, PAISES_EN[v] || v) : v;
+const pasaFiltros = (d, sin = '') => Object.entries(elegidos).every(([c, s]) => c === sin || !s.size || valoresDe(d, c).some(v => s.has(v)));
+const hayFiltros = () => Object.values(elegidos).some(s => s.size);
+const sincroniza = () => { artistaElegido = elegidos.artista.size === 1 ? [...elegidos.artista][0] : ''; };
+const porNombre = (a, b) => a.localeCompare(b, 'es', { sensitivity: 'base' });
 
 function pintaCatalogo() {
   const texto = sinAcentos($('busca').value.trim());
   const encontrados = discos.filter(d =>
     (filtro !== 'compilaciones' || d.compilacion) &&
-    (!artistaElegido || d.artistas.includes(artistaElegido)) &&
-    (!generoElegido || (d.generos || []).includes(generoElegido)) &&
+    pasaFiltros(d) &&
     (!texto || sinAcentos(`${d.titulo} ${d.artista} ${(d.generos || []).join(' ')}`).includes(texto)));
-  const filtrado = Boolean(texto || artistaElegido || generoElegido || filtro === 'compilaciones');
+  if (orden === 'viejo') encontrados.reverse();
+  if (orden === 'artista') encontrados.sort((a, b) => porNombre(a.artista, b.artista) || porNombre(a.titulo, b.titulo));
+  if (orden === 'titulo') encontrados.sort((a, b) => porNombre(a.titulo, b.titulo));
+  const filtrado = Boolean(texto || hayFiltros() || orden !== 'nuevo' || filtro === 'compilaciones');
   const corto = !filtrado && filtro !== 'todo';
   const tope = $('lista').classList.contains('lista') ? DISCOS_EN_LISTA : FILAS_CATALOGO * columnas('lista');
   const visibles = corto ? encontrados.slice(0, tope) : encontrados;
 
   $('lista').innerHTML = visibles.map(d => ficha({
-    url: urlBandcamp(d.ruta), pagina: d.multi && `https://naafi.mx/${d.multi}/`, comparte: linkDe(d), foto: d.foto, titulo: d.titulo, artista: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`, generos: d.generos && generoElegido && d.generos.includes(generoElegido) ? [generoElegido, ...d.generos.filter(g => g !== generoElegido)] : d.generos,
+    url: urlBandcamp(d.ruta), pagina: d.multi && `https://naafi.mx/${d.multi}/`, comparte: linkDe(d), foto: d.foto, titulo: d.titulo, artista: d.artista, suena: d.bandcamp && `data-disco="${d.ruta}"`, generos: d.generos && [...d.generos.filter(g => elegidos.genero.has(g)), ...d.generos.filter(g => !elegidos.genero.has(g))],
   })).join('');
 
   const n = encontrados.length;
@@ -166,7 +199,9 @@ function pintaCatalogo() {
   $('cuenta').innerHTML = `<span>${cuenta}</span>${filtrado ? `<button data-filtro="todo">${t('Ver todo', 'Show all')}</button>` : ''}`;
 
   // Con un artista escogido, la sección lleva su nombre y suma su merch y sus tapes
-  $('titulo-catalogo').textContent = artistaElegido || (generoElegido && generoElegido[0].toUpperCase() + generoElegido.slice(1)) || t('Catálogo', 'Catalog');
+  const soloGenero = elegidos.genero.size === 1 && !elegidos.artista.size && !elegidos.pais.size && !elegidos.anio.size && [...elegidos.genero][0];
+  $('titulo-catalogo').textContent = artistaElegido || (soloGenero && soloGenero[0].toUpperCase() + soloGenero.slice(1)) || t('Catálogo', 'Catalog');
+  pintaCriterios();
   pintaRedes();
   const suyos = artistaElegido ? productos.filter(p => p.artista.split(/ & |, /).includes(artistaElegido)) : [];
   $('merch-artista').hidden = !suyos.length;
@@ -198,15 +233,20 @@ function pintaRedes() {
 
 function muestra({ nuevoFiltro = '', artista = '', genero = '' } = {}) {
   filtro = nuevoFiltro;
-  artistaElegido = artista;
-  generoElegido = genero;
+  Object.values(elegidos).forEach(s => s.clear());
+  if (artista) elegidos.artista.add(artista);
+  if (genero) elegidos.genero.add(genero);
+  orden = 'nuevo';
+  sincroniza();
   $('busca').value = '';
   ponDireccion();
   pintaCatalogo();
 }
 // naafi.mx/?artista=Lao abre directo en ese artista; es a donde mandan los nombres en las páginas de lanzamientos
 function ponDireccion() {
-  const q = artistaElegido ? `?artista=${encodeURIComponent(artistaElegido)}` : generoElegido ? `?genero=${encodeURIComponent(generoElegido)}` : location.pathname;
+  const p = Object.entries(elegidos).filter(([, v]) => v.size).map(([c, v]) => `${c}=${[...v].map(encodeURIComponent).join(',')}`);
+  if (orden !== 'nuevo') p.push(`orden=${orden}`);
+  const q = p.length ? `?${p.join('&')}` : location.pathname;
   try { history.replaceState(history.state, '', q); } catch {}
   window.cuentaVisita?.();
 }
@@ -217,8 +257,116 @@ $('catalogo').addEventListener('click', e => {
   const genero = e.target.dataset.genero;
   if (genero) { muestra({ genero }); $('catalogo').scrollIntoView(); }
 });
+
+/* ---------- Fonoteca: botones de filtros, recuadros y filtros activos ---------- */
+function opciones(c) {
+  // Cuántos lanzamientos hay con cada valor, con los otros filtros ya puestos
+  const n = new Map();
+  discos.filter(d => (filtro !== 'compilaciones' || d.compilacion) && pasaFiltros(d, c))
+    .forEach(d => valoresDe(d, c).forEach(v => n.set(v, (n.get(v) || 0) + 1)));
+  elegidos[c].forEach(v => n.has(v) || n.set(v, 0));
+  const lista = [...n];
+  if (c === 'anio') return lista.sort(([a], [b]) => b - a);
+  if (c === 'artista') return lista.filter(([v]) => v !== 'V/A' && v !== 'N.A.A.F.I').sort(([a], [b]) => porNombre(a, b));
+  return lista.sort(([a, x], [b, y]) => y - x || porNombre(a, b));
+}
+function chipsDe(c) {
+  if (c === 'orden') return `<div class="chips">${Object.entries(ORDENES).map(([v, [es, en]]) =>
+    `<button type="button" data-c="orden" data-v="${v}" aria-pressed="${orden === v}">${t(es, en)}</button>`).join('')}</div>`;
+  const busca = c === 'artista' ? `<input class="busca-crit" type="search" placeholder="${t('Buscar artista', 'Search artist')}" aria-label="${t('Buscar artista', 'Search artist')}">` : '';
+  return `${busca}<div class="chips">${opciones(c).map(([v, n]) =>
+    `<button type="button" data-c="${c}" data-v="${escapa(v)}" aria-pressed="${elegidos[c].has(v)}"${!n && !elegidos[c].has(v) ? ' hidden' : ''}>${escapa(nombreValor(c, v))}<small>${n}</small></button>`).join('')}</div>`;
+}
+const nombreCrit = c => c === 'orden' ? t('Orden', 'Order') : t(...CRITERIOS[c]);
+function etiquetaCrit(c) {
+  if (c === 'orden') return t(...ORDENES[orden]);
+  const s = [...elegidos[c]];
+  return `${nombreCrit(c)}${s.length === 1 ? ` · ${nombreValor(c, s[0])}` : s.length ? ` · ${s.length}` : ''}`;
+}
+function pintaCriterios() {
+  const caja = $('criterios'), panel = $('panel-crit');
+  const activos = Object.values(elegidos).reduce((n, s) => n + s.size, 0);
+  caja.querySelectorAll('.crit').forEach(b => {
+    const c = b.dataset.crit;
+    b.innerHTML = `<span>${escapa(etiquetaCrit(c))}</span>`;
+    b.classList.toggle('activo', c === 'orden' ? orden !== 'nuevo' : elegidos[c].size > 0);
+    b.setAttribute('aria-expanded', critAbierto === c && !enCelular.matches);
+  });
+  const abre = caja.querySelector('.abre-filtros');
+  abre.innerHTML = `<span>${t('Filtros', 'Filters')}${activos ? ` · ${activos}` : ''}</span>`;
+  abre.classList.toggle('activo', activos > 0);
+  abre.setAttribute('aria-expanded', filtrosAbiertos);
+
+  const abiertas = new Set([...panel.querySelectorAll('details[open]')].map(x => x.dataset.c));
+  if (enCelular.matches) {
+    panel.hidden = !filtrosAbiertos;
+    panel.className = 'panel-crit acordeon';
+    panel.style.left = '';
+    if (filtrosAbiertos) {
+      const n = discos.filter(d => (filtro !== 'compilaciones' || d.compilacion) && pasaFiltros(d)).length;
+      panel.innerHTML = [...Object.keys(CRITERIOS), 'orden'].map(c => {
+        const valor = c === 'orden' ? t(...ORDENES[orden]) : [...elegidos[c]].map(v => nombreValor(c, v)).join(', ');
+        return `<details data-c="${c}"${abiertas.has(c) ? ' open' : ''}><summary><span>${nombreCrit(c)}</span><em>${escapa(valor)}</em></summary>${chipsDe(c)}</details>`;
+      }).join('') + `<button type="button" class="ver-filtros">${n === 1 ? t('Ver 1 lanzamiento', 'Show 1 release') : t(`Ver ${n} lanzamientos`, `Show ${n} releases`)}</button>`;
+    }
+  } else {
+    panel.hidden = !critAbierto;
+    panel.className = 'panel-crit';
+    if (critAbierto) {
+      panel.innerHTML = `<b>${nombreCrit(critAbierto)}</b>${chipsDe(critAbierto)}`;
+      const boton = caja.querySelector(`[data-crit="${critAbierto}"]`);
+      panel.style.left = `${Math.max(0, Math.min(boton.offsetLeft, caja.clientWidth - panel.offsetWidth))}px`;
+    }
+  }
+
+  const lista = Object.entries(elegidos).flatMap(([c, s]) => [...s].map(v => [c, v]));
+  $('activos').hidden = !lista.length;
+  $('activos').innerHTML = lista.map(([c, v]) =>
+    `<button type="button" data-quita="${c}" data-v="${escapa(v)}" aria-label="${t('Quitar', 'Remove')} ${escapa(nombreValor(c, v))}">${escapa(nombreValor(c, v))}</button>`).join('') +
+    (lista.length > 1 ? `<button type="button" class="quita-todo">${t('Quitar filtros', 'Clear filters')}</button>` : '');
+}
+function cambiaFiltros() {
+  sincroniza();
+  if (filtro === 'todo') filtro = '';
+  ponDireccion();
+  pintaCatalogo();
+}
+$('criterios').addEventListener('click', e => {
+  const crit = e.target.closest('.crit');
+  if (crit) { critAbierto = critAbierto === crit.dataset.crit ? '' : crit.dataset.crit; pintaCriterios(); return; }
+  if (e.target.closest('.abre-filtros')) { filtrosAbiertos = !filtrosAbiertos; pintaCriterios(); return; }
+  if (e.target.closest('.ver-filtros')) { filtrosAbiertos = false; pintaCriterios(); $('cuenta').scrollIntoView({ block: 'start' }); return; }
+  const chip = e.target.closest('[data-c]');
+  if (!chip || chip.tagName !== 'BUTTON') return;
+  const { c, v } = chip.dataset;
+  if (c === 'orden') orden = v;
+  else elegidos[c].has(v) ? elegidos[c].delete(v) : elegidos[c].add(v);
+  cambiaFiltros();
+});
+$('criterios').addEventListener('input', e => {
+  if (!e.target.matches('.busca-crit')) return;
+  const q = sinAcentos(e.target.value.trim());
+  e.target.nextElementSibling.querySelectorAll('button').forEach(b => {
+    b.style.display = !q || sinAcentos(b.dataset.v).includes(q) ? '' : 'none';
+  });
+});
+$('activos').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.classList.contains('quita-todo')) Object.values(elegidos).forEach(s => s.clear());
+  else elegidos[b.dataset.quita].delete(b.dataset.v);
+  cambiaFiltros();
+});
+// El recuadro se cierra al hacer clic fuera o con Esc
+document.addEventListener('click', e => {
+  if (critAbierto && !e.target.closest('#criterios')) { critAbierto = ''; pintaCriterios(); }
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && (critAbierto || filtrosAbiertos)) { critAbierto = ''; filtrosAbiertos = false; pintaCriterios(); }
+});
+enCelular.addEventListener('change', () => { critAbierto = ''; filtrosAbiertos = false; pintaCriterios(); });
 $('busca').oninput = () => {
-  if (artistaElegido || generoElegido) { artistaElegido = ''; generoElegido = ''; ponDireccion(); }
+  if (hayFiltros()) { Object.values(elegidos).forEach(x => x.clear()); sincroniza(); ponDireccion(); }
   if (filtro === 'todo') filtro = '';
   pintaCatalogo();
 };
@@ -529,19 +677,27 @@ document.querySelectorAll('a[href="#inicio"], a[href="#catalogo"]').forEach(a =>
   muestra();
 }));
 
-const pedido = () => {
-  const p = sinAcentos(new URLSearchParams(location.search).get('artista') || '');
-  return (p && discos.flatMap(d => d.artistas).find(a => sinAcentos(a) === p)) || '';
-};
-const pedidoGenero = () => {
-  const p = sinAcentos(new URLSearchParams(location.search).get('genero') || '');
-  return (p && discos.flatMap(d => d.generos || []).find(g => sinAcentos(g) === p)) || '';
+// Lee los filtros de la dirección (?artista=Lao, ?genero=tribal,dembow&pais=México…), sin importar acentos ni mayúsculas
+const pideDireccion = () => {
+  const q = new URLSearchParams(location.search);
+  const firma = () => Object.entries(elegidos).map(([c, s]) => `${c}:${[...s].join(',')}`).join('|') + orden;
+  const antes = firma();
+  Object.keys(elegidos).forEach(c => {
+    elegidos[c].clear();
+    const todos = [...new Set(discos.flatMap(d => valoresDe(d, c)))];
+    (q.get(c) || '').split(',').map(sinAcentos).filter(Boolean).forEach(p => {
+      const v = todos.find(x => sinAcentos(x) === p);
+      if (v) elegidos[c].add(v);
+    });
+  });
+  orden = ORDENES[q.get('orden')] ? q.get('orden') : 'nuevo';
+  sincroniza();
+  return firma() !== antes;
 };
 const baja = () => $('catalogo').scrollIntoView({ behavior: 'instant' });
-artistaElegido = pedido();
-generoElegido = artistaElegido ? '' : pedidoGenero();
+pideDireccion();
 traduce();
-if (artistaElegido || generoElegido) {
+if (hayFiltros()) {
   // El carrusel y las fotos terminan de acomodarse después: se baja al cargar y se corrige al final
   baja();
   if (document.readyState !== 'complete') addEventListener('load', baja, { once: true });
@@ -552,11 +708,12 @@ Repro.alVolver = atras => {
   try { guardado = localStorage.getItem('naafi-idioma'); } catch {}
   const cambia = guardado && (guardado === 'en') !== ingles;
   if (cambia) ingles = !ingles;
-  if (!atras || pedido() !== artistaElegido || pedidoGenero() !== generoElegido) muestra({ artista: pedido(), genero: pedido() ? '' : pedidoGenero() });
+  const cambio = pideDireccion();
+  if (!atras || cambio) { filtro = ''; $('busca').value = ''; pintaCatalogo(); }
   if (cambia) traduce();
   document.documentElement.lang = t('es', 'en');
   dispatchEvent(new Event('resize'));
-  if (!atras && (artistaElegido || generoElegido)) baja();
+  if (!atras && hayFiltros()) baja();
 };
 
 /* ---------- Al cambiar el tamaño de la ventana, las filas se vuelven a completar ---------- */

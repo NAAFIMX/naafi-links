@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="stylesheet" href="estilos.css?v=37">
+  <link rel="stylesheet" href="estilos.css?v=38">
   <link rel="stylesheet" href="reproductor.css?v=7">
   <link rel="stylesheet" href="promo.css?v=1">
   <!-- Datos del sello para Google. No se ven en la página. -->
@@ -117,6 +117,17 @@
       <button data-filtro="compilaciones" data-en="Compilations">Compilaciones</button>
       <button id="vista" data-en="List view" aria-pressed="false">Ver como lista</button>
     </div>
+    <!-- Fonoteca: filtros que se combinan (géneros, artistas, países, años y orden). Lo arma sitio.js -->
+    <div id="criterios" class="criterios">
+      <button type="button" class="abre-filtros" aria-expanded="false"></button>
+      <button type="button" class="crit" data-crit="genero" aria-expanded="false"></button>
+      <button type="button" class="crit" data-crit="artista" aria-expanded="false"></button>
+      <button type="button" class="crit" data-crit="pais" aria-expanded="false"></button>
+      <button type="button" class="crit" data-crit="anio" aria-expanded="false"></button>
+      <button type="button" class="crit" data-crit="orden" aria-expanded="false"></button>
+      <div id="panel-crit" class="panel-crit" hidden></div>
+    </div>
+    <div id="activos" class="activos" hidden></div>
     <div id="cuenta" aria-live="polite"></div>
     <div id="lista" class="cuadricula"></div>
     <button id="mas-discos" class="ver-mas"></button>
@@ -277,9 +288,9 @@
   </section>
 </dialog>
 
-<script src="datos.js?v=24"></script>
+<script src="datos.js?v=25"></script>
 <script src="reproductor.js?v=7"></script>
-<script src="sitio.js?v=33"></script>
+<script src="sitio.js?v=34"></script>
 <script src="promo.js?v=4"></script>
 </body>
 </html>
